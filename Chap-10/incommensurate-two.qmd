@@ -19,13 +19,13 @@
     feedback: Correct.
 ```
 
-Two of the following are valid descriptions of incommensurate. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"incommensurate"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "incommensurate-10-two",
-  question = "Two of the following are valid descriptions of incommensurate. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"incommensurate\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = incommensurate_10_two_choices,
   multiple = TRUE
 )()

@@ -16,13 +16,13 @@
       input space.
 ```
 
-Only one of the following is a valid description of gradient. Mark that one.
+Only one of the following is a valid description of *"gradient"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "gradient-16-one",
-  question = "Only one of the following is a valid description of gradient. Mark that one.",
+  question = "Only one of the following is a valid description of *\"gradient\"*. Mark that one.",
   answers = gradient_16_one_choices,
   multiple = FALSE
 )()

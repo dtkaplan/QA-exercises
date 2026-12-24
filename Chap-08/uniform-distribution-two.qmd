@@ -20,13 +20,13 @@
       unlike a normal model's soft tails.
 ```
 
-Two of the following are valid descriptions of uniform distribution. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"uniform distribution"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "uniform-distribution-8-two",
-  question = "Two of the following are valid descriptions of uniform distribution. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"uniform distribution\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = uniform_distribution_8_two_choices,
   multiple = TRUE
 )()

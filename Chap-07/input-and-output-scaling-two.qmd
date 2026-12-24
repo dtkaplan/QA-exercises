@@ -21,13 +21,13 @@
       Good. This is indeed an invalid description. Why? The chapter says the black grid gives pure-number coordinates, while the blue axes give quantity values.
 ```
 
-Two of the following are valid descriptions of input and output scaling. The other three are not. Mark all three of the INVALID descriptions.
+Two of the following are valid descriptions of *"input and output scaling"*. The other three are not. Mark all three of the INVALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "input-and-output-scaling-7-two",
-  question = "Two of the following are valid descriptions of input and output scaling. The other three are not. Mark all three of the INVALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"input and output scaling\"*. The other three are not. Mark all three of the INVALID descriptions.",
   answers = input_and_output_scaling_7_two_choices,
   multiple = TRUE
 )()

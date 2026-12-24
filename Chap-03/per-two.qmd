@@ -20,13 +20,13 @@
       that signals division, with the following quantity in the denominator.
 ```
 
-Two of the following are valid descriptions of per. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"per"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "per-3-two",
-  question = "Two of the following are valid descriptions of per. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"per\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = per_3_two_choices,
   multiple = TRUE
 )()

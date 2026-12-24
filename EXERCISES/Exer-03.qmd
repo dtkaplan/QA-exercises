@@ -41,6 +41,7 @@ source("../_exercise_startup.R")
 :::: {.callout-note collapse=true}
 ## Chap 3 Key vocabulary
 
+
 ::: {.panel-tabset}
 
 ## Analysis

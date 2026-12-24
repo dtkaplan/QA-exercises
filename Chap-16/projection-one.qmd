@@ -17,13 +17,13 @@
       perpendicular directions.
 ```
 
-Only one of the following is a valid description of projection. Mark that one.
+Only one of the following is a valid description of *"projection"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "projection-16-one",
-  question = "Only one of the following is a valid description of projection. Mark that one.",
+  question = "Only one of the following is a valid description of *\"projection\"*. Mark that one.",
   answers = projection_16_one_choices,
   multiple = FALSE
 )()

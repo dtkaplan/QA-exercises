@@ -21,13 +21,13 @@
       system of units, the primary official system for defining units.
 ```
 
-Two of the following are valid descriptions of SI. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"SI"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "si-3-two",
-  question = "Two of the following are valid descriptions of SI. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"SI\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = si_3_two_choices,
   multiple = TRUE
 )()

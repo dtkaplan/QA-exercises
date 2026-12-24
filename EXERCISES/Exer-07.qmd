@@ -9,6 +9,8 @@ source("../_exercise_startup.R")
 
 `r devoirs3::devoirs_start("QA-exer-07", feedback = FALSE)`
 
+
+
 :::: {.callout-note collapse=true}
 ##  7.A.7.A
 

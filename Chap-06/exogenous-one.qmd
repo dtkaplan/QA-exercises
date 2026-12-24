@@ -19,13 +19,13 @@
       Exogenous dimensions are given from outside; they are not defined by always being function outputs.
 ```
 
-Only one of the following is a valid description of exogenous . Mark that one.
+Only one of the following is a valid description of *"exogenous"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "exogenous-6-one",
-  question = "Only one of the following is a valid description of exogenous . Mark that one.",
+  question = "Only one of the following is a valid description of *\"exogenous\"*. Mark that one.",
   answers = exogenous_6_one_choices,
   multiple = FALSE
 )()

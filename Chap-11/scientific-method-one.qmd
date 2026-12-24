@@ -17,13 +17,13 @@
       developing and evaluating explanations.
 ```
 
-Only one of the following is a valid description of scientific method. Mark that one.
+Only one of the following is a valid description of *"scientific method"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "scientific-method-11-one",
-  question = "Only one of the following is a valid description of scientific method. Mark that one.",
+  question = "Only one of the following is a valid description of *\"scientific method\"*. Mark that one.",
   answers = scientific_method_11_one_choices,
   multiple = FALSE
 )()

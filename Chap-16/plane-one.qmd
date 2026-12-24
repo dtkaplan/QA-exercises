@@ -16,13 +16,13 @@
     feedback: Correct.
 ```
 
-Only one of the following is a valid description of plane. Mark that one.
+Only one of the following is a valid description of *"plane"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "plane-16-one",
-  question = "Only one of the following is a valid description of plane. Mark that one.",
+  question = "Only one of the following is a valid description of *\"plane\"*. Mark that one.",
   answers = plane_16_one_choices,
   multiple = FALSE
 )()

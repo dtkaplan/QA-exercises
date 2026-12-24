@@ -22,13 +22,13 @@
       Good. This is indeed an invalid description. Why? Those names are args. A function is the representation that organizes the process from inputs to output.
 ```
 
-Two of the following are valid descriptions of functions . The other three are not. Mark all three of the INVALID descriptions.
+Two of the following are valid descriptions of *"functions"*. The other three are not. Mark all three of the INVALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "functions-6-two",
-  question = "Two of the following are valid descriptions of functions . The other three are not. Mark all three of the INVALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"functions\"*. The other three are not. Mark all three of the INVALID descriptions.",
   answers = functions_6_two_choices,
   multiple = TRUE
 )()

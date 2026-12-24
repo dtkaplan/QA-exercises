@@ -21,13 +21,13 @@
       from evidence and reasoning.
 ```
 
-Two of the following are valid descriptions of argumentation. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"argumentation"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "argumentation-1-two",
-  question = "Two of the following are valid descriptions of argumentation. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"argumentation\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = argumentation_1_two_choices,
   multiple = TRUE
 )()

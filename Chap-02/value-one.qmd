@@ -18,13 +18,13 @@
       the entry at the intersection of one specimen and one variable in a data frame.
 ```
 
-Only one of the following is a valid description of value. Mark that one.
+Only one of the following is a valid description of *"value"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "value-2-one",
-  question = "Only one of the following is a valid description of value. Mark that one.",
+  question = "Only one of the following is a valid description of *\"value\"*. Mark that one.",
   answers = value_2_one_choices,
   multiple = FALSE
 )()

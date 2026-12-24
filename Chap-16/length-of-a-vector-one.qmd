@@ -17,13 +17,13 @@
     feedback: Correct.
 ```
 
-Only one of the following is a valid description of length of a vector. Mark that one.
+Only one of the following is a valid description of *"length of a vector"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "length-of-a-vector-16-one",
-  question = "Only one of the following is a valid description of length of a vector. Mark that one.",
+  question = "Only one of the following is a valid description of *\"length of a vector\"*. Mark that one.",
   answers = length_of_a_vector_16_one_choices,
   multiple = FALSE
 )()

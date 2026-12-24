@@ -1,0 +1,1924 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Quantitative Argumentation – Quantitative Argumentation</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-bf8f49345ee328fa78402b74928d9a93.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/live-runtime/live-runtime.js" type="module"></script>
+<link href="../site_libs/quarto-contrib/live-runtime/live-runtime.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script type="module" src="../site_libs/quarto-ojs/quarto-ojs-runtime.js"></script>
+<link href="../site_libs/quarto-ojs/quarto-ojs.css" rel="stylesheet">
+
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="quarto-light">
+
+<div id="quarto-search-results"></div>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><em>Quantitative Argumentation</em></h1>
+<p class="subtitle lead">Chapter 8 Vocabulary Review</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<script data-devoirs3-css=".devoirs3-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.devoirs3-feedback {
+  box-sizing: border-box;
+  display: inline-block;
+  padding: 0.2rem 0.45rem;
+  border: 1px solid #8aaed0;
+  color: #15558a;
+  background-color: #f1f7fc;
+}
+
+.devoirs3-selection-widget:not(.devoirs3-selection-inline) .devoirs3-choice {
+  display: block;
+}
+
+.devoirs3-selection-inline .devoirs3-choice {
+  margin-right: 1em;
+}
+
+.devoirs3-label {
+  color: #666;
+  font-style: italic;
+}
+
+.devoirs3-clear-button {
+  padding: 0.1rem 0.3rem;
+  border: 1px solid #aaa;
+  border-radius: 2px;
+  color: #222;
+  background-color: #eee;
+  font-size: 6pt;
+}
+
+.devoirs3-clear-button:focus-visible {
+  outline: 2px solid #15558a;
+  outline-offset: 2px;
+}
+
+.devoirs3-collector {
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  margin-bottom: 1rem;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #8aaed0;
+  background-color: #f1f7fc;
+}
+
+.devoirs3-collector-button {
+  padding: 0.35rem 0.65rem;
+  border: 1px solid #15558a;
+  border-radius: 2px;
+  color: #fff;
+  background-color: #15558a;
+  font: inherit;
+  font-weight: 600;
+}
+
+.devoirs3-collector-button:focus-visible,
+.devoirs3-collector-fallback:focus-visible,
+.devoirs3-label-toggle input:focus-visible {
+  outline: 2px solid #15558a;
+  outline-offset: 2px;
+}
+
+.devoirs3-label-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.devoirs3-collector-fallback {
+  box-sizing: border-box;
+  flex-basis: 100%;
+  max-width: 100%;
+  resize: both;
+}" data-devoirs3-collector="true" data-devoirs3-labels="true">const style = document.createElement('style');
+style.textContent = document.currentScript.dataset.devoirs3Css;
+document.head.appendChild(style);
+(() => {
+  "use strict";
+
+  const collectorEnabled = document.currentScript.dataset.devoirs3Collector === "true";
+  const labelsEnabled = document.currentScript.dataset.devoirs3Labels === "true";
+  const stateByWidget = new WeakMap();
+  const storagePrefix = "devoirs3:v1:";
+
+  function widgetFor(target) {
+    return target.closest('[data-devoirs3-widget]');
+  }
+
+  function inputFor(widget) {
+    return widget.querySelector("[data-devoirs3-input]");
+  }
+
+  function isSelection(widget) {
+    return widget.dataset.devoirs3Widget === "selection";
+  }
+
+  function selectionInputs(widget) {
+    return Array.from(widget.querySelectorAll("[data-devoirs3-option]"));
+  }
+
+  function setFeedback(feedback, html) {
+    const mathJax = window.MathJax;
+    if (mathJax && typeof mathJax.typesetClear === "function") {
+      mathJax.typesetClear([feedback]);
+    }
+    feedback.innerHTML = html;
+    feedback.hidden = !html;
+    if (!html || !mathJax || typeof mathJax.typesetPromise !== "function") return;
+
+    const typeset = () => mathJax.typesetPromise([feedback]);
+    const ready = mathJax.startup && mathJax.startup.promise
+      ? mathJax.startup.promise.then(typeset)
+      : typeset();
+    if (ready && typeof ready.catch === "function") ready.catch(() => {});
+  }
+
+  function storageKey(widget) {
+    return storagePrefix + encodeURIComponent(widget.dataset.docid) + ":" +
+      encodeURIComponent(widget.dataset.label);
+  }
+
+  function createSubmission() {
+    const widgets = Array.from(document.querySelectorAll("[data-devoirs3-widget]"));
+    const docID = widgets[0]?.dataset.docid || "";
+    const responses = [];
+
+    widgets.forEach((widget) => {
+      if (isSelection(widget)) {
+        const value = selectionInputs(widget)
+          .filter((input) => input.checked)
+          .map((input) => input.dataset.optionId);
+        if (value.length) {
+          responses.push({ label: widget.dataset.label, type: "selection", value });
+        }
+        return;
+      }
+
+      const value = inputFor(widget).value.replace(/\r\n?/g, "\n");
+      if (!value.length) return;
+      const state = stateByWidget.get(widget);
+      const activeMs = state.activeSince !== null && !document.hidden
+        ? performance.now() - state.activeSince
+        : 0;
+      const duration = Math.round(state.elapsed + activeMs) / 1000;
+      responses.push({ label: widget.dataset.label, type: "text", value, duration });
+    });
+
+    return {
+      schemaVersion: 1,
+      docID,
+      collectedAt: new Date().toISOString(),
+      responses
+    };
+  }
+
+  function initializeCollector() {
+    if ((!collectorEnabled && !labelsEnabled) || document.querySelector("[data-devoirs3-collector-ui]")) return;
+
+    const toolbar = document.createElement("div");
+    toolbar.className = "devoirs3-collector";
+    toolbar.dataset.devoirs3CollectorUi = "";
+
+    if (collectorEnabled) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "devoirs3-collector-button";
+      button.textContent = "Copy answers";
+
+      const status = document.createElement("span");
+      status.className = "devoirs3-collector-status";
+      status.setAttribute("role", "status");
+      status.setAttribute("aria-live", "polite");
+
+      const fallback = document.createElement("textarea");
+      fallback.className = "devoirs3-collector-fallback";
+      fallback.setAttribute("aria-label", "Collected answers");
+      fallback.readOnly = true;
+      fallback.rows = 1;
+      fallback.hidden = true;
+
+      button.addEventListener("click", async () => {
+        const submission = JSON.stringify(createSubmission());
+        try {
+          if (!navigator.clipboard || typeof navigator.clipboard.writeText !== "function") {
+            throw new Error("Clipboard API unavailable");
+          }
+          await navigator.clipboard.writeText(submission);
+          fallback.hidden = true;
+          status.textContent = "Answers copied.";
+        } catch (_) {
+          fallback.value = submission;
+          fallback.hidden = false;
+          status.textContent = "Clipboard unavailable. Copy the answers below.";
+          fallback.focus();
+          fallback.select();
+        }
+      });
+
+      toolbar.append(button, status, fallback);
+    }
+
+    if (labelsEnabled) {
+      const labelToggle = document.createElement("label");
+      labelToggle.className = "devoirs3-label-toggle";
+      const checkbox = document.createElement("input");
+      checkbox.type = "checkbox";
+      checkbox.addEventListener("change", () => {
+        document.querySelectorAll("[data-devoirs3-label]").forEach((label) => {
+          label.hidden = !checkbox.checked;
+        });
+      });
+      labelToggle.append(checkbox, document.createTextNode("Labels?"));
+      toolbar.append(labelToggle);
+    }
+
+    document.body.prepend(toolbar);
+  }
+
+  function save(widget) {
+    if (isSelection(widget)) {
+      const selected = selectionInputs(widget)
+        .filter((input) => input.checked)
+        .map((input) => input.dataset.optionId);
+      try {
+        if (selected.length) {
+          localStorage.setItem(storageKey(widget), JSON.stringify({ value: selected }));
+        } else {
+          localStorage.removeItem(storageKey(widget));
+        }
+      } catch (_) {
+        // The widget remains usable when browser storage is unavailable.
+      }
+      return;
+    }
+    const input = inputFor(widget);
+    const state = stateByWidget.get(widget);
+    let duration = state.elapsed;
+    if (state.activeSince !== null && !document.hidden) {
+      duration += performance.now() - state.activeSince;
+    }
+    try {
+      localStorage.setItem(storageKey(widget), JSON.stringify({
+        value: input.value,
+        durationMs: duration
+      }));
+    } catch (_) {
+      // The widget remains usable when browser storage is unavailable.
+    }
+  }
+
+  function pause(widget) {
+    const state = stateByWidget.get(widget);
+    if (state.activeSince === null) return;
+    state.elapsed += performance.now() - state.activeSince;
+    state.activeSince = null;
+    save(widget);
+  }
+
+  function resume(widget) {
+    const state = stateByWidget.get(widget);
+    if (!document.hidden && state.activeSince === null) {
+      state.activeSince = performance.now();
+    }
+  }
+
+  function initialize(root = document) {
+    root.querySelectorAll("[data-devoirs3-widget]").forEach((widget) => {
+      if (stateByWidget.has(widget)) return;
+      if (isSelection(widget)) {
+        let saved = null;
+        try {
+          saved = JSON.parse(localStorage.getItem(storageKey(widget)) || "null");
+        } catch (_) {
+          saved = null;
+        }
+        if (saved && Array.isArray(saved.value)) {
+          const selected = new Set(saved.value);
+          selectionInputs(widget).forEach((input) => {
+            input.checked = selected.has(input.dataset.optionId);
+          });
+        }
+        stateByWidget.set(widget, {});
+        return;
+      }
+      const input = inputFor(widget);
+      let saved = null;
+      try {
+        saved = JSON.parse(localStorage.getItem(storageKey(widget)) || "null");
+      } catch (_) {
+        saved = null;
+      }
+      const durationMs = saved && Number.isFinite(saved.durationMs)
+        ? Math.max(0, saved.durationMs)
+        : 0;
+      stateByWidget.set(widget, { elapsed: durationMs, activeSince: null });
+      if (saved && typeof saved.value === "string") input.value = saved.value;
+    });
+    if (root === document) initializeCollector();
+  }
+
+  function initializeMathJax() {
+    const hasFeedbackMath = Array.from(document.querySelectorAll("[data-feedback-html]"))
+      .some((input) => input.dataset.feedbackHtml.includes('class="math inline"'));
+    if (!document.querySelector(".devoirs3-choice .math.inline") && !hasFeedbackMath) return;
+    const alreadyConfigured = window.MathJax || Array.from(document.scripts).some((script) =>
+      /mathjax/i.test(script.src)
+    );
+    if (alreadyConfigured) return;
+
+    window.MathJax = { tex: { inlineMath: [["\\(", "\\)"]] } };
+    const script = document.createElement("script");
+    script.src = "https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js";
+    script.async = true;
+    document.head.appendChild(script);
+  }
+
+  function initializeWhenReady() {
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", () => {
+        initialize();
+        initializeMathJax();
+      }, { once: true });
+    } else {
+      initialize();
+      initializeMathJax();
+    }
+  }
+
+  document.addEventListener("input", (event) => {
+    if (!event.target.matches("[data-devoirs3-input]")) return;
+    const widget = widgetFor(event.target);
+    if (widget) save(widget);
+  });
+
+  document.addEventListener("change", (event) => {
+    if (!event.target.matches("[data-devoirs3-option]")) return;
+    const widget = widgetFor(event.target);
+    if (!widget) return;
+    save(widget);
+    const feedback = widget.querySelector("[data-devoirs3-feedback]");
+    if (widget.dataset.feedbackEnabled === "true") {
+      const feedbackHtml = widget.dataset.multiple === "true" && !event.target.checked
+        ? ""
+        : event.target.dataset.feedbackHtml || "";
+      setFeedback(feedback, feedbackHtml);
+    }
+  });
+
+  document.addEventListener("focusin", (event) => {
+    if (!event.target.matches("[data-devoirs3-input]")) return;
+    const widget = widgetFor(event.target);
+    if (widget) resume(widget);
+  });
+
+  document.addEventListener("focusout", (event) => {
+    if (!event.target.matches("[data-devoirs3-input]")) return;
+    const widget = widgetFor(event.target);
+    if (widget) pause(widget);
+  });
+
+  document.addEventListener("click", (event) => {
+    const selectionButton = event.target.closest("[data-devoirs3-clear-selection]");
+    if (selectionButton) {
+      const selectionWidget = widgetFor(selectionButton);
+      if (!selectionWidget) return;
+      selectionInputs(selectionWidget).forEach((input) => {
+        input.checked = false;
+      });
+      const feedback = selectionWidget.querySelector("[data-devoirs3-feedback]");
+      setFeedback(feedback, "");
+      try {
+        localStorage.removeItem(storageKey(selectionWidget));
+      } catch (_) {
+        // Clearing the visible choices still works without browser storage.
+      }
+      return;
+    }
+    const button = event.target.closest("[data-devoirs3-clear]");
+    if (!button) return;
+    const widget = widgetFor(button);
+    if (!widget) return;
+    const state = stateByWidget.get(widget);
+    state.elapsed = 0;
+    state.activeSince = null;
+    const input = inputFor(widget);
+    input.value = input.defaultValue;
+    try {
+      localStorage.removeItem(storageKey(widget));
+    } catch (_) {
+      // Clearing the visible field still works without browser storage.
+    }
+  });
+
+  document.addEventListener("visibilitychange", () => {
+    document.querySelectorAll('[data-devoirs3-widget="text"]').forEach((widget) => {
+      if (document.hidden) {
+        pause(widget);
+      } else if (inputFor(widget) === document.activeElement) {
+        resume(widget);
+      }
+    });
+  });
+
+  window.addEventListener("pagehide", () => {
+    document.querySelectorAll('[data-devoirs3-widget="text"]').forEach(pause);
+  });
+
+  initializeWhenReady();
+})();</script>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href="">1.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href="">2.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-3" role="tab" aria-controls="tabset-1-3" aria-selected="false" href="">3.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-4-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-4" role="tab" aria-controls="tabset-1-4" aria-selected="false" href="">4.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-5-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-5" role="tab" aria-controls="tabset-1-5" aria-selected="false" href="">5.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-6-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-6" role="tab" aria-controls="tabset-1-6" aria-selected="false" href="">6.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-7-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-7" role="tab" aria-controls="tabset-1-7" aria-selected="false" href="">7.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-8-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-8" role="tab" aria-controls="tabset-1-8" aria-selected="false" href="">8.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-9-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-9" role="tab" aria-controls="tabset-1-9" aria-selected="false" href="">9.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-10-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-10" role="tab" aria-controls="tabset-1-10" aria-selected="false" href="">10.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-11-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-11" role="tab" aria-controls="tabset-1-11" aria-selected="false" href="">11.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-12-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-12" role="tab" aria-controls="tabset-1-12" aria-selected="false" href="">12.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-13-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-13" role="tab" aria-controls="tabset-1-13" aria-selected="false" href="">13.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-14-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-14" role="tab" aria-controls="tabset-1-14" aria-selected="false" href="">14.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-15-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-15" role="tab" aria-controls="tabset-1-15" aria-selected="false" href="">15.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-16-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-16" role="tab" aria-controls="tabset-1-16" aria-selected="false" href="">16.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-17-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-17" role="tab" aria-controls="tabset-1-17" aria-selected="false" href="">17.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-18-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-18" role="tab" aria-controls="tabset-1-18" aria-selected="false" href="">18.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-19-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-19" role="tab" aria-controls="tabset-1-19" aria-selected="false" href="">19.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-20-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-20" role="tab" aria-controls="tabset-1-20" aria-selected="false" href="">20.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-21-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-21" role="tab" aria-controls="tabset-1-21" aria-selected="false" href="">21.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-22-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-22" role="tab" aria-controls="tabset-1-22" aria-selected="false" href="">22.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-23-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-23" role="tab" aria-controls="tabset-1-23" aria-selected="false" href="">23.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-24-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-24" role="tab" aria-controls="tabset-1-24" aria-selected="false" href="">24.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-25-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-25" role="tab" aria-controls="tabset-1-25" aria-selected="false" href="">25.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-26-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-26" role="tab" aria-controls="tabset-1-26" aria-selected="false" href="">26.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-27-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-27" role="tab" aria-controls="tabset-1-27" aria-selected="false" href="">27.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-28-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-28" role="tab" aria-controls="tabset-1-28" aria-selected="false" href="">28.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-29-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-29" role="tab" aria-controls="tabset-1-29" aria-selected="false" href="">29.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-30-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-30" role="tab" aria-controls="tabset-1-30" aria-selected="false" href="">30.</a></li></ul>
+<div class="tab-content">
+<div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
+<p>Only one of the following is a valid description of <em>“relative probability”</em>. Mark that one.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="relative-probability-8-one" data-feedback-enabled="true" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"relative probability"*. Mark that one.</legend>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-72656c61746976652d70726f626162696c6974792d382d6f6e65" id="devoirs3-selection-72656c61746976652d70726f626162696c6974792d382d6f6e65-1" value="AAcbafe" data-devoirs3-option="" data-option-id="AAcbafe" data-feedback="The distribution is the function; relative probability is the output for a particular input value." data-feedback-html="The distribution is the function; relative probability is the output for a particular input value.">
+    <span>The probability model itself, rather than one of its outputs.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-72656c61746976652d70726f626162696c6974792d382d6f6e65" id="devoirs3-selection-72656c61746976652d70726f626162696c6974792d382d6f6e65-2" value="BAliefi" data-devoirs3-option="" data-option-id="BAliefi" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A quantity showing how likely one possible value is compared with alternatives.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-72656c61746976652d70726f626162696c6974792d382d6f6e65" id="devoirs3-selection-72656c61746976652d70726f626162696c6974792d382d6f6e65-3" value="CAvcsdc" data-devoirs3-option="" data-option-id="CAvcsdc" data-feedback="That is a range; relative probability is assigned to individual possible values." data-feedback-html="That is a range; relative probability is assigned to individual possible values.">
+    <span>The distance between the maximum and minimum possible values.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-72656c61746976652d70726f626162696c6974792d382d6f6e65" id="devoirs3-selection-72656c61746976652d70726f626162696c6974792d382d6f6e65-4" value="DAmznui" data-devoirs3-option="" data-option-id="DAmznui" data-feedback="Relative probability values cannot be negative." data-feedback-html="Relative probability values cannot be negative.">
+    <span>A negative number showing that an outcome is less than impossible.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;relative probability&quot;*. Mark that one.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">relative-probability-8-one</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
+<p>Only one of the following is a valid description of <em>“uniform distribution”</em>. Mark that one.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="uniform-distribution-8-one" data-feedback-enabled="true" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"uniform distribution"*. Mark that one.</legend>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-756e69666f726d2d646973747269627574696f6e2d382d6f6e65" id="devoirs3-selection-756e69666f726d2d646973747269627574696f6e2d382d6f6e65-1" value="AAqjqsd" data-devoirs3-option="" data-option-id="AAqjqsd" data-feedback="Those parameters describe a normal distribution; a uniform distribution is specified by its range." data-feedback-html="Those parameters describe a normal distribution; a uniform distribution is specified by its range.">
+    <span>A distribution requiring a positive mean and standard deviation.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-756e69666f726d2d646973747269627574696f6e2d382d6f6e65" id="devoirs3-selection-756e69666f726d2d646973747269627574696f6e2d382d6f6e65-2" value="BAeeuhj" data-devoirs3-option="" data-option-id="BAeeuhj" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A model for values that can occur anywhere within known bounds without favoring one location.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-756e69666f726d2d646973747269627574696f6e2d382d6f6e65" id="devoirs3-selection-756e69666f726d2d646973747269627574696f6e2d382d6f6e65-3" value="CAagkic" data-devoirs3-option="" data-option-id="CAagkic" data-feedback="That describes an exponential distribution, not a uniform one." data-feedback-html="That describes an exponential distribution, not a uniform one.">
+    <span>A distribution whose likelihood declines exponentially as values increase.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-756e69666f726d2d646973747269627574696f6e2d382d6f6e65" id="devoirs3-selection-756e69666f726d2d646973747269627574696f6e2d382d6f6e65-4" value="DApqrbg" data-devoirs3-option="" data-option-id="DApqrbg" data-feedback="Every value within the range is possible in a uniform distribution, not just its endpoints." data-feedback-html="Every value within the range is possible in a uniform distribution, not just its endpoints.">
+    <span>A model in which only the two endpoints can occur.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;uniform distribution&quot;*. Mark that one.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">uniform-distribution-8-one</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-3-tab">
+<p>Two of the following are valid descriptions of <em>“uncertainty”</em>. The other three are not. Mark both of the VALID descriptions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="uncertainty-8-two" data-feedback-enabled="true" data-multiple="true">
+  <legend class="devoirs3-visually-hidden">Two of the following are valid descriptions of *"uncertainty"*. The other three are not. Mark both of the VALID descriptions.</legend>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-756e6365727461696e74792d382d74776f" id="devoirs3-selection-756e6365727461696e74792d382d74776f-1" value="AApghbs" data-devoirs3-option="" data-option-id="AApghbs" data-feedback="That describes a function relationship; uncertainty concerns incomplete knowledge about a quantity's value." data-feedback-html="That describes a function relationship; uncertainty concerns incomplete knowledge about a quantity’s value.">
+    <span>A fixed relationship that determines one output from specified inputs.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-756e6365727461696e74792d382d74776f" id="devoirs3-selection-756e6365727461696e74792d382d74776f-2" value="BAdiden" data-devoirs3-option="" data-option-id="BAdiden" data-feedback="Uncertainty concerns what is not known precisely; a guaranteed exact value leaves no uncertainty." data-feedback-html="Uncertainty concerns what is not known precisely; a guaranteed exact value leaves no uncertainty.">
+    <span>A guarantee that a quantity will take one exact, known value.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-756e6365727461696e74792d382d74776f" id="devoirs3-selection-756e6365727461696e74792d382d74776f-3" value="CAbwubj" data-devoirs3-option="" data-option-id="CAbwubj" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>The incomplete knowledge about the value a quantity will have.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-756e6365727461696e74792d382d74776f" id="devoirs3-selection-756e6365727461696e74792d382d74776f-4" value="DAwloyo" data-devoirs3-option="" data-option-id="DAwloyo" data-feedback="That describes a normal distribution, one possible model of uncertainty rather than uncertainty itself." data-feedback-html="That describes a normal distribution, one possible model of uncertainty rather than uncertainty itself.">
+    <span>A bell-shaped curve with a center and spread.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-756e6365727461696e74792d382d74776f" id="devoirs3-selection-756e6365727461696e74792d382d74776f-5" value="EAxampw" data-devoirs3-option="" data-option-id="EAxampw" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>The variation in a quantity that remains when its exact value is unknown.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Two of the following are valid descriptions of *&quot;uncertainty&quot;*. The other three are not. Mark both of the VALID descriptions.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">uncertainty-8-two</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-4" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-4-tab">
+<p>Two of the following are valid descriptions of <em>“variance”</em>. The other three are not. Mark both of the VALID descriptions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="variance-8-two" data-feedback-enabled="true" data-multiple="true">
+  <legend class="devoirs3-visually-hidden">Two of the following are valid descriptions of *"variance"*. The other three are not. Mark both of the VALID descriptions.</legend>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-76617269616e63652d382d74776f" id="devoirs3-selection-76617269616e63652d382d74776f-1" value="AAwania" data-devoirs3-option="" data-option-id="AAwania" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>The squared counterpart to standard deviation for describing a distribution’s spread.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-76617269616e63652d382d74776f" id="devoirs3-selection-76617269616e63652d382d74776f-2" value="BAnvfgg" data-devoirs3-option="" data-option-id="BAnvfgg" data-feedback="The mean describes the center; variance describes spread." data-feedback-html="The mean describes the center; variance describes spread.">
+    <span>The average or central value of a distribution.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-76617269616e63652d382d74776f" id="devoirs3-selection-76617269616e63652d382d74776f-3" value="CAfgfft" data-devoirs3-option="" data-option-id="CAfgfft" data-feedback="Relative probability describes an outcome's likelihood; variance summarizes distribution spread." data-feedback-html="Relative probability describes an outcome’s likelihood; variance summarizes distribution spread.">
+    <span>A relative probability assigned to one possible outcome.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-76617269616e63652d382d74776f" id="devoirs3-selection-76617269616e63652d382d74776f-4" value="DAmitda" data-devoirs3-option="" data-option-id="DAmitda" data-feedback="Variance is the square of standard deviation and describes spread, not center." data-feedback-html="Variance is the square of standard deviation and describes spread, not center.">
+    <span>The square root of standard deviation, describing the center of a distribution.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-76617269616e63652d382d74776f" id="devoirs3-selection-76617269616e63652d382d74776f-5" value="EAjcexx" data-devoirs3-option="" data-option-id="EAjcexx" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>The square of a distribution’s standard deviation, used to describe spread.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Two of the following are valid descriptions of *&quot;variance&quot;*. The other three are not. Mark both of the VALID descriptions.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">variance-8-two</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-5" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-5-tab">
+<p>Two of the following are valid descriptions of <em>“uniform distribution”</em>. The other three are not. Mark both of the VALID descriptions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="uniform-distribution-8-two" data-feedback-enabled="true" data-multiple="true">
+  <legend class="devoirs3-visually-hidden">Two of the following are valid descriptions of *"uniform distribution"*. The other three are not. Mark both of the VALID descriptions.</legend>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-756e69666f726d2d646973747269627574696f6e2d382d74776f" id="devoirs3-selection-756e69666f726d2d646973747269627574696f6e2d382d74776f-1" value="AAkekcw" data-devoirs3-option="" data-option-id="AAkekcw" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A range-based model in which all permitted values are equally likely.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-756e69666f726d2d646973747269627574696f6e2d382d74776f" id="devoirs3-selection-756e69666f726d2d646973747269627574696f6e2d382d74776f-2" value="BAjyifw" data-devoirs3-option="" data-option-id="BAjyifw" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A distribution used when the value is bounded but could be anywhere within those bounds.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-756e69666f726d2d646973747269627574696f6e2d382d74776f" id="devoirs3-selection-756e69666f726d2d646973747269627574696f6e2d382d74776f-3" value="CAklvuo" data-devoirs3-option="" data-option-id="CAklvuo" data-feedback="A uniform distribution in this chapter is bounded; values outside its range are impossible." data-feedback-html="A uniform distribution in this chapter is bounded; values outside its range are impossible.">
+    <span>A model that assigns positive probability to every value on the number line.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-756e69666f726d2d646973747269627574696f6e2d382d74776f" id="devoirs3-selection-756e69666f726d2d646973747269627574696f6e2d382d74776f-4" value="DAlfprx" data-devoirs3-option="" data-option-id="DAlfprx" data-feedback="A uniform distribution gives equal likelihood across its range, not a ranking of observed data." data-feedback-html="A uniform distribution gives equal likelihood across its range, not a ranking of observed data.">
+    <span>A list of observations ranked from most to least likely.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-756e69666f726d2d646973747269627574696f6e2d382d74776f" id="devoirs3-selection-756e69666f726d2d646973747269627574696f6e2d382d74776f-5" value="EAtrvht" data-devoirs3-option="" data-option-id="EAtrvht" data-feedback="The uniform model's known range excludes values outside the bounds, unlike a normal model's soft tails." data-feedback-html="The uniform model’s known range excludes values outside the bounds, unlike a normal model’s soft tails.">
+    <span>A distribution whose endpoints are merely unlikely but still possible.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Two of the following are valid descriptions of *&quot;uniform distribution&quot;*. The other three are not. Mark both of the VALID descriptions.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">uniform-distribution-8-two</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-6" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-6-tab">
+<p>Only one of the following is a valid description of <em>“hypothesis”</em>. Mark that one.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="hypothesis-8-one" data-feedback-enabled="true" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"hypothesis"*. Mark that one.</legend>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-6879706f7468657369732d382d6f6e65" id="devoirs3-selection-6879706f7468657369732d382d6f6e65-1" value="AAnveom" data-devoirs3-option="" data-option-id="AAnveom" data-feedback="Standard deviation measures spread; it is not an explanatory hypothesis." data-feedback-html="Standard deviation measures spread; it is not an explanatory hypothesis.">
+    <span>A rule for calculating the standard deviation of a sample.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-6879706f7468657369732d382d6f6e65" id="devoirs3-selection-6879706f7468657369732d382d6f6e65-2" value="BAfwagc" data-devoirs3-option="" data-option-id="BAfwagc" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A proposed description of a system, represented by a distribution over possible outcomes.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-6879706f7468657369732d382d6f6e65" id="devoirs3-selection-6879706f7468657369732d382d6f6e65-3" value="CAkndue" data-devoirs3-option="" data-option-id="CAkndue" data-feedback="A simulated value is an output; the hypothesis is the model used to generate or explain outcomes." data-feedback-html="A simulated value is an output; the hypothesis is the model used to generate or explain outcomes.">
+    <span>A random outcome generated by a computer simulation.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-6879706f7468657369732d382d6f6e65" id="devoirs3-selection-6879706f7468657369732d382d6f6e65-4" value="DAsjdhx" data-devoirs3-option="" data-option-id="DAsjdhx" data-feedback="A hypothesis is open to assessment and revision in light of evidence." data-feedback-html="A hypothesis is open to assessment and revision in light of evidence.">
+    <span>A conclusion that must be accepted before any observations are made.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;hypothesis&quot;*. Mark that one.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">hypothesis-8-one</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-7" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-7-tab">
+<p>Only one of the following is a valid description of <em>“frequentism”</em>. Mark that one.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="frequentism-8-one" data-feedback-enabled="true" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"frequentism"*. Mark that one.</legend>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-6672657175656e7469736d2d382d6f6e65" id="devoirs3-selection-6672657175656e7469736d2d382d6f6e65-1" value="AAksmzf" data-devoirs3-option="" data-option-id="AAksmzf" data-feedback="Frequentist methods assess evidence using statistical procedures; they do not declare all models equal." data-feedback-html="Frequentist methods assess evidence using statistical procedures; they do not declare all models equal.">
+    <span>A rule that treats every proposed model as equally supported by data.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-6672657175656e7469736d2d382d6f6e65" id="devoirs3-selection-6672657175656e7469736d2d382d6f6e65-2" value="BAjcxfs" data-devoirs3-option="" data-option-id="BAjcxfs" data-feedback="The chapter says frequentism emphasizes mathematically provable statements about inference." data-feedback-html="The chapter says frequentism emphasizes mathematically provable statements about inference.">
+    <span>A method that never uses mathematical proofs.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-6672657175656e7469736d2d382d6f6e65" id="devoirs3-selection-6672657175656e7469736d2d382d6f6e65-3" value="CAjypuj" data-devoirs3-option="" data-option-id="CAjypuj" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>An approach to inference built around long-run behavior under repeated sampling.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-6672657175656e7469736d2d382d6f6e65" id="devoirs3-selection-6672657175656e7469736d2d382d6f6e65-4" value="DAkfrvw" data-devoirs3-option="" data-option-id="DAkfrvw" data-feedback="That is random number generation, which is a computational tool rather than an inference framework." data-feedback-html="That is random number generation, which is a computational tool rather than an inference framework.">
+    <span>The process of generating random numbers from a distribution.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;frequentism&quot;*. Mark that one.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">frequentism-8-one</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-8" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-8-tab">
+<p>Only one of the following is a valid description of <em>“exponential distribution”</em>. Mark that one.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="exponential-distribution-8-one" data-feedback-enabled="true" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"exponential distribution"*. Mark that one.</legend>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-6578706f6e656e7469616c2d646973747269627574696f6e2d382d6f6e65" id="devoirs3-selection-6578706f6e656e7469616c2d646973747269627574696f6e2d382d6f6e65-1" value="AAelxul" data-devoirs3-option="" data-option-id="AAelxul" data-feedback="That describes a uniform distribution; the exponential density decreases over waiting time." data-feedback-html="That describes a uniform distribution; the exponential density decreases over waiting time.">
+    <span>A distribution that assigns equal probability to every value in a fixed interval.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-6578706f6e656e7469616c2d646973747269627574696f6e2d382d6f6e65" id="devoirs3-selection-6578706f6e656e7469616c2d646973747269627574696f6e2d382d6f6e65-2" value="BAchovv" data-devoirs3-option="" data-option-id="BAchovv" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A distribution whose density decreases exponentially with the waiting time after an event.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-6578706f6e656e7469616c2d646973747269627574696f6e2d382d6f6e65" id="devoirs3-selection-6578706f6e656e7469616c2d646973747269627574696f6e2d382d6f6e65-3" value="CAnlxfn" data-devoirs3-option="" data-option-id="CAnlxfn" data-feedback="Waiting times in this model are nonnegative, with probability extending toward larger times." data-feedback-html="Waiting times in this model are nonnegative, with probability extending toward larger times.">
+    <span>A model that permits negative waiting times but excludes positive ones.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-6578706f6e656e7469616c2d646973747269627574696f6e2d382d6f6e65" id="devoirs3-selection-6578706f6e656e7469616c2d646973747269627574696f6e2d382d6f6e65-4" value="DAxpoju" data-devoirs3-option="" data-option-id="DAxpoju" data-feedback="The distribution models uncertainty about the waiting time; it does not identify an exact future event time." data-feedback-html="The distribution models uncertainty about the waiting time; it does not identify an exact future event time.">
+    <span>A function that reports the exact date of the next event.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;exponential distribution&quot;*. Mark that one.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">exponential-distribution-8-one</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-9" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-9-tab">
+<p>Two of the following are valid descriptions of <em>“range”</em>. The other three are not. Mark both of the VALID descriptions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="range-8-two" data-feedback-enabled="true" data-multiple="true">
+  <legend class="devoirs3-visually-hidden">Two of the following are valid descriptions of *"range"*. The other three are not. Mark both of the VALID descriptions.</legend>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-72616e67652d382d74776f" id="devoirs3-selection-72616e67652d382d74776f-1" value="AAvnfwk" data-devoirs3-option="" data-option-id="AAvnfwk" data-feedback="A range is an interval of values; it is not a function comparison." data-feedback-html="A range is an interval of values; it is not a function comparison.">
+    <span>The difference between a function’s output and its input.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-72616e67652d382d74776f" id="devoirs3-selection-72616e67652d382d74776f-2" value="BAottst" data-devoirs3-option="" data-option-id="BAottst" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>An interval bounded by lower and upper values used to express uncertainty.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-72616e67652d382d74776f" id="devoirs3-selection-72616e67652d382d74776f-3" value="CAlewgu" data-devoirs3-option="" data-option-id="CAlewgu" data-feedback="A range has endpoints and represents more than one possible value." data-feedback-html="A range has endpoints and represents more than one possible value.">
+    <span>A single best estimate of a quantity with no bounds.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-72616e67652d382d74776f" id="devoirs3-selection-72616e67652d382d74776f-4" value="DAbrttz" data-devoirs3-option="" data-option-id="DAbrttz" data-feedback="That describes spread such as standard deviation; a range specifies two bounds." data-feedback-html="That describes spread such as standard deviation; a range specifies two bounds.">
+    <span>A measure of how far values tend to lie from their mean.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-72616e67652d382d74776f" id="devoirs3-selection-72616e67652d382d74776f-5" value="EAdltum" data-devoirs3-option="" data-option-id="EAdltum" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A compact uncertainty description that identifies a lower and an upper bound.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Two of the following are valid descriptions of *&quot;range&quot;*. The other three are not. Mark both of the VALID descriptions.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">range-8-two</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-10" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-10-tab">
+<p>Only one of the following is a valid description of <em>“bayesian”</em>. Mark that one.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="bayesian-8-one" data-feedback-enabled="true" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"bayesian"*. Mark that one.</legend>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-626179657369616e2d382d6f6e65" id="devoirs3-selection-626179657369616e2d382d6f6e65-1" value="AAufhru" data-devoirs3-option="" data-option-id="AAufhru" data-feedback="Bayesian inference can represent pre-data knowledge with a prior distribution." data-feedback-html="Bayesian inference can represent pre-data knowledge with a prior distribution.">
+    <span>A method that forbids using any knowledge formed before collecting data.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-626179657369616e2d382d6f6e65" id="devoirs3-selection-626179657369616e2d382d6f6e65-2" value="BAyhkcc" data-devoirs3-option="" data-option-id="BAyhkcc" data-feedback="Random number generation can support Bayesian calculations, but it is not the meaning of Bayesian." data-feedback-html="Random number generation can support Bayesian calculations, but it is not the meaning of Bayesian.">
+    <span>A computer routine that generates unpredictable values without a model.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-626179657369616e2d382d6f6e65" id="devoirs3-selection-626179657369616e2d382d6f6e65-3" value="CAesisu" data-devoirs3-option="" data-option-id="CAesisu" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A perspective on inference that combines prior knowledge with evidence from observations.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-626179657369616e2d382d6f6e65" id="devoirs3-selection-626179657369616e2d382d6f6e65-4" value="DAcvlcy" data-devoirs3-option="" data-option-id="DAcvlcy" data-feedback="Bayesian distributions can represent uncertainty about hypotheses and quantities, including unobserved possibilities." data-feedback-html="Bayesian distributions can represent uncertainty about hypotheses and quantities, including unobserved possibilities.">
+    <span>A distribution describing only values observed in the past.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;bayesian&quot;*. Mark that one.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">bayesian-8-one</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-11" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-11-tab">
+<p>Two of the following are valid descriptions of <em>“frequentism”</em>. The other three are not. Mark both of the VALID descriptions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="frequentism-8-two" data-feedback-enabled="true" data-multiple="true">
+  <legend class="devoirs3-visually-hidden">Two of the following are valid descriptions of *"frequentism"*. The other three are not. Mark both of the VALID descriptions.</legend>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6672657175656e7469736d2d382d74776f" id="devoirs3-selection-6672657175656e7469736d2d382d74776f-1" value="AAoeicy" data-devoirs3-option="" data-option-id="AAoeicy" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A framework for statistical inference that emphasizes mathematically provable properties of procedures.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6672657175656e7469736d2d382d74776f" id="devoirs3-selection-6672657175656e7469736d2d382d74776f-2" value="BAlrofe" data-devoirs3-option="" data-option-id="BAlrofe" data-feedback="The chapter says frequentism emphasizes mathematically provable statements about inference." data-feedback-html="The chapter says frequentism emphasizes mathematically provable statements about inference.">
+    <span>A method that never uses mathematical proofs.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6672657175656e7469736d2d382d74776f" id="devoirs3-selection-6672657175656e7469736d2d382d74776f-3" value="CAplrpt" data-devoirs3-option="" data-option-id="CAplrpt" data-feedback="Frequentist statistics is a mathematical framework for inference under uncertainty." data-feedback-html="Frequentist statistics is a mathematical framework for inference under uncertainty.">
+    <span>The belief that uncertainty can never be quantified mathematically.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6672657175656e7469736d2d382d74776f" id="devoirs3-selection-6672657175656e7469736d2d382d74776f-4" value="DArsnqv" data-devoirs3-option="" data-option-id="DArsnqv" data-feedback="Frequentism is a statistical approach, not a label for a confirmed hypothesis." data-feedback-html="Frequentism is a statistical approach, not a label for a confirmed hypothesis.">
+    <span>The name for any hypothesis that has been confirmed as true.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6672657175656e7469736d2d382d74776f" id="devoirs3-selection-6672657175656e7469736d2d382d74776f-5" value="EAhutio" data-devoirs3-option="" data-option-id="EAhutio" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>An approach to inference built around long-run behavior under repeated sampling.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Two of the following are valid descriptions of *&quot;frequentism&quot;*. The other three are not. Mark both of the VALID descriptions.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">frequentism-8-two</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-12" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-12-tab">
+<p>Only one of the following is a valid description of <em>“uncertainty”</em>. Mark that one.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="uncertainty-8-one" data-feedback-enabled="true" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"uncertainty"*. Mark that one.</legend>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-756e6365727461696e74792d382d6f6e65" id="devoirs3-selection-756e6365727461696e74792d382d6f6e65-1" value="AArbhnt" data-devoirs3-option="" data-option-id="AArbhnt" data-feedback="That is variance, a measure of spread, not the broader condition of not knowing a quantity's value precisely." data-feedback-html="That is variance, a measure of spread, not the broader condition of not knowing a quantity’s value precisely.">
+    <span>The square of a distribution’s standard deviation.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-756e6365727461696e74792d382d6f6e65" id="devoirs3-selection-756e6365727461696e74792d382d6f6e65-2" value="BAdzjoq" data-devoirs3-option="" data-option-id="BAdzjoq" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A description of how unsure we are about a quantity’s value.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-756e6365727461696e74792d382d6f6e65" id="devoirs3-selection-756e6365727461696e74792d382d6f6e65-3" value="CAfiojf" data-devoirs3-option="" data-option-id="CAfiojf" data-feedback="A range is one way to express uncertainty; uncertainty itself is not restricted to interval endpoints." data-feedback-html="A range is one way to express uncertainty; uncertainty itself is not restricted to interval endpoints.">
+    <span>The interval between the lowest and highest values a quantity can possibly take.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-756e6365727461696e74792d382d6f6e65" id="devoirs3-selection-756e6365727461696e74792d382d6f6e65-4" value="DAtnxwx" data-devoirs3-option="" data-option-id="DAtnxwx" data-feedback="Units express how a quantity is measured, not how uncertain its value is." data-feedback-html="Units express how a quantity is measured, not how uncertain its value is.">
+    <span>The unit used to measure a quantity, such as dollars or miles.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;uncertainty&quot;*. Mark that one.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">uncertainty-8-one</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-13" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-13-tab">
+<p>Two of the following are valid descriptions of <em>“bayesian”</em>. The other three are not. Mark both of the VALID descriptions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="bayesian-8-two" data-feedback-enabled="true" data-multiple="true">
+  <legend class="devoirs3-visually-hidden">Two of the following are valid descriptions of *"bayesian"*. The other three are not. Mark both of the VALID descriptions.</legend>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-626179657369616e2d382d74776f" id="devoirs3-selection-626179657369616e2d382d74776f-1" value="AAvqdjg" data-devoirs3-option="" data-option-id="AAvqdjg" data-feedback="Bayesian analysis explicitly combines data with assumptions or prior knowledge." data-feedback-html="Bayesian analysis explicitly combines data with assumptions or prior knowledge.">
+    <span>The claim that data alone determine a conclusion without assumptions.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-626179657369616e2d382d74776f" id="devoirs3-selection-626179657369616e2d382d74776f-2" value="BAlcxav" data-devoirs3-option="" data-option-id="BAlcxav" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>An approach to inference that uses distributions to express and update beliefs about hypotheses.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-626179657369616e2d382d74776f" id="devoirs3-selection-626179657369616e2d382d74776f-3" value="CAjcygc" data-devoirs3-option="" data-option-id="CAjcygc" data-feedback="The chapter describes Bayesian reasoning in terms of distributions over hypotheses, not only binary verdicts." data-feedback-html="The chapter describes Bayesian reasoning in terms of distributions over hypotheses, not only binary verdicts.">
+    <span>A school of thought that treats every hypothesis as simply true or false.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-626179657369616e2d382d74776f" id="devoirs3-selection-626179657369616e2d382d74776f-4" value="DAcdeao" data-devoirs3-option="" data-option-id="DAcdeao" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A method of reasoning that updates a probability distribution as data arrive.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-626179657369616e2d382d74776f" id="devoirs3-selection-626179657369616e2d382d74776f-5" value="EAmhnhw" data-devoirs3-option="" data-option-id="EAmhnhw" data-feedback="Bayesian distributions can represent uncertainty about hypotheses and quantities, including unobserved possibilities." data-feedback-html="Bayesian distributions can represent uncertainty about hypotheses and quantities, including unobserved possibilities.">
+    <span>A distribution describing only values observed in the past.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Two of the following are valid descriptions of *&quot;bayesian&quot;*. The other three are not. Mark both of the VALID descriptions.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">bayesian-8-two</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-14" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-14-tab">
+<p>Two of the following are valid descriptions of <em>“probability distributions”</em>. The other three are not. Mark both of the VALID descriptions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="probability-distributions-8-two" data-feedback-enabled="true" data-multiple="true">
+  <legend class="devoirs3-visually-hidden">Two of the following are valid descriptions of *"probability distributions"*. The other three are not. Mark both of the VALID descriptions.</legend>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-70726f626162696c6974792d646973747269627574696f6e732d382d74776f" id="devoirs3-selection-70726f626162696c6974792d646973747269627574696f6e732d382d74776f-1" value="AAvlswf" data-devoirs3-option="" data-option-id="AAvlswf" data-feedback="A data table records observations; a probability distribution assigns relative likelihood to possibilities." data-feedback-html="A data table records observations; a probability distribution assigns relative likelihood to possibilities.">
+    <span>A table of measurements with no indication of how likely they are.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-70726f626162696c6974792d646973747269627574696f6e732d382d74776f" id="devoirs3-selection-70726f626162696c6974792d646973747269627574696f6e732d382d74776f-2" value="BAngiyl" data-devoirs3-option="" data-option-id="BAngiyl" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A way to describe uncertainty across all possible values, rather than only range endpoints.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-70726f626162696c6974792d646973747269627574696f6e732d382d74776f" id="devoirs3-selection-70726f626162696c6974792d646973747269627574696f6e732d382d74776f-3" value="CAtgwvy" data-devoirs3-option="" data-option-id="CAtgwvy" data-feedback="A distribution can describe possible values that have not yet been observed." data-feedback-html="A distribution can describe possible values that have not yet been observed.">
+    <span>A list containing only the values already observed in a sample.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-70726f626162696c6974792d646973747269627574696f6e732d382d74776f" id="devoirs3-selection-70726f626162696c6974792d646973747269627574696f6e732d382d74776f-4" value="DAdoaih" data-devoirs3-option="" data-option-id="DAdoaih" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>Probability models that associate each possible outcome with a measure of its likelihood.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-70726f626162696c6974792d646973747269627574696f6e732d382d74776f" id="devoirs3-selection-70726f626162696c6974792d646973747269627574696f6e732d382d74776f-5" value="EAyqaho" data-devoirs3-option="" data-option-id="EAyqaho" data-feedback="A distribution can represent a hypothesis about observations; it does not prove that hypothesis." data-feedback-html="A distribution can represent a hypothesis about observations; it does not prove that hypothesis.">
+    <span>A claim that a scientific explanation has been proven true.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Two of the following are valid descriptions of *&quot;probability distributions&quot;*. The other three are not. Mark both of the VALID descriptions.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">probability-distributions-8-two</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-15" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-15-tab">
+<p>Only one of the following is a valid description of <em>“normal distribution”</em>. Mark that one.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="normal-distribution-8-one" data-feedback-enabled="true" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"normal distribution"*. Mark that one.</legend>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-6e6f726d616c2d646973747269627574696f6e2d382d6f6e65" id="devoirs3-selection-6e6f726d616c2d646973747269627574696f6e2d382d6f6e65-1" value="AAzjxfd" data-devoirs3-option="" data-option-id="AAzjxfd" data-feedback="That is an ordered dataset; a normal distribution is a probability model." data-feedback-html="That is an ordered dataset; a normal distribution is a probability model.">
+    <span>A collection of observed data values arranged from smallest to largest.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-6e6f726d616c2d646973747269627574696f6e2d382d6f6e65" id="devoirs3-selection-6e6f726d616c2d646973747269627574696f6e2d382d6f6e65-2" value="BAwiaub" data-devoirs3-option="" data-option-id="BAwiaub" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A bell-shaped distribution centered at its mean, with likelihood tapering away from the center.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-6e6f726d616c2d646973747269627574696f6e2d382d6f6e65" id="devoirs3-selection-6e6f726d616c2d646973747269627574696f6e2d382d6f6e65-3" value="CAoapzn" data-devoirs3-option="" data-option-id="CAoapzn" data-feedback="That is random number generation or simulation, not a distribution family." data-feedback-html="That is random number generation or simulation, not a distribution family.">
+    <span>A process for repeatedly drawing numbers from a model.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-6e6f726d616c2d646973747269627574696f6e2d382d6f6e65" id="devoirs3-selection-6e6f726d616c2d646973747269627574696f6e2d382d6f6e65-4" value="DAabcon" data-devoirs3-option="" data-option-id="DAabcon" data-feedback="That describes the general shape of an exponential distribution, not the symmetric normal family." data-feedback-html="That describes the general shape of an exponential distribution, not the symmetric normal family.">
+    <span>A distribution whose likelihood steadily decreases from a starting point and has only positive values.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;normal distribution&quot;*. Mark that one.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">normal-distribution-8-one</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-16" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-16-tab">
+<p>Only one of the following is a valid description of <em>“standard deviation”</em>. Mark that one.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="standard-deviation-8-one" data-feedback-enabled="true" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"standard deviation"*. Mark that one.</legend>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-7374616e646172642d646576696174696f6e2d382d6f6e65" id="devoirs3-selection-7374616e646172642d646576696174696f6e2d382d6f6e65-1" value="AAmmfgs" data-devoirs3-option="" data-option-id="AAmmfgs" data-feedback="That is the exponential distribution's rate parameter, not standard deviation." data-feedback-html="That is the exponential distribution’s rate parameter, not standard deviation.">
+    <span>The rate of events per unit time in an exponential model.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-7374616e646172642d646576696174696f6e2d382d6f6e65" id="devoirs3-selection-7374616e646172642d646576696174696f6e2d382d6f6e65-2" value="BAnnrdv" data-devoirs3-option="" data-option-id="BAnnrdv" data-feedback="Standard deviation is related to variance, not the square of the mean." data-feedback-html="Standard deviation is related to variance, not the square of the mean.">
+    <span>The square of a distribution’s mean.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-7374616e646172642d646576696174696f6e2d382d6f6e65" id="devoirs3-selection-7374616e646172642d646576696174696f6e2d382d6f6e65-3" value="CAnvmvf" data-devoirs3-option="" data-option-id="CAnvmvf" data-feedback="Standard deviation describes spread but does not impose a hard maximum distance." data-feedback-html="Standard deviation describes spread but does not impose a hard maximum distance.">
+    <span>A guaranteed maximum distance of every value from the mean.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-7374616e646172642d646576696174696f6e2d382d6f6e65" id="devoirs3-selection-7374616e646172642d646576696174696f6e2d382d6f6e65-4" value="DApkxup" data-devoirs3-option="" data-option-id="DApkxup" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>The scale parameter that determines how widely a normal distribution extends from its center.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;standard deviation&quot;*. Mark that one.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">standard-deviation-8-one</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-17" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-17-tab">
+<p>Only one of the following is a valid description of <em>“range”</em>. Mark that one.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="range-8-one" data-feedback-enabled="true" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"range"*. Mark that one.</legend>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-72616e67652d382d6f6e65" id="devoirs3-selection-72616e67652d382d6f6e65-1" value="AAvbqio" data-devoirs3-option="" data-option-id="AAvbqio" data-feedback="That is a probability distribution; a range gives only lower and upper values." data-feedback-html="That is a probability distribution; a range gives only lower and upper values.">
+    <span>A function giving the relative probability of every possible value.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-72616e67652d382d6f6e65" id="devoirs3-selection-72616e67652d382d6f6e65-2" value="BAizaip" data-devoirs3-option="" data-option-id="BAizaip" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>The span between two stated endpoints that summarizes possible quantity values.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-72616e67652d382d6f6e65" id="devoirs3-selection-72616e67652d382d6f6e65-3" value="CAkcbnn" data-devoirs3-option="" data-option-id="CAkcbnn" data-feedback="A range can bound a uniform distribution, but the range itself is not a list of outcomes or probabilities." data-feedback-html="A range can bound a uniform distribution, but the range itself is not a list of outcomes or probabilities.">
+    <span>A list of equally likely outcomes from a uniform distribution.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-72616e67652d382d6f6e65" id="devoirs3-selection-72616e67652d382d6f6e65-4" value="DAubzuy" data-devoirs3-option="" data-option-id="DAubzuy" data-feedback="That describes the normal distribution, which can extend beyond a typical range." data-feedback-html="That describes the normal distribution, which can extend beyond a typical range.">
+    <span>A model that gives greater likelihood to values near a central mean.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;range&quot;*. Mark that one.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">range-8-one</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-18" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-18-tab">
+<p>Only one of the following is a valid description of <em>“variance”</em>. Mark that one.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="variance-8-one" data-feedback-enabled="true" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"variance"*. Mark that one.</legend>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-76617269616e63652d382d6f6e65" id="devoirs3-selection-76617269616e63652d382d6f6e65-1" value="AAovmue" data-devoirs3-option="" data-option-id="AAovmue" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>The squared counterpart to standard deviation for describing a distribution’s spread.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-76617269616e63652d382d6f6e65" id="devoirs3-selection-76617269616e63652d382d6f6e65-2" value="BAtbpei" data-devoirs3-option="" data-option-id="BAtbpei" data-feedback="Variance summarizes spread but does not set a hard bound on every observation." data-feedback-html="Variance summarizes spread but does not set a hard bound on every observation.">
+    <span>A guarantee that all observations lie within a fixed distance of the mean.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-76617269616e63652d382d6f6e65" id="devoirs3-selection-76617269616e63652d382d6f6e65-3" value="CAaeybf" data-devoirs3-option="" data-option-id="CAaeybf" data-feedback="Equal likelihood within an interval describes a uniform distribution, not variance." data-feedback-html="Equal likelihood within an interval describes a uniform distribution, not variance.">
+    <span>The parameter that makes all outcomes equally likely within an interval.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-76617269616e63652d382d6f6e65" id="devoirs3-selection-76617269616e63652d382d6f6e65-4" value="DAlfndz" data-devoirs3-option="" data-option-id="DAlfndz" data-feedback="Relative probability describes an outcome's likelihood; variance summarizes distribution spread." data-feedback-html="Relative probability describes an outcome’s likelihood; variance summarizes distribution spread.">
+    <span>A relative probability assigned to one possible outcome.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;variance&quot;*. Mark that one.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">variance-8-one</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-19" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-19-tab">
+<p>Two of the following are valid descriptions of <em>“standard deviation”</em>. The other three are not. Mark both of the VALID descriptions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="standard-deviation-8-two" data-feedback-enabled="true" data-multiple="true">
+  <legend class="devoirs3-visually-hidden">Two of the following are valid descriptions of *"standard deviation"*. The other three are not. Mark both of the VALID descriptions.</legend>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-7374616e646172642d646576696174696f6e2d382d74776f" id="devoirs3-selection-7374616e646172642d646576696174696f6e2d382d74776f-1" value="AAemzri" data-devoirs3-option="" data-option-id="AAemzri" data-feedback="That describes a uniform distribution, not the spread parameter of a normal distribution." data-feedback-html="That describes a uniform distribution, not the spread parameter of a normal distribution.">
+    <span>A parameter that makes every value in a range equally likely.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-7374616e646172642d646576696174696f6e2d382d74776f" id="devoirs3-selection-7374616e646172642d646576696174696f6e2d382d74776f-2" value="BAkgoym" data-devoirs3-option="" data-option-id="BAkgoym" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A parameter indicating the typical spread of values around the distribution’s central value.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-7374616e646172642d646576696174696f6e2d382d74776f" id="devoirs3-selection-7374616e646172642d646576696174696f6e2d382d74776f-3" value="CAgxtao" data-devoirs3-option="" data-option-id="CAgxtao" data-feedback="Standard deviation is related to variance, not the square of the mean." data-feedback-html="Standard deviation is related to variance, not the square of the mean.">
+    <span>The square of a distribution’s mean.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-7374616e646172642d646576696174696f6e2d382d74776f" id="devoirs3-selection-7374616e646172642d646576696174696f6e2d382d74776f-4" value="DAsafun" data-devoirs3-option="" data-option-id="DAsafun" data-feedback="Standard deviation is a distribution parameter, not a comparison between function inputs and outputs." data-feedback-html="Standard deviation is a distribution parameter, not a comparison between function inputs and outputs.">
+    <span>The difference between a model’s output and its input.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-7374616e646172642d646576696174696f6e2d382d74776f" id="devoirs3-selection-7374616e646172642d646576696174696f6e2d382d74776f-5" value="EAiuosl" data-devoirs3-option="" data-option-id="EAiuosl" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>The square root of the variance, used to describe a distribution’s spread.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Two of the following are valid descriptions of *&quot;standard deviation&quot;*. The other three are not. Mark both of the VALID descriptions.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">standard-deviation-8-two</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-20" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-20-tab">
+<p>Only one of the following is a valid description of <em>“random number generation”</em>. Mark that one.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="random-number-generation-8-one" data-feedback-enabled="true" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"random number generation"*. Mark that one.</legend>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-72616e646f6d2d6e756d6265722d67656e65726174696f6e2d382d6f6e65" id="devoirs3-selection-72616e646f6d2d6e756d6265722d67656e65726174696f6e2d382d6f6e65-1" value="AAxnbfl" data-devoirs3-option="" data-option-id="AAxnbfl" data-feedback="Generation samples possible outcomes; it does not observe the entire set or eliminate uncertainty." data-feedback-html="Generation samples possible outcomes; it does not observe the entire set or eliminate uncertainty.">
+    <span>An operation that removes uncertainty by observing every possible outcome.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-72616e646f6d2d6e756d6265722d67656e65726174696f6e2d382d6f6e65" id="devoirs3-selection-72616e646f6d2d6e756d6265722d67656e65726174696f6e2d382d6f6e65-2" value="BAvfgup" data-devoirs3-option="" data-option-id="BAvfgup" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>Generating random inputs, with values more likely when the distribution assigns higher relative probability.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-72616e646f6d2d6e756d6265722d67656e65726174696f6e2d382d6f6e65" id="devoirs3-selection-72616e646f6d2d6e756d6265722d67656e65726174696f6e2d382d6f6e65-3" value="CAveyag" data-devoirs3-option="" data-option-id="CAveyag" data-feedback="Those are data summaries, not the process of generating random values." data-feedback-html="Those are data summaries, not the process of generating random values.">
+    <span>Calculating the average and standard deviation of observed data.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-72616e646f6d2d6e756d6265722d67656e65726174696f6e2d382d6f6e65" id="devoirs3-selection-72616e646f6d2d6e756d6265722d67656e65726174696f6e2d382d6f6e65-4" value="DApsprm" data-devoirs3-option="" data-option-id="DApsprm" data-feedback="That describes a normal distribution, one possible source model for random values." data-feedback-html="That describes a normal distribution, one possible source model for random values.">
+    <span>A distribution family centered at a mean with a standard deviation.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;random number generation&quot;*. Mark that one.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">random-number-generation-8-one</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-21" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-21-tab">
+<p>Only one of the following is a valid description of <em>“probability distributions”</em>. Mark that one.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="probability-distributions-8-one" data-feedback-enabled="true" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"probability distributions"*. Mark that one.</legend>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-70726f626162696c6974792d646973747269627574696f6e732d382d6f6e65" id="devoirs3-selection-70726f626162696c6974792d646973747269627574696f6e732d382d6f6e65-1" value="AAocixp" data-devoirs3-option="" data-option-id="AAocixp" data-feedback="A distribution can represent a hypothesis about observations; it does not prove that hypothesis." data-feedback-html="A distribution can represent a hypothesis about observations; it does not prove that hypothesis.">
+    <span>A claim that a scientific explanation has been proven true.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-70726f626162696c6974792d646973747269627574696f6e732d382d6f6e65" id="devoirs3-selection-70726f626162696c6974792d646973747269627574696f6e732d382d6f6e65-2" value="BAvzwio" data-devoirs3-option="" data-option-id="BAvzwio" data-feedback="A distribution can describe possible values that have not yet been observed." data-feedback-html="A distribution can describe possible values that have not yet been observed.">
+    <span>A list containing only the values already observed in a sample.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-70726f626162696c6974792d646973747269627574696f6e732d382d6f6e65" id="devoirs3-selection-70726f626162696c6974792d646973747269627574696f6e732d382d6f6e65-3" value="CAlibso" data-devoirs3-option="" data-option-id="CAlibso" data-feedback="A range gives two endpoints; a probability distribution represents relative likelihood across possible values." data-feedback-html="A range gives two endpoints; a probability distribution represents relative likelihood across possible values.">
+    <span>A pair of numbers giving only the lower and upper bounds of a range.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-70726f626162696c6974792d646973747269627574696f6e732d382d6f6e65" id="devoirs3-selection-70726f626162696c6974792d646973747269627574696f6e732d382d6f6e65-4" value="DAsnnik" data-devoirs3-option="" data-option-id="DAsnnik" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>Functions assigning relative probabilities to possible values of an uncertain quantity.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;probability distributions&quot;*. Mark that one.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">probability-distributions-8-one</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-22" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-22-tab">
+<p>Two of the following are valid descriptions of <em>“relative probability”</em>. The other three are not. Mark both of the VALID descriptions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="relative-probability-8-two" data-feedback-enabled="true" data-multiple="true">
+  <legend class="devoirs3-visually-hidden">Two of the following are valid descriptions of *"relative probability"*. The other three are not. Mark both of the VALID descriptions.</legend>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-72656c61746976652d70726f626162696c6974792d382d74776f" id="devoirs3-selection-72656c61746976652d70726f626162696c6974792d382d74776f-1" value="AAfacbo" data-devoirs3-option="" data-option-id="AAfacbo" data-feedback="A relative probability is interpreted by comparison with other outputs and is not automatically a percentage." data-feedback-html="A relative probability is interpreted by comparison with other outputs and is not automatically a percentage.">
+    <span>The exact percentage chance of a value, read directly from any distribution output.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-72656c61746976652d70726f626162696c6974792d382d74776f" id="devoirs3-selection-72656c61746976652d70726f626162696c6974792d382d74776f-2" value="BAkyiyb" data-devoirs3-option="" data-option-id="BAkyiyb" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A value indicating the comparative likelihood of one outcome under a probability model.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-72656c61746976652d70726f626162696c6974792d382d74776f" id="devoirs3-selection-72656c61746976652d70726f626162696c6974792d382d74776f-3" value="CAjkeus" data-devoirs3-option="" data-option-id="CAjkeus" data-feedback="A random sample is an outcome; relative probability is the score indicating how likely that outcome is." data-feedback-html="A random sample is an outcome; relative probability is the score indicating how likely that outcome is.">
+    <span>A random sample generated from an uncertain quantity.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-72656c61746976652d70726f626162696c6974792d382d74776f" id="devoirs3-selection-72656c61746976652d70726f626162696c6974792d382d74776f-4" value="DAodygt" data-devoirs3-option="" data-option-id="DAodygt" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A nonnegative number assigned to a possible value to indicate its likelihood relative to other values.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-72656c61746976652d70726f626162696c6974792d382d74776f" id="devoirs3-selection-72656c61746976652d70726f626162696c6974792d382d74776f-5" value="EAtaqec" data-devoirs3-option="" data-option-id="EAtaqec" data-feedback="Relative probability indicates likelihood, not certainty." data-feedback-html="Relative probability indicates likelihood, not certainty.">
+    <span>A fixed guarantee that one particular value will occur.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Two of the following are valid descriptions of *&quot;relative probability&quot;*. The other three are not. Mark both of the VALID descriptions.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">relative-probability-8-two</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-23" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-23-tab">
+<p>Only one of the following is a valid description of <em>“mean”</em>. Mark that one.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="mean-8-one" data-feedback-enabled="true" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"mean"*. Mark that one.</legend>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-6d65616e2d382d6f6e65" id="devoirs3-selection-6d65616e2d382d6f6e65-1" value="AAplmsv" data-devoirs3-option="" data-option-id="AAplmsv" data-feedback="A random draw is a possible observation; the mean is a parameter describing the distribution." data-feedback-html="A random draw is a possible observation; the mean is a parameter describing the distribution.">
+    <span>A random value generated from a probability distribution.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-6d65616e2d382d6f6e65" id="devoirs3-selection-6d65616e2d382d6f6e65-2" value="BAszgeo" data-devoirs3-option="" data-option-id="BAszgeo" data-feedback="Those endpoints define the range of a uniform distribution; the mean is a central value." data-feedback-html="Those endpoints define the range of a uniform distribution; the mean is a central value.">
+    <span>The endpoints that define the possible values in a uniform distribution.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-6d65616e2d382d6f6e65" id="devoirs3-selection-6d65616e2d382d6f6e65-3" value="CAxwiut" data-devoirs3-option="" data-option-id="CAxwiut" data-feedback="That is relative probability; the mean describes a distribution's center." data-feedback-html="That is relative probability; the mean describes a distribution’s center.">
+    <span>A number describing how likely one value is relative to another.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-6d65616e2d382d6f6e65" id="devoirs3-selection-6d65616e2d382d6f6e65-4" value="DAkwpku" data-devoirs3-option="" data-option-id="DAkwpku" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>The average-value parameter of a normal distribution.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;mean&quot;*. Mark that one.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">mean-8-one</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-24" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-24-tab">
+<p>Two of the following are valid descriptions of <em>“simulation”</em>. The other three are not. Mark both of the VALID descriptions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="simulation-8-two" data-feedback-enabled="true" data-multiple="true">
+  <legend class="devoirs3-visually-hidden">Two of the following are valid descriptions of *"simulation"*. The other three are not. Mark both of the VALID descriptions.</legend>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-73696d756c6174696f6e2d382d74776f" id="devoirs3-selection-73696d756c6174696f6e2d382d74776f-1" value="AAorfqc" data-devoirs3-option="" data-option-id="AAorfqc" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A computational technique that propagates uncertain inputs through a model by repeated sampling.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-73696d756c6174696f6e2d382d74776f" id="devoirs3-selection-73696d756c6174696f6e2d382d74776f-2" value="BAjpntd" data-devoirs3-option="" data-option-id="BAjpntd" data-feedback="Simulation evaluates the model on generated inputs to study its outputs." data-feedback-html="Simulation evaluates the model on generated inputs to study its outputs.">
+    <span>A process for drawing a graph without calculating any model outputs.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-73696d756c6174696f6e2d382d74776f" id="devoirs3-selection-73696d756c6174696f6e2d382d74776f-3" value="CAyfjhk" data-devoirs3-option="" data-option-id="CAyfjhk" data-feedback="The chapter presents simulation as a way to handle uncertain calculations that ranges alone cannot reliably solve." data-feedback-html="The chapter presents simulation as a way to handle uncertain calculations that ranges alone cannot reliably solve.">
+    <span>A calculation that multiplies the lower and upper ends of two ranges.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-73696d756c6174696f6e2d382d74776f" id="devoirs3-selection-73696d756c6174696f6e2d382d74776f-4" value="DAilzao" data-devoirs3-option="" data-option-id="DAilzao" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A way to estimate output uncertainty by sampling uncertain inputs from their distributions.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-73696d756c6174696f6e2d382d74776f" id="devoirs3-selection-73696d756c6174696f6e2d382d74776f-5" value="EAiskya" data-devoirs3-option="" data-option-id="EAiskya" data-feedback="Simulation explores outcomes under a model; it does not prove the model correct." data-feedback-html="Simulation explores outcomes under a model; it does not prove the model correct.">
+    <span>A proof that a model’s output is correct for every possible input.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Two of the following are valid descriptions of *&quot;simulation&quot;*. The other three are not. Mark both of the VALID descriptions.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">simulation-8-two</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-25" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-25-tab">
+<p>Two of the following are valid descriptions of <em>“normal distribution”</em>. The other three are not. Mark both of the VALID descriptions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="normal-distribution-8-two" data-feedback-enabled="true" data-multiple="true">
+  <legend class="devoirs3-visually-hidden">Two of the following are valid descriptions of *"normal distribution"*. The other three are not. Mark both of the VALID descriptions.</legend>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6e6f726d616c2d646973747269627574696f6e2d382d74776f" id="devoirs3-selection-6e6f726d616c2d646973747269627574696f6e2d382d74776f-1" value="AAfhhkm" data-devoirs3-option="" data-option-id="AAfhhkm" data-feedback="That is a uniform distribution; a normal distribution gives greater relative probability near its center." data-feedback-html="That is a uniform distribution; a normal distribution gives greater relative probability near its center.">
+    <span>A distribution that makes all values in a bounded interval equally likely.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6e6f726d616c2d646973747269627574696f6e2d382d74776f" id="devoirs3-selection-6e6f726d616c2d646973747269627574696f6e2d382d74776f-2" value="BAaeinh" data-devoirs3-option="" data-option-id="BAaeinh" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A probability model in which values near the center are more likely than values far from it.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6e6f726d616c2d646973747269627574696f6e2d382d74776f" id="devoirs3-selection-6e6f726d616c2d646973747269627574696f6e2d382d74776f-3" value="CAlhxie" data-devoirs3-option="" data-option-id="CAlhxie" data-feedback="Variance is the square of standard deviation and measures spread, not the center." data-feedback-html="Variance is the square of standard deviation and measures spread, not the center.">
+    <span>The square of the standard deviation, used as the distribution’s center.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6e6f726d616c2d646973747269627574696f6e2d382d74776f" id="devoirs3-selection-6e6f726d616c2d646973747269627574696f6e2d382d74776f-4" value="DAcedba" data-devoirs3-option="" data-option-id="DAcedba" data-feedback="That is an ordered dataset; a normal distribution is a probability model." data-feedback-html="That is an ordered dataset; a normal distribution is a probability model.">
+    <span>A collection of observed data values arranged from smallest to largest.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6e6f726d616c2d646973747269627574696f6e2d382d74776f" id="devoirs3-selection-6e6f726d616c2d646973747269627574696f6e2d382d74776f-5" value="EAmeuis" data-devoirs3-option="" data-option-id="EAmeuis" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A symmetric distribution family described by its mean and standard deviation.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Two of the following are valid descriptions of *&quot;normal distribution&quot;*. The other three are not. Mark both of the VALID descriptions.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">normal-distribution-8-two</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-26" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-26-tab">
+<p>Only one of the following is a valid description of <em>“simulation”</em>. Mark that one.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="simulation-8-one" data-feedback-enabled="true" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"simulation"*. Mark that one.</legend>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-73696d756c6174696f6e2d382d6f6e65" id="devoirs3-selection-73696d756c6174696f6e2d382d6f6e65-1" value="AAuwwsn" data-devoirs3-option="" data-option-id="AAuwwsn" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A computational technique that propagates uncertain inputs through a model by repeated sampling.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-73696d756c6174696f6e2d382d6f6e65" id="devoirs3-selection-73696d756c6174696f6e2d382d6f6e65-2" value="BAnnvzj" data-devoirs3-option="" data-option-id="BAnnvzj" data-feedback="One draw can be part of a simulation, but simulation uses model evaluations to reason about output uncertainty." data-feedback-html="One draw can be part of a simulation, but simulation uses model evaluations to reason about output uncertainty.">
+    <span>A single random number generated once from a model.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-73696d756c6174696f6e2d382d6f6e65" id="devoirs3-selection-73696d756c6174696f6e2d382d6f6e65-3" value="CAxkksc" data-devoirs3-option="" data-option-id="CAxkksc" data-feedback="Simulation evaluates the model on generated inputs to study its outputs." data-feedback-html="Simulation evaluates the model on generated inputs to study its outputs.">
+    <span>A process for drawing a graph without calculating any model outputs.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-73696d756c6174696f6e2d382d6f6e65" id="devoirs3-selection-73696d756c6174696f6e2d382d6f6e65-4" value="DAdndpb" data-devoirs3-option="" data-option-id="DAdndpb" data-feedback="That is a probability distribution; simulation uses distributions to generate inputs and explore outputs." data-feedback-html="That is a probability distribution; simulation uses distributions to generate inputs and explore outputs.">
+    <span>A distribution assigning relative probabilities to possible values.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;simulation&quot;*. Mark that one.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">simulation-8-one</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-27" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-27-tab">
+<p>Two of the following are valid descriptions of <em>“random number generation”</em>. The other three are not. Mark both of the VALID descriptions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="random-number-generation-8-two" data-feedback-enabled="true" data-multiple="true">
+  <legend class="devoirs3-visually-hidden">Two of the following are valid descriptions of *"random number generation"*. The other three are not. Mark both of the VALID descriptions.</legend>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-72616e646f6d2d6e756d6265722d67656e65726174696f6e2d382d74776f" id="devoirs3-selection-72616e646f6d2d6e756d6265722d67656e65726174696f6e2d382d74776f-1" value="AAsvmdj" data-devoirs3-option="" data-option-id="AAsvmdj" data-feedback="That reverses a function; random number generation samples inputs or outcomes from a distribution." data-feedback-html="That reverses a function; random number generation samples inputs or outcomes from a distribution.">
+    <span>A method for converting an output back into its original inputs.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-72616e646f6d2d6e756d6265722d67656e65726174696f6e2d382d74776f" id="devoirs3-selection-72616e646f6d2d6e756d6265722d67656e65726174696f6e2d382d74776f-2" value="BAvpzpc" data-devoirs3-option="" data-option-id="BAvpzpc" data-feedback="Random draws represent possibilities under a model; they are not guaranteed forecasts." data-feedback-html="Random draws represent possibilities under a model; they are not guaranteed forecasts.">
+    <span>A guarantee that the next generated value will match the real-world quantity.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-72616e646f6d2d6e756d6265722d67656e65726174696f6e2d382d74776f" id="devoirs3-selection-72616e646f6d2d6e756d6265722d67656e65726174696f6e2d382d74776f-3" value="CApimgt" data-devoirs3-option="" data-option-id="CApimgt" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A computational process for drawing likely values from a probability model.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-72616e646f6d2d6e756d6265722d67656e65726174696f6e2d382d74776f" id="devoirs3-selection-72616e646f6d2d6e756d6265722d67656e65726174696f6e2d382d74776f-4" value="DAjnhdh" data-devoirs3-option="" data-option-id="DAjnhdh" data-feedback="Generated values should reflect the chosen distribution, which need not be uniform." data-feedback-html="Generated values should reflect the chosen distribution, which need not be uniform.">
+    <span>Producing values that are all equally likely regardless of the model.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-72616e646f6d2d6e756d6265722d67656e65726174696f6e2d382d74776f" id="devoirs3-selection-72616e646f6d2d6e756d6265722d67656e65726174696f6e2d382d74776f-5" value="EAqneoa" data-devoirs3-option="" data-option-id="EAqneoa" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>Producing values at random according to a specified probability distribution.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Two of the following are valid descriptions of *&quot;random number generation&quot;*. The other three are not. Mark both of the VALID descriptions.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">random-number-generation-8-two</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-28" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-28-tab">
+<p>Two of the following are valid descriptions of <em>“hypothesis”</em>. The other three are not. Mark both of the VALID descriptions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="hypothesis-8-two" data-feedback-enabled="true" data-multiple="true">
+  <legend class="devoirs3-visually-hidden">Two of the following are valid descriptions of *"hypothesis"*. The other three are not. Mark both of the VALID descriptions.</legend>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6879706f7468657369732d382d74776f" id="devoirs3-selection-6879706f7468657369732d382d74776f-1" value="AAolcuf" data-devoirs3-option="" data-option-id="AAolcuf" data-feedback="A hypothesis is a proposal whose implications can be examined against observations." data-feedback-html="A hypothesis is a proposal whose implications can be examined against observations.">
+    <span>A fact that cannot be questioned or compared with evidence.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6879706f7468657369732d382d74776f" id="devoirs3-selection-6879706f7468657369732d382d74776f-2" value="BAhdwci" data-devoirs3-option="" data-option-id="BAhdwci" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A model-based explanation whose implications can be compared with observed data.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6879706f7468657369732d382d74776f" id="devoirs3-selection-6879706f7468657369732d382d74776f-3" value="CAqqqxt" data-devoirs3-option="" data-option-id="CAqqqxt" data-feedback="Standard deviation measures spread; it is not an explanatory hypothesis." data-feedback-html="Standard deviation measures spread; it is not an explanatory hypothesis.">
+    <span>A rule for calculating the standard deviation of a sample.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6879706f7468657369732d382d74776f" id="devoirs3-selection-6879706f7468657369732d382d74776f-4" value="DAfzvca" data-devoirs3-option="" data-option-id="DAfzvca" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A testable account of a phenomenon that guides interpretation of evidence.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6879706f7468657369732d382d74776f" id="devoirs3-selection-6879706f7468657369732d382d74776f-5" value="EAadxdi" data-devoirs3-option="" data-option-id="EAadxdi" data-feedback="A hypothesis is open to assessment and revision in light of evidence." data-feedback-html="A hypothesis is open to assessment and revision in light of evidence.">
+    <span>A conclusion that must be accepted before any observations are made.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Two of the following are valid descriptions of *&quot;hypothesis&quot;*. The other three are not. Mark both of the VALID descriptions.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">hypothesis-8-two</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-29" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-29-tab">
+<p>Two of the following are valid descriptions of <em>“exponential distribution”</em>. The other three are not. Mark both of the VALID descriptions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="exponential-distribution-8-two" data-feedback-enabled="true" data-multiple="true">
+  <legend class="devoirs3-visually-hidden">Two of the following are valid descriptions of *"exponential distribution"*. The other three are not. Mark both of the VALID descriptions.</legend>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6578706f6e656e7469616c2d646973747269627574696f6e2d382d74776f" id="devoirs3-selection-6578706f6e656e7469616c2d646973747269627574696f6e2d382d74776f-1" value="AAfxknf" data-devoirs3-option="" data-option-id="AAfxknf" data-feedback="The exponential model allows positive waiting times, with likelihood declining rather than ending at a cutoff." data-feedback-html="The exponential model allows positive waiting times, with likelihood declining rather than ending at a cutoff.">
+    <span>A distribution in which all values after the starting event are impossible.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6578706f6e656e7469616c2d646973747269627574696f6e2d382d74776f" id="devoirs3-selection-6578706f6e656e7469616c2d646973747269627574696f6e2d382d74776f-2" value="BAwogiy" data-devoirs3-option="" data-option-id="BAwogiy" data-feedback="The chapter describes the exponential family with a rate parameter; mean waiting time is its reciprocal." data-feedback-html="The chapter describes the exponential family with a rate parameter; mean waiting time is its reciprocal.">
+    <span>A distribution determined by a center and a standard deviation.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6578706f6e656e7469616c2d646973747269627574696f6e2d382d74776f" id="devoirs3-selection-6578706f6e656e7469616c2d646973747269627574696f6e2d382d74776f-3" value="CAhnjda" data-devoirs3-option="" data-option-id="CAhnjda" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A model in which the likelihood of an event in each short interval stays fixed over time.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6578706f6e656e7469616c2d646973747269627574696f6e2d382d74776f" id="devoirs3-selection-6578706f6e656e7469616c2d646973747269627574696f6e2d382d74776f-4" value="DAwcidg" data-devoirs3-option="" data-option-id="DAwcidg" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A probability model often used for the time between randomly occurring events.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6578706f6e656e7469616c2d646973747269627574696f6e2d382d74776f" id="devoirs3-selection-6578706f6e656e7469616c2d646973747269627574696f6e2d382d74776f-5" value="EAiacxy" data-devoirs3-option="" data-option-id="EAiacxy" data-feedback="That describes a normal distribution; the exponential distribution is asymmetric and decays to the right." data-feedback-html="That describes a normal distribution; the exponential distribution is asymmetric and decays to the right.">
+    <span>A symmetric, bell-shaped model centered at its mean.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Two of the following are valid descriptions of *&quot;exponential distribution&quot;*. The other three are not. Mark both of the VALID descriptions.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">exponential-distribution-8-two</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-30" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-30-tab">
+<p>Two of the following are valid descriptions of <em>“mean”</em>. The other three are not. Mark both of the VALID descriptions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-08" data-label="mean-8-two" data-feedback-enabled="true" data-multiple="true">
+  <legend class="devoirs3-visually-hidden">Two of the following are valid descriptions of *"mean"*. The other three are not. Mark both of the VALID descriptions.</legend>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6d65616e2d382d74776f" id="devoirs3-selection-6d65616e2d382d74776f-1" value="AApeaxa" data-devoirs3-option="" data-option-id="AApeaxa" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>The central value around which a normal distribution is arranged.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6d65616e2d382d74776f" id="devoirs3-selection-6d65616e2d382d74776f-2" value="BAxtege" data-devoirs3-option="" data-option-id="BAxtege" data-feedback="Spread is described by the standard deviation; the mean sets the distribution's center." data-feedback-html="Spread is described by the standard deviation; the mean sets the distribution’s center.">
+    <span>The parameter that determines how widely a normal distribution spreads.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6d65616e2d382d74776f" id="devoirs3-selection-6d65616e2d382d74776f-3" value="CAlgdjs" data-devoirs3-option="" data-option-id="CAlgdjs" data-feedback="That is the variance, not the mean." data-feedback-html="That is the variance, not the mean.">
+    <span>The square of the standard deviation.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6d65616e2d382d74776f" id="devoirs3-selection-6d65616e2d382d74776f-4" value="DAqaovi" data-devoirs3-option="" data-option-id="DAqaovi" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>The average-value parameter of a normal distribution.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6d65616e2d382d74776f" id="devoirs3-selection-6d65616e2d382d74776f-5" value="EAdpzgr" data-devoirs3-option="" data-option-id="EAdpzgr" data-feedback="An interval probability is different from the mean parameter." data-feedback-html="An interval probability is different from the mean parameter.">
+    <span>The probability that an observation falls inside a stated interval.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Two of the following are valid descriptions of *&quot;mean&quot;*. The other three are not. Mark both of the VALID descriptions.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">mean-8-two</span>
+</fieldset>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W119
+</script>
+<div id="exercise-loading-indicator" class="exercise-loading-indicator d-none d-flex align-items-center gap-2">
+<div id="exercise-loading-status" class="d-flex gap-2">
+
+</div>
+<div class="spinner-grow spinner-grow-sm">
+
+</div>
+</div>
+<script type="vfs-file">
+W10=
+</script>
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W119
+</script>
+<div id="exercise-loading-indicator" class="exercise-loading-indicator d-none d-flex align-items-center gap-2">
+<div id="exercise-loading-status" class="d-flex gap-2">
+
+</div>
+<div class="spinner-grow spinner-grow-sm">
+
+</div>
+</div>
+<script type="vfs-file">
+W10=
+</script>
+
+</main> <!-- /main -->
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W119
+</script>
+<script type="module">
+if (window.location.protocol === "file:") { alert("The OJS runtime does not work with file:// URLs. Please use a web server to view this document."); }
+window._ojs.paths.runtimeToDoc = "../../VOCABULARY";
+window._ojs.paths.runtimeToRoot = "../..";
+window._ojs.paths.docToRoot = "..";
+window._ojs.selfContained = false;
+window._ojs.runtime.interpretFromScriptTags();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

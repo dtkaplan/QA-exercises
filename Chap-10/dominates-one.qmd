@@ -16,13 +16,13 @@
       objectives.
 ```
 
-Only one of the following is a valid description of dominates. Mark that one.
+Only one of the following is a valid description of *"dominates"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "dominates-10-one",
-  question = "Only one of the following is a valid description of dominates. Mark that one.",
+  question = "Only one of the following is a valid description of *\"dominates\"*. Mark that one.",
   answers = dominates_10_one_choices,
   multiple = FALSE
 )()

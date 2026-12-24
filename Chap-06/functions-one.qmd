@@ -19,13 +19,13 @@
       The machine is an analogy. A function is a mathematical or computing concept and need not be a physical device.
 ```
 
-Only one of the following is a valid description of functions . Mark that one.
+Only one of the following is a valid description of *"functions"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "functions-6-one",
-  question = "Only one of the following is a valid description of functions . Mark that one.",
+  question = "Only one of the following is a valid description of *\"functions\"*. Mark that one.",
   answers = functions_6_one_choices,
   multiple = FALSE
 )()

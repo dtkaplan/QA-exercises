@@ -24,7 +24,7 @@ Explain what the phrase, "Systems have dimensions" means in the terminology of t
 
 ## 3.
 
-A data frameis a storage device. What is stored in a data frame?
+A data frame is a storage device. What is stored in a data frame?
 
 `r devoirs3::devoirs_text("RQ-02-3")`
 
@@ -35,7 +35,7 @@ A data frameis a storage device. What is stored in a data frame?
 
 `r devoirs3::devoirs_text("RQ-02-4")`
 
-## 5.
+## 6.
 
 
 Consider a house as an example of a *system*. Make a list of five or more familiar dimensions of a house.
@@ -45,6 +45,12 @@ Similarly, imagine a data frame storing measured information about each of the h
 Write a meaningful paragraph describing the relationship between your list of dimensions for a single house and the data frame of many houses.  In your paragraph, use each of these words properly in its technical sense: object type, operationalization, variable, specimen, value
 
 `r devoirs3::devoirs_text("RQ-02-5")`
+
+## 7.
+
+{{< include ../Chap-01/seahorse-enjoy-closet.qmd >}}
+
+
 
 
 :::

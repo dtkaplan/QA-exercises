@@ -17,13 +17,13 @@
       refers to having the pure-number dimension, with no combination of base dimensions.
 ```
 
-Only one of the following is a valid description of dimensionless. Mark that one.
+Only one of the following is a valid description of *"dimensionless"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "dimensionless-3-one",
-  question = "Only one of the following is a valid description of dimensionless. Mark that one.",
+  question = "Only one of the following is a valid description of *\"dimensionless\"*. Mark that one.",
   answers = dimensionless_3_one_choices,
   multiple = FALSE
 )()

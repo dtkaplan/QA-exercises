@@ -1,0 +1,57 @@
+---
+title: "*Quantitative Argumentation*"
+subtitle: "Chapter 11 Vocabulary Review"
+filters:
+  - live
+---
+
+```{r include=FALSE}
+source("../_exercise_startup.R")
+```
+
+{{< include ../_extensions/r-wasm/live/_knitr.qmd >}}
+
+```{r include=FALSE}
+library(drill)
+```
+
+`r devoirs3::devoirs_start("QA-vocab-11", feedback=TRUE)`
+
+
+::: {.panel-tabset}
+
+## 1.
+
+{{< include ../Chap-11/likelihood-framework-one.qmd >}}
+
+## 2.
+
+{{< include ../Chap-11/scientific-method-one.qmd >}}
+
+## 3.
+
+{{< include ../Chap-11/likelihood-framework-two.qmd >}}
+
+## 4.
+
+{{< include ../Chap-11/null-hypothesis-two.qmd >}}
+
+## 5.
+
+{{< include ../Chap-11/likelihood-one.qmd >}}
+
+## 6.
+
+{{< include ../Chap-11/null-hypothesis-one.qmd >}}
+
+## 7.
+
+{{< include ../Chap-11/likelihood-two.qmd >}}
+
+## 8.
+
+{{< include ../Chap-11/scientific-method-two.qmd >}}
+
+
+
+:::

@@ -20,13 +20,13 @@
       convert between commensurate units.
 ```
 
-Only one of the following is a valid description of conversion factor. Mark that one.
+Only one of the following is a valid description of *"conversion factor"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "conversion-factor-3-one",
-  question = "Only one of the following is a valid description of conversion factor. Mark that one.",
+  question = "Only one of the following is a valid description of *\"conversion factor\"*. Mark that one.",
   answers = conversion_factor_3_one_choices,
   multiple = FALSE
 )()

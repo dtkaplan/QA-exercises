@@ -44,7 +44,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-ba8f7c244c1f50cbf6c6a3aa3874339a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-bf8f49345ee328fa78402b74928d9a93.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/live-runtime/live-runtime.js" type="module"></script>
+<link href="../site_libs/quarto-contrib/live-runtime/live-runtime.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -72,6 +74,8 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script type="module" src="../site_libs/quarto-ojs/quarto-ojs-runtime.js"></script>
+<link href="../site_libs/quarto-ojs/quarto-ojs.css" rel="stylesheet">
 <script src="../site_libs/quarto-diagram/mermaid.min.js"></script>
 <script src="../site_libs/quarto-diagram/mermaid-init.js"></script>
 <link href="../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
@@ -111,6 +115,7 @@ window.Quarto = {
 };
 </script>
 
+<link rel="stylesheet" href="../styles.css">
 </head>
 
 <body class="quarto-light">
@@ -631,6 +636,33 @@ mode: exercise
   display: none;
 }
 </style>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const pre = document.querySelector(
+    "#exr-jellyfish-open-socks pre.mermaid-js"
+  );
+  if (!pre) return;
+
+  const source = pre.textContent;
+  const host = pre.parentElement;
+  let renderCount = 0;
+
+  document.addEventListener("shown.bs.tab", async (event) => {
+    const selector = event.target.getAttribute("data-bs-target");
+    const panel = selector && document.querySelector(selector);
+    if (!panel?.contains(host)) return;
+
+    const { svg } = await mermaid.mermaidAPI.render(
+      `jellyfish-visible-${++renderCount}`,
+      source,
+      host
+    );
+
+    host.innerHTML = svg;
+    host.querySelector("svg")?.classList.add("mermaid-js");
+  });
+});
+</script>
 <div id="exr-jellyfish-open-socks" class="theorem exercise">
 <p><span class="theorem-title"><strong>Exercise 2</strong></span> &nbsp;</p>
 <div class="cell" data-layout-align="default">
@@ -672,7 +704,7 @@ class Z exogenous
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="jos-1-ekf" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="jos-1-ekf" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6a6f732d312d656b66" id="devoirs3-selection-6a6f732d312d656b66-1" value="AAlzski" data-devoirs3-option="" data-option-id="AAlzski" data-feedback="Correct!" data-feedback-html="Correct!">
@@ -702,7 +734,7 @@ class Z exogenous
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="jos-2-hgw" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="jos-2-hgw" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6a6f732d322d686777" id="devoirs3-selection-6a6f732d322d686777-1" value="AAqoxma" data-devoirs3-option="" data-option-id="AAqoxma" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -731,7 +763,7 @@ class Z exogenous
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="jos-3-s4w" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="jos-3-s4w" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6a6f732d332d733477" id="devoirs3-selection-6a6f732d332d733477-1" value="AAmmkkt" data-devoirs3-option="" data-option-id="AAmmkkt" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -756,7 +788,7 @@ class Z exogenous
 </div>
 </div>
 <ol start="4" type="1">
-<li><span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="True or False question" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="jos-4-dw" data-feedback-enabled="true" data-multiple="false"> <span class="devoirs3-visually-hidden">True or False question</span> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-6a6f732d342d6477" id="devoirs3-selection-6a6f732d342d6477-1" value="AAujbua" data-devoirs3-option="" data-option-id="AAujbua" data-feedback="Nice!"> <span>True</span> </label> or <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-6a6f732d342d6477" id="devoirs3-selection-6a6f732d342d6477-2" value="BAhtbzm" data-devoirs3-option="" data-option-id="BAhtbzm" data-feedback="Sorry"> <span>False</span> </label> ? <span class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></span> <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for True or False question">Clear</button> <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">jos-4-dw</span> </span> Is this collection of functions consistent with the system diagram?
+<li><span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="True or False question" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="jos-4-dw" data-feedback-enabled="false" data-multiple="false"> <span class="devoirs3-visually-hidden">True or False question</span> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-6a6f732d342d6477" id="devoirs3-selection-6a6f732d342d6477-1" value="AAujbua" data-devoirs3-option="" data-option-id="AAujbua" data-feedback="Nice!"> <span>True</span> </label> or <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-6a6f732d342d6477" id="devoirs3-selection-6a6f732d342d6477-2" value="BAhtbzm" data-devoirs3-option="" data-option-id="BAhtbzm" data-feedback="Sorry"> <span>False</span> </label> ? <span class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></span> <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for True or False question">Clear</button> <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">jos-4-dw</span> </span> Is this collection of functions consistent with the system diagram?
 <ol type="i">
 <li>U(W, Y)</li>
 <li>V(U, Y)</li>
@@ -773,7 +805,7 @@ class Z exogenous
 <p>Which are the exogenous quantities?</p>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="jos-5-was" data-feedback-enabled="true" data-multiple="false">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="jos-5-was" data-feedback-enabled="false" data-multiple="false">
   <legend class="devoirs3-visually-hidden">Placeholder for now</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6a6f732d352d776173" id="devoirs3-selection-6a6f732d352d776173-1" value="AAyoten" data-devoirs3-option="" data-option-id="AAyoten" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -838,7 +870,7 @@ Figure&nbsp;1
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="kcc-1-kes" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="kcc-1-kes" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6b63632d312d6b6573" id="devoirs3-selection-6b63632d312d6b6573-1" value="AAnomxo" data-devoirs3-option="" data-option-id="AAnomxo" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -873,7 +905,7 @@ Figure&nbsp;1
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="kcc-2-kes" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="kcc-2-kes" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6b63632d322d6b6573" id="devoirs3-selection-6b63632d322d6b6573-1" value="AAwwvnd" data-devoirs3-option="" data-option-id="AAwwvnd" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -917,31 +949,31 @@ mode: exercise
 <div id="exr-lamb-speak-radio" class="theorem exercise">
 <p><span class="theorem-title"><strong>Exercise 4</strong></span> &nbsp;</p>
 <ol type="1">
-<li>Which kind of scale is this? <img src="../www/scale-log-h1.png" class="img-fluid"> <span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="linear or magnitude question" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="sca-1-iynwq" data-feedback-enabled="true" data-multiple="false"> <span class="devoirs3-visually-hidden">linear or magnitude question</span> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-7363612d312d69796e7771" id="devoirs3-selection-7363612d312d69796e7771-1" value="AAidvav" data-devoirs3-option="" data-option-id="AAidvav" data-feedback="Sorry"> <span>linear</span> </label> or <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-7363612d312d69796e7771" id="devoirs3-selection-7363612d312d69796e7771-2" value="BAubwmt" data-devoirs3-option="" data-option-id="BAubwmt" data-feedback="Nice!"> <span>magnitude</span> </label> <span class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></span> <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for linear or magnitude question">Clear</button> <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">sca-1-iynwq</span> </span></li>
+<li>Which kind of scale is this? <img src="../www/scale-log-h1.png" class="img-fluid"> <span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="linear or magnitude question" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="sca-1-iynwq" data-feedback-enabled="false" data-multiple="false"> <span class="devoirs3-visually-hidden">linear or magnitude question</span> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-7363612d312d69796e7771" id="devoirs3-selection-7363612d312d69796e7771-1" value="AAidvav" data-devoirs3-option="" data-option-id="AAidvav" data-feedback="Sorry"> <span>linear</span> </label> or <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-7363612d312d69796e7771" id="devoirs3-selection-7363612d312d69796e7771-2" value="BAubwmt" data-devoirs3-option="" data-option-id="BAubwmt" data-feedback="Nice!"> <span>magnitude</span> </label> <span class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></span> <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for linear or magnitude question">Clear</button> <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">sca-1-iynwq</span> </span></li>
 </ol>
 <hr>
 <ol start="2" type="1">
-<li>Which kind of scale is this? <img src="../www/scale-lin-v1.png" style="height:40mm"> <span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="linear or magnitude question" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="sca-2-zvcxi" data-feedback-enabled="true" data-multiple="false"> <span class="devoirs3-visually-hidden">linear or magnitude question</span> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-7363612d322d7a76637869" id="devoirs3-selection-7363612d322d7a76637869-1" value="AAosmou" data-devoirs3-option="" data-option-id="AAosmou" data-feedback="Nice!"> <span>linear</span> </label> or <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-7363612d322d7a76637869" id="devoirs3-selection-7363612d322d7a76637869-2" value="BApmlyw" data-devoirs3-option="" data-option-id="BApmlyw" data-feedback="Sorry"> <span>magnitude</span> </label> <span class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></span> <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for linear or magnitude question">Clear</button> <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">sca-2-zvcxi</span> </span></li>
+<li>Which kind of scale is this? <img src="../www/scale-lin-v1.png" style="height:40mm"> <span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="linear or magnitude question" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="sca-2-zvcxi" data-feedback-enabled="false" data-multiple="false"> <span class="devoirs3-visually-hidden">linear or magnitude question</span> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-7363612d322d7a76637869" id="devoirs3-selection-7363612d322d7a76637869-1" value="AAosmou" data-devoirs3-option="" data-option-id="AAosmou" data-feedback="Nice!"> <span>linear</span> </label> or <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-7363612d322d7a76637869" id="devoirs3-selection-7363612d322d7a76637869-2" value="BApmlyw" data-devoirs3-option="" data-option-id="BApmlyw" data-feedback="Sorry"> <span>magnitude</span> </label> <span class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></span> <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for linear or magnitude question">Clear</button> <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">sca-2-zvcxi</span> </span></li>
 </ol>
 <hr>
 <ol start="3" type="1">
-<li>Which kind of scale is this? <img src="../www/scale-lin-h2.png" class="img-fluid"> <span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="linear or magnitude question" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="sca-3-czbtu" data-feedback-enabled="true" data-multiple="false"> <span class="devoirs3-visually-hidden">linear or magnitude question</span> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-7363612d332d637a627475" id="devoirs3-selection-7363612d332d637a627475-1" value="AAozanu" data-devoirs3-option="" data-option-id="AAozanu" data-feedback="Nice!"> <span>linear</span> </label> or <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-7363612d332d637a627475" id="devoirs3-selection-7363612d332d637a627475-2" value="BApoygo" data-devoirs3-option="" data-option-id="BApoygo" data-feedback="Sorry"> <span>magnitude</span> </label> <span class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></span> <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for linear or magnitude question">Clear</button> <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">sca-3-czbtu</span> </span></li>
+<li>Which kind of scale is this? <img src="../www/scale-lin-h2.png" class="img-fluid"> <span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="linear or magnitude question" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="sca-3-czbtu" data-feedback-enabled="false" data-multiple="false"> <span class="devoirs3-visually-hidden">linear or magnitude question</span> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-7363612d332d637a627475" id="devoirs3-selection-7363612d332d637a627475-1" value="AAozanu" data-devoirs3-option="" data-option-id="AAozanu" data-feedback="Nice!"> <span>linear</span> </label> or <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-7363612d332d637a627475" id="devoirs3-selection-7363612d332d637a627475-2" value="BApoygo" data-devoirs3-option="" data-option-id="BApoygo" data-feedback="Sorry"> <span>magnitude</span> </label> <span class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></span> <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for linear or magnitude question">Clear</button> <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">sca-3-czbtu</span> </span></li>
 </ol>
 <hr>
 <ol start="4" type="1">
-<li>Which kind of scale is this? <img src="../www/scale-log-v2.png" style="height:40mm"> <span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="linear or magnitude question" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="sca-4-qnlam" data-feedback-enabled="true" data-multiple="false"> <span class="devoirs3-visually-hidden">linear or magnitude question</span> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-7363612d342d716e6c616d" id="devoirs3-selection-7363612d342d716e6c616d-1" value="AAkeogj" data-devoirs3-option="" data-option-id="AAkeogj" data-feedback="Sorry"> <span>linear</span> </label> or <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-7363612d342d716e6c616d" id="devoirs3-selection-7363612d342d716e6c616d-2" value="BAanupu" data-devoirs3-option="" data-option-id="BAanupu" data-feedback="Nice!"> <span>magnitude</span> </label> <span class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></span> <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for linear or magnitude question">Clear</button> <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">sca-4-qnlam</span> </span></li>
+<li>Which kind of scale is this? <img src="../www/scale-log-v2.png" style="height:40mm"> <span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="linear or magnitude question" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="sca-4-qnlam" data-feedback-enabled="false" data-multiple="false"> <span class="devoirs3-visually-hidden">linear or magnitude question</span> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-7363612d342d716e6c616d" id="devoirs3-selection-7363612d342d716e6c616d-1" value="AAkeogj" data-devoirs3-option="" data-option-id="AAkeogj" data-feedback="Sorry"> <span>linear</span> </label> or <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-7363612d342d716e6c616d" id="devoirs3-selection-7363612d342d716e6c616d-2" value="BAanupu" data-devoirs3-option="" data-option-id="BAanupu" data-feedback="Nice!"> <span>magnitude</span> </label> <span class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></span> <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for linear or magnitude question">Clear</button> <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">sca-4-qnlam</span> </span></li>
 </ol>
 <hr>
 <ol start="5" type="1">
-<li>Which kind of scale is this? <img src="../www/scale-log-h1.png" class="img-fluid"> <span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="linear or magnitude question" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="sca-5-fxpuj" data-feedback-enabled="true" data-multiple="false"> <span class="devoirs3-visually-hidden">linear or magnitude question</span> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-7363612d352d667870756a" id="devoirs3-selection-7363612d352d667870756a-1" value="AAsnlbt" data-devoirs3-option="" data-option-id="AAsnlbt" data-feedback="Sorry"> <span>linear</span> </label> or <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-7363612d352d667870756a" id="devoirs3-selection-7363612d352d667870756a-2" value="BAihpiu" data-devoirs3-option="" data-option-id="BAihpiu" data-feedback="Nice!"> <span>magnitude</span> </label> <span class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></span> <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for linear or magnitude question">Clear</button> <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">sca-5-fxpuj</span> </span></li>
+<li>Which kind of scale is this? <img src="../www/scale-log-h1.png" class="img-fluid"> <span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="linear or magnitude question" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="sca-5-fxpuj" data-feedback-enabled="false" data-multiple="false"> <span class="devoirs3-visually-hidden">linear or magnitude question</span> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-7363612d352d667870756a" id="devoirs3-selection-7363612d352d667870756a-1" value="AAsnlbt" data-devoirs3-option="" data-option-id="AAsnlbt" data-feedback="Sorry"> <span>linear</span> </label> or <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-7363612d352d667870756a" id="devoirs3-selection-7363612d352d667870756a-2" value="BAihpiu" data-devoirs3-option="" data-option-id="BAihpiu" data-feedback="Nice!"> <span>magnitude</span> </label> <span class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></span> <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for linear or magnitude question">Clear</button> <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">sca-5-fxpuj</span> </span></li>
 </ol>
 <hr>
 <ol start="6" type="1">
-<li>Which kind of scale is this? <img src="../www/scale-lin-v2.png" style="height:40mm"> <span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="linear or magnitude question" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="sca-6-zkuxt" data-feedback-enabled="true" data-multiple="false"> <span class="devoirs3-visually-hidden">linear or magnitude question</span> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-7363612d362d7a6b757874" id="devoirs3-selection-7363612d362d7a6b757874-1" value="AAaerku" data-devoirs3-option="" data-option-id="AAaerku" data-feedback="Nice!"> <span>linear</span> </label> or <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-7363612d362d7a6b757874" id="devoirs3-selection-7363612d362d7a6b757874-2" value="BAbizoh" data-devoirs3-option="" data-option-id="BAbizoh" data-feedback="Sorry"> <span>magnitude</span> </label> <span class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></span> <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for linear or magnitude question">Clear</button> <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">sca-6-zkuxt</span> </span></li>
+<li>Which kind of scale is this? <img src="../www/scale-lin-v2.png" style="height:40mm"> <span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="linear or magnitude question" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="sca-6-zkuxt" data-feedback-enabled="false" data-multiple="false"> <span class="devoirs3-visually-hidden">linear or magnitude question</span> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-7363612d362d7a6b757874" id="devoirs3-selection-7363612d362d7a6b757874-1" value="AAaerku" data-devoirs3-option="" data-option-id="AAaerku" data-feedback="Nice!"> <span>linear</span> </label> or <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-7363612d362d7a6b757874" id="devoirs3-selection-7363612d362d7a6b757874-2" value="BAbizoh" data-devoirs3-option="" data-option-id="BAbizoh" data-feedback="Sorry"> <span>magnitude</span> </label> <span class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></span> <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for linear or magnitude question">Clear</button> <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">sca-6-zkuxt</span> </span></li>
 </ol>
 <hr>
 <ol start="7" type="1">
-<li>Which kind of scale is this? <img src="../www/scale-lin-h2.png" class="img-fluid"> <span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="linear or magnitude question" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="sca-7-nhytf" data-feedback-enabled="true" data-multiple="false"> <span class="devoirs3-visually-hidden">linear or magnitude question</span> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-7363612d372d6e68797466" id="devoirs3-selection-7363612d372d6e68797466-1" value="AAjeiwu" data-devoirs3-option="" data-option-id="AAjeiwu" data-feedback="Nice!"> <span>linear</span> </label> or <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-7363612d372d6e68797466" id="devoirs3-selection-7363612d372d6e68797466-2" value="BAcnoji" data-devoirs3-option="" data-option-id="BAcnoji" data-feedback="Sorry"> <span>magnitude</span> </label> <span class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></span> <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for linear or magnitude question">Clear</button> <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">sca-7-nhytf</span> </span></li>
+<li>Which kind of scale is this? <img src="../www/scale-lin-h2.png" class="img-fluid"> <span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="linear or magnitude question" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="sca-7-nhytf" data-feedback-enabled="false" data-multiple="false"> <span class="devoirs3-visually-hidden">linear or magnitude question</span> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-7363612d372d6e68797466" id="devoirs3-selection-7363612d372d6e68797466-1" value="AAjeiwu" data-devoirs3-option="" data-option-id="AAjeiwu" data-feedback="Nice!"> <span>linear</span> </label> or <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-7363612d372d6e68797466" id="devoirs3-selection-7363612d372d6e68797466-2" value="BAcnoji" data-devoirs3-option="" data-option-id="BAcnoji" data-feedback="Sorry"> <span>magnitude</span> </label> <span class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></span> <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for linear or magnitude question">Clear</button> <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">sca-7-nhytf</span> </span></li>
 </ol>
 </div>
 <p><!-- end of exr-lamb-speak-radio --></p>
@@ -1005,7 +1037,7 @@ Figure&nbsp;2
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="msp-1-4lse" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="msp-1-4lse" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6d73702d312d346c7365" id="devoirs3-selection-6d73702d312d346c7365-1" value="AAvqlwh" data-devoirs3-option="" data-option-id="AAvqlwh" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1030,7 +1062,7 @@ Figure&nbsp;2
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="msp-2-sddo" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="msp-2-sddo" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6d73702d322d7364646f" id="devoirs3-selection-6d73702d322d7364646f-1" value="AAchiuv" data-devoirs3-option="" data-option-id="AAchiuv" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1059,7 +1091,7 @@ Figure&nbsp;2
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="msp-3-fhsl" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="msp-3-fhsl" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6d73702d332d6668736c" id="devoirs3-selection-6d73702d332d6668736c-1" value="AAzkvvp" data-devoirs3-option="" data-option-id="AAzkvvp" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1088,7 +1120,7 @@ Figure&nbsp;2
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="msp-4-le4" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="msp-4-le4" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6d73702d342d6c6534" id="devoirs3-selection-6d73702d342d6c6534-1" value="AAtkdwp" data-devoirs3-option="" data-option-id="AAtkdwp" data-feedback="It's smaller than 10 kg, so not the answer to the question." data-feedback-html="It’s smaller than 10 kg, so not the answer to the question.">
@@ -1117,7 +1149,7 @@ Figure&nbsp;2
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="msp-5-odr" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="msp-5-odr" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6d73702d352d6f6472" id="devoirs3-selection-6d73702d352d6f6472-1" value="AAucvao" data-devoirs3-option="" data-option-id="AAucvao" data-feedback="Correct!" data-feedback-html="Correct!">
@@ -1160,7 +1192,7 @@ Figure&nbsp;3
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="msp-6-kew" data-feedback-enabled="true" data-multiple="false">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="msp-6-kew" data-feedback-enabled="false" data-multiple="false">
   <legend class="devoirs3-visually-hidden">Placeholder for now</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6d73702d362d6b6577" id="devoirs3-selection-6d73702d362d6b6577-1" value="AAaeixl" data-devoirs3-option="" data-option-id="AAaeixl" data-feedback="Correct!" data-feedback-html="Correct!">
@@ -1189,7 +1221,7 @@ Figure&nbsp;3
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="msp-7-ese" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="msp-7-ese" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6d73702d372d657365" id="devoirs3-selection-6d73702d372d657365-1" value="AAvfslp" data-devoirs3-option="" data-option-id="AAvfslp" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1250,7 +1282,7 @@ mode: exercise
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="ptb-1-o3f" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="ptb-1-o3f" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-7074622d312d6f3366" id="devoirs3-selection-7074622d312d6f3366-1" value="AAoxcdt" data-devoirs3-option="" data-option-id="AAoxcdt" data-feedback="Correct!" data-feedback-html="Correct!">
@@ -1279,7 +1311,7 @@ mode: exercise
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="ptb-2-fdw" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="ptb-2-fdw" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-7074622d322d666477" id="devoirs3-selection-7074622d322d666477-1" value="AApoqsa" data-devoirs3-option="" data-option-id="AApoqsa" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1311,7 +1343,7 @@ mode: exercise
 <p>3a. <code>92425.01</code></p>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="ptb-3a-clse" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="ptb-3a-clse" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-7074622d33612d636c7365" id="devoirs3-selection-7074622d33612d636c7365-1" value="AAuamxo" data-devoirs3-option="" data-option-id="AAuamxo" data-feedback="Correct!" data-feedback-html="Correct!">
@@ -1358,7 +1390,7 @@ mode: exercise
 <p>3b. <code>0.00314e3</code></p>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="ptb-3b-s3d" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="ptb-3b-s3d" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-7074622d33622d733364" id="devoirs3-selection-7074622d33622d733364-1" value="AAihgac" data-devoirs3-option="" data-option-id="AAihgac" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1405,7 +1437,7 @@ mode: exercise
 <p>3c. <code>1.00026e-3</code></p>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="ptb-3c-s3d" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="ptb-3c-s3d" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-7074622d33632d733364" id="devoirs3-selection-7074622d33632d733364-1" value="AAtfgdz" data-devoirs3-option="" data-option-id="AAtfgdz" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1454,7 +1486,7 @@ mode: exercise
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="ptb-4-dkwd" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="ptb-4-dkwd" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-7074622d342d646b7764" id="devoirs3-selection-7074622d342d646b7764-1" value="AAridte" data-devoirs3-option="" data-option-id="AAridte" data-feedback="Move decimal point on the mantissa one place to the left and, correspondingly, raise the exponent by 1 to get standard form." data-feedback-html="Move decimal point on the mantissa one place to the left and, correspondingly, raise the exponent by 1 to get standard form.">
@@ -1502,7 +1534,7 @@ mode: exercise
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="psp-1-3kdw" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="psp-1-3kdw" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-7073702d312d336b6477" id="devoirs3-selection-7073702d312d336b6477-1" value="AAwfxvr" data-devoirs3-option="" data-option-id="AAwfxvr" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1543,7 +1575,7 @@ mode: exercise
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="psp-2-ired" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="psp-2-ired" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-7073702d322d69726564" id="devoirs3-selection-7073702d322d69726564-1" value="AAniivl" data-devoirs3-option="" data-option-id="AAniivl" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1584,7 +1616,7 @@ mode: exercise
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="psp-3-yseld" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="psp-3-yseld" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-7073702d332d7973656c64" id="devoirs3-selection-7073702d332d7973656c64-1" value="AAqzdcl" data-devoirs3-option="" data-option-id="AAqzdcl" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1626,7 +1658,7 @@ mode: exercise
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="psp-5-2ess" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="psp-5-2ess" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-7073702d352d32657373" id="devoirs3-selection-7073702d352d32657373-1" value="AAxnbst" data-devoirs3-option="" data-option-id="AAxnbst" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1660,7 +1692,7 @@ mode: exercise
 <p><img src="../www/decades-h-1.png" class="img-fluid"></p>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="psp-5-nkvd" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="psp-5-nkvd" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-7073702d352d6e6b7664" id="devoirs3-selection-7073702d352d6e6b7664-1" value="AAhiisv" data-devoirs3-option="" data-option-id="AAhiisv" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1698,7 +1730,7 @@ mode: exercise
 <p><img src="../www/decades-v-1.png" style="height:40mm"></p>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="psp-6-gru" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="psp-6-gru" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-7073702d362d677275" id="devoirs3-selection-7073702d362d677275-1" value="AAkrtcm" data-devoirs3-option="" data-option-id="AAkrtcm" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1750,7 +1782,7 @@ mode: exercise
 <p>On the “log<span class="math inline">\(_10\)</span> lethality” scale, how clean is Mr.&nbsp;Clean?</p>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="spt-1-wlww" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="spt-1-wlww" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-7370742d312d776c7777" id="devoirs3-selection-7370742d312d776c7777-1" value="AAtavvx" data-devoirs3-option="" data-option-id="AAtavvx" data-feedback="Correct!" data-feedback-html="Correct!">
@@ -1807,7 +1839,7 @@ mode: exercise
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="ssc-1-cksw" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="ssc-1-cksw" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-7373632d312d636b7377" id="devoirs3-selection-7373632d312d636b7377-1" value="AAezaqf" data-devoirs3-option="" data-option-id="AAezaqf" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1832,7 +1864,7 @@ mode: exercise
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="ssc-2-gdiw" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="ssc-2-gdiw" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-7373632d322d67646977" id="devoirs3-selection-7373632d322d67646977-1" value="AAryqmm" data-devoirs3-option="" data-option-id="AAryqmm" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1857,7 +1889,7 @@ mode: exercise
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="ssc-3-edke" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="ssc-3-edke" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-7373632d332d65646b65" id="devoirs3-selection-7373632d332d65646b65-1" value="AArzpwt" data-devoirs3-option="" data-option-id="AArzpwt" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1910,7 +1942,7 @@ mode: exercise
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="whk-92-1" data-feedback-enabled="true" data-multiple="false">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="whk-92-1" data-feedback-enabled="false" data-multiple="false">
   <legend class="devoirs3-visually-hidden">Placeholder for now</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-77686b2d39322d31" id="devoirs3-selection-77686b2d39322d31-1" value="AAhpxpk" data-devoirs3-option="" data-option-id="AAhpxpk" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1939,7 +1971,7 @@ mode: exercise
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="whk-92-2" data-feedback-enabled="true" data-multiple="false">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="whk-92-2" data-feedback-enabled="false" data-multiple="false">
   <legend class="devoirs3-visually-hidden">Placeholder for now</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-77686b2d39322d32" id="devoirs3-selection-77686b2d39322d32-1" value="AAxbbxy" data-devoirs3-option="" data-option-id="AAxbbxy" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1976,7 +2008,7 @@ mode: exercise
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="whk-92-4a" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="whk-92-4a" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-77686b2d39322d3461" id="devoirs3-selection-77686b2d39322d3461-1" value="AAbeksu" data-devoirs3-option="" data-option-id="AAbeksu" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -2015,7 +2047,7 @@ mode: exercise
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="whk-92-5" data-feedback-enabled="true" data-multiple="false">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="whk-92-5" data-feedback-enabled="false" data-multiple="false">
   <legend class="devoirs3-visually-hidden">Placeholder for now</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-77686b2d39322d35" id="devoirs3-selection-77686b2d39322d35-1" value="AAiusbx" data-devoirs3-option="" data-option-id="AAiusbx" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -2042,7 +2074,7 @@ mode: exercise
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="whk-92-6" data-feedback-enabled="true" data-multiple="false">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="whk-92-6" data-feedback-enabled="false" data-multiple="false">
   <legend class="devoirs3-visually-hidden">Placeholder for now</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-77686b2d39322d36" id="devoirs3-selection-77686b2d39322d36-1" value="AAhlxpx" data-devoirs3-option="" data-option-id="AAhlxpx" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -2127,7 +2159,7 @@ mode: exercise
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="whk-92-7" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="whk-92-7" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-77686b2d39322d37" id="devoirs3-selection-77686b2d39322d37-1" value="AAnzgfv" data-devoirs3-option="" data-option-id="AAnzgfv" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -2156,7 +2188,7 @@ mode: exercise
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="whk-92-8" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="whk-92-8" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-77686b2d39322d38" id="devoirs3-selection-77686b2d39322d38-1" value="AAtfwfk" data-devoirs3-option="" data-option-id="AAtfwfk" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -2185,7 +2217,7 @@ mode: exercise
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="whk-92-9" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="whk-92-9" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-77686b2d39322d39" id="devoirs3-selection-77686b2d39322d39-1" value="AAetyco" data-devoirs3-option="" data-option-id="AAetyco" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -2245,11 +2277,11 @@ include ../Chap-05/goldfish-cost-bed.qmd
 <ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-2-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-1" role="tab" aria-controls="tabset-2-1" aria-selected="true" href="">Logarithm</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-2" role="tab" aria-controls="tabset-2-2" aria-selected="false" href="">Magnitude</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-3" role="tab" aria-controls="tabset-2-3" aria-selected="false" href="">Order of magnitude</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-4-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-4" role="tab" aria-controls="tabset-2-4" aria-selected="false" href="">Scientific notation</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-5-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-5" role="tab" aria-controls="tabset-2-5" aria-selected="false" href="">Sorting</a></li></ul>
 <div class="tab-content">
 <div id="tabset-2-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-2-1-tab">
-<p>Only one of the following is a valid description of logarithm. Mark that one.</p>
+<p>Only one of the following is a valid description of <em>“logarithm”</em>. Mark that one.</p>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="logarithm-5-one" data-feedback-enabled="true" data-multiple="false">
-  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of logarithm. Mark that one.</legend>
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="logarithm-5-one" data-feedback-enabled="false" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"logarithm"*. Mark that one.</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6c6f6761726974686d2d352d6f6e65" id="devoirs3-selection-6c6f6761726974686d2d352d6f6e65-1" value="AAqkjdt" data-devoirs3-option="" data-option-id="AAqkjdt" data-feedback="This describes argumentation, not logarithm. In this chapter, logarithm refers to a number format that condenses scientific notation into a single magnitude value." data-feedback-html="This describes argumentation, not logarithm. In this chapter, logarithm refers to a number format that condenses scientific notation into a single magnitude value.">
     <span>The process of constructing good arguments from evidence and reasoning.</span>
@@ -2267,18 +2299,18 @@ include ../Chap-05/goldfish-cost-bed.qmd
     <span>A factor-of-ten scale used to describe how much larger or smaller one number is than another.</span>
   </label>
   <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
-  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of logarithm. Mark that one.">Clear</button>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;logarithm&quot;*. Mark that one.">Clear</button>
   <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">logarithm-5-one</span>
 </fieldset>
 </div>
 </div>
 </div>
 <div id="tabset-2-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-2-tab">
-<p>Only one of the following is a valid description of magnitude. Mark that one.</p>
+<p>Only one of the following is a valid description of <em>“magnitude”</em>. Mark that one.</p>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="magnitude-5-one" data-feedback-enabled="true" data-multiple="false">
-  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of magnitude. Mark that one.</legend>
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="magnitude-5-one" data-feedback-enabled="false" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"magnitude"*. Mark that one.</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6d61676e69747564652d352d6f6e65" id="devoirs3-selection-6d61676e69747564652d352d6f6e65-1" value="AAnexeo" data-devoirs3-option="" data-option-id="AAnexeo" data-feedback="Correct." data-feedback-html="Correct.">
     <span>The scale position that indicates a number’s size across powers of ten.</span>
@@ -2296,18 +2328,18 @@ include ../Chap-05/goldfish-cost-bed.qmd
     <span>Arranging values in order so their relative sizes are easier to compare.</span>
   </label>
   <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
-  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of magnitude. Mark that one.">Clear</button>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;magnitude&quot;*. Mark that one.">Clear</button>
   <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">magnitude-5-one</span>
 </fieldset>
 </div>
 </div>
 </div>
 <div id="tabset-2-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-3-tab">
-<p>Only one of the following is a valid description of order of magnitude. Mark that one.</p>
+<p>Only one of the following is a valid description of <em>“order of magnitude”</em>. Mark that one.</p>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="order-of-magnitude-5-one" data-feedback-enabled="true" data-multiple="false">
-  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of order of magnitude. Mark that one.</legend>
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="order-of-magnitude-5-one" data-feedback-enabled="false" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"order of magnitude"*. Mark that one.</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6f726465722d6f662d6d61676e69747564652d352d6f6e65" id="devoirs3-selection-6f726465722d6f662d6d61676e69747564652d352d6f6e65-1" value="AAmgzfe" data-devoirs3-option="" data-option-id="AAmgzfe" data-feedback="Correct." data-feedback-html="Correct.">
     <span>A factor-of-ten scale used to describe how much larger or smaller one number is than another.</span>
@@ -2325,18 +2357,18 @@ include ../Chap-05/goldfish-cost-bed.qmd
     <span>The facts, beliefs, assumptions, and observations available at the start of reasoning.</span>
   </label>
   <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
-  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of order of magnitude. Mark that one.">Clear</button>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;order of magnitude&quot;*. Mark that one.">Clear</button>
   <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">order-of-magnitude-5-one</span>
 </fieldset>
 </div>
 </div>
 </div>
 <div id="tabset-2-4" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-4-tab">
-<p>Only one of the following is a valid description of scientific notation. Mark that one.</p>
+<p>Only one of the following is a valid description of <em>“scientific notation”</em>. Mark that one.</p>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="scientific-notation-5-one" data-feedback-enabled="true" data-multiple="false">
-  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of scientific notation. Mark that one.</legend>
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="scientific-notation-5-one" data-feedback-enabled="false" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"scientific notation"*. Mark that one.</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-736369656e74696669632d6e6f746174696f6e2d352d6f6e65" id="devoirs3-selection-736369656e74696669632d6e6f746174696f6e2d352d6f6e65-1" value="AAagini" data-devoirs3-option="" data-option-id="AAagini" data-feedback="Correct." data-feedback-html="Correct.">
     <span>A way to write very large or small values without listing many zeros.</span>
@@ -2354,18 +2386,18 @@ include ../Chap-05/goldfish-cost-bed.qmd
     <span>Fast, broadly applicable reasoning that uses useful but fallible rules of thumb.</span>
   </label>
   <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
-  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of scientific notation. Mark that one.">Clear</button>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;scientific notation&quot;*. Mark that one.">Clear</button>
   <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">scientific-notation-5-one</span>
 </fieldset>
 </div>
 </div>
 </div>
 <div id="tabset-2-5" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-5-tab">
-<p>Only one of the following is a valid description of sorting. Mark that one.</p>
+<p>Only one of the following is a valid description of <em>“sorting”</em>. Mark that one.</p>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="sorting-5-one" data-feedback-enabled="true" data-multiple="false">
-  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of sorting. Mark that one.</legend>
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-05" data-label="sorting-5-one" data-feedback-enabled="false" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"sorting"*. Mark that one.</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-736f7274696e672d352d6f6e65" id="devoirs3-selection-736f7274696e672d352d6f6e65-1" value="AAuyurp" data-devoirs3-option="" data-option-id="AAuyurp" data-feedback="This describes quantitative models, not sorting. In this chapter, sorting refers to arranging values in order so their relative sizes are easier to compare." data-feedback-html="This describes quantitative models, not sorting. In this chapter, sorting refers to arranging values in order so their relative sizes are easier to compare.">
     <span>Models built from mathematical components to support reasoning about real-world situations.</span>
@@ -2383,7 +2415,7 @@ include ../Chap-05/goldfish-cost-bed.qmd
     <span>Rearranging records according to a value, such as GDP, to support visual comparison.</span>
   </label>
   <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
-  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of sorting. Mark that one.">Clear</button>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;sorting&quot;*. Mark that one.">Clear</button>
   <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">sorting-5-one</span>
 </fieldset>
 </div>
@@ -2396,8 +2428,33 @@ include ../Chap-05/goldfish-cost-bed.qmd
 </div>
 
 
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W119
+</script>
+<div id="exercise-loading-indicator" class="exercise-loading-indicator d-none d-flex align-items-center gap-2">
+<div id="exercise-loading-status" class="d-flex gap-2">
+
+</div>
+<div class="spinner-grow spinner-grow-sm">
+
+</div>
+</div>
+<script type="vfs-file">
+W10=
+</script>
 
 </main> <!-- /main -->
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W119
+</script>
+<script type="module">
+if (window.location.protocol === "file:") { alert("The OJS runtime does not work with file:// URLs. Please use a web server to view this document."); }
+window._ojs.paths.runtimeToDoc = "../../EXERCISES";
+window._ojs.paths.runtimeToRoot = "../..";
+window._ojs.paths.docToRoot = "..";
+window._ojs.selfContained = false;
+window._ojs.runtime.interpretFromScriptTags();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

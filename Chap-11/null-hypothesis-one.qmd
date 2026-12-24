@@ -17,13 +17,13 @@
       effect.
 ```
 
-Only one of the following is a valid description of null hypothesis. Mark that one.
+Only one of the following is a valid description of *"null hypothesis"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "null-hypothesis-11-one",
-  question = "Only one of the following is a valid description of null hypothesis. Mark that one.",
+  question = "Only one of the following is a valid description of *\"null hypothesis\"*. Mark that one.",
   answers = null_hypothesis_11_one_choices,
   multiple = FALSE
 )()

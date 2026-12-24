@@ -10,6 +10,34 @@ mode: exercise
 
 {{< include ../exercise-header.qmd >}}
 
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const pre = document.querySelector(
+    "#exr-jellyfish-open-socks pre.mermaid-js"
+  );
+  if (!pre) return;
+
+  const source = pre.textContent;
+  const host = pre.parentElement;
+  let renderCount = 0;
+
+  document.addEventListener("shown.bs.tab", async (event) => {
+    const selector = event.target.getAttribute("data-bs-target");
+    const panel = selector && document.querySelector(selector);
+    if (!panel?.contains(host)) return;
+
+    const { svg } = await mermaid.mermaidAPI.render(
+      `jellyfish-visible-${++renderCount}`,
+      source,
+      host
+    );
+
+    host.innerHTML = svg;
+    host.querySelector("svg")?.classList.add("mermaid-js");
+  });
+});
+</script>
+
 
 ::: {#exr-jellyfish-open-socks}
 

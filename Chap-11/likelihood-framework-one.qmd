@@ -16,13 +16,13 @@
     feedback: Correct.
 ```
 
-Only one of the following is a valid description of likelihood framework. Mark that one.
+Only one of the following is a valid description of *"likelihood framework"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "likelihood-framework-11-one",
-  question = "Only one of the following is a valid description of likelihood framework. Mark that one.",
+  question = "Only one of the following is a valid description of *\"likelihood framework\"*. Mark that one.",
   answers = likelihood_framework_11_one_choices,
   multiple = FALSE
 )()

@@ -22,13 +22,13 @@
       refers to fundamental dimensions from which derived dimensions are formed.
 ```
 
-Two of the following are valid descriptions of base dimensions. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"base dimensions"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "base-dimensions-3-two",
-  question = "Two of the following are valid descriptions of base dimensions. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"base dimensions\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = base_dimensions_3_two_choices,
   multiple = TRUE
 )()

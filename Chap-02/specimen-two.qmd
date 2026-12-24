@@ -20,13 +20,13 @@
     feedback: Correct.
 ```
 
-Two of the following are valid descriptions of specimen. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"specimen"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "specimen-2-two",
-  question = "Two of the following are valid descriptions of specimen. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"specimen\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = specimen_2_two_choices,
   multiple = TRUE
 )()

@@ -17,13 +17,13 @@
       rather than relying on category names.
 ```
 
-Only one of the following is a valid description of unsupervised learning. Mark that one.
+Only one of the following is a valid description of *"unsupervised learning"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "unsupervised-learning-16-one",
-  question = "Only one of the following is a valid description of unsupervised learning. Mark that one.",
+  question = "Only one of the following is a valid description of *\"unsupervised learning\"*. Mark that one.",
   answers = unsupervised_learning_16_one_choices,
   multiple = FALSE
 )()

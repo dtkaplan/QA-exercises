@@ -1,0 +1,57 @@
+---
+title: "*Quantitative Argumentation*"
+subtitle: "Chapter 15 Vocabulary Review"
+filters:
+  - live
+---
+
+```{r include=FALSE}
+source("../_exercise_startup.R")
+```
+
+{{< include ../_extensions/r-wasm/live/_knitr.qmd >}}
+
+```{r include=FALSE}
+library(drill)
+```
+
+`r devoirs3::devoirs_start("QA-vocab-15", feedback=TRUE)`
+
+
+::: {.panel-tabset}
+
+## 1.
+
+{{< include ../Chap-15/incidence-two.qmd >}}
+
+## 2.
+
+{{< include ../Chap-15/anti-differentiation-one.qmd >}}
+
+## 3.
+
+{{< include ../Chap-15/integration-two.qmd >}}
+
+## 4.
+
+{{< include ../Chap-15/incidence-one.qmd >}}
+
+## 5.
+
+{{< include ../Chap-15/accumulation-two.qmd >}}
+
+## 6.
+
+{{< include ../Chap-15/integration-one.qmd >}}
+
+## 7.
+
+{{< include ../Chap-15/anti-differentiation-two.qmd >}}
+
+## 8.
+
+{{< include ../Chap-15/accumulation-one.qmd >}}
+
+
+
+:::

@@ -19,13 +19,13 @@
     feedback: Relative probability indicates likelihood, not certainty.
 ```
 
-Two of the following are valid descriptions of relative probability. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"relative probability"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "relative-probability-8-two",
-  question = "Two of the following are valid descriptions of relative probability. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"relative probability\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = relative_probability_8_two_choices,
   multiple = TRUE
 )()

@@ -20,13 +20,13 @@
       and alignments in text to generate language.
 ```
 
-Only one of the following is a valid description of Large language model (LLM). Mark that one.
+Only one of the following is a valid description of *"Large language model (LLM)"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "large-language-model-llm-1-one",
-  question = "Only one of the following is a valid description of Large language model (LLM). Mark that one.",
+  question = "Only one of the following is a valid description of *\"Large language model (LLM)\"*. Mark that one.",
   answers = large_language_model_llm_1_one_choices,
   multiple = FALSE
 )()

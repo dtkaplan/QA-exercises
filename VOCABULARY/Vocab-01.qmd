@@ -1,0 +1,89 @@
+---
+title: "*Quantitative Argumentation*"
+subtitle: "Chapter 1 Vocabulary Review"
+filters:
+  - live
+---
+
+```{r include=FALSE}
+source("../_exercise_startup.R")
+```
+
+{{< include ../_extensions/r-wasm/live/_knitr.qmd >}}
+
+```{r include=FALSE}
+library(drill)
+```
+
+`r devoirs3::devoirs_start("QA-vocab-01", feedback=TRUE)`
+
+
+::: {.panel-tabset}
+
+## 1.
+
+{{< include ../Chap-01/sir-model-one.qmd >}}
+
+## 2.
+
+{{< include ../Chap-01/quantitative-models-two.qmd >}}
+
+## 3.
+
+{{< include ../Chap-01/sir-model-two.qmd >}}
+
+## 4.
+
+{{< include ../Chap-01/models-two.qmd >}}
+
+## 5.
+
+{{< include ../Chap-01/argumentation-two.qmd >}}
+
+## 6.
+
+{{< include ../Chap-01/large-language-model-llm-two.qmd >}}
+
+## 7.
+
+{{< include ../Chap-01/argumentation-one.qmd >}}
+
+## 8.
+
+{{< include ../Chap-01/formal-reasoning-one.qmd >}}
+
+## 9.
+
+{{< include ../Chap-01/givens-two.qmd >}}
+
+## 10.
+
+{{< include ../Chap-01/heuristic-reasoning-one.qmd >}}
+
+## 11.
+
+{{< include ../Chap-01/models-one.qmd >}}
+
+## 12.
+
+{{< include ../Chap-01/large-language-model-llm-one.qmd >}}
+
+## 13.
+
+{{< include ../Chap-01/givens-one.qmd >}}
+
+## 14.
+
+{{< include ../Chap-01/formal-reasoning-two.qmd >}}
+
+## 15.
+
+{{< include ../Chap-01/quantitative-models-one.qmd >}}
+
+## 16.
+
+{{< include ../Chap-01/heuristic-reasoning-two.qmd >}}
+
+
+
+:::

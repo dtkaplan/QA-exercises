@@ -14,51 +14,51 @@ source("../_exercise_startup.R")
 
 ::: {.panel-tabset}
 
-## 1
+## 6.A.1
 
 {{< include ../Chap-06/tiger-lick-window.qmd >}}
 
-## 2
+## 6.A.2
 
 {{< include ../Chap-06/fir-wish-table.qmd >}}
 
-## 3
+## 6.A.3
 
 {{< include ../Chap-06/maple-burn-knife.qmd >}}
 
-## 4
+## 6.A.4
 
 {{< include ../Chap-06/maple-send-ship.qmd >}}
 
-## 5
+## 6.A.5
 
 {{< include ../Chap-06/panda-run-magnet.qmd >}}
 
-## 6
+## 6.A.6
 
 {{< include ../Chap-06/seal-ride-book.qmd >}}
 
-## 7
+## 6.A.7
 
 {{< include ../Chap-06/seaweed-build-jacket.qmd >}}
 
-## 8
+## 6.A.8
 
 {{< include ../Chap-06/spruce-refer-bulb.qmd >}}
 
-## 9
+## 6.A.9
 
 {{< include ../Chap-06/spruce-talk-sheet.qmd >}}
 
-## 10
+## 6.A.10
 
 {{< include ../Chap-06/squirrel-put-map.qmd >}}
 
-## 11
+## 6.A.11
 
 {{< include ../Chap-06/tiger-build-stair.qmd >}}
 
-## 12
+## 6.A.12
 
 {{< include ../Chap-06/dolphin-enjoy-kitchen.qmd >}}
 :::

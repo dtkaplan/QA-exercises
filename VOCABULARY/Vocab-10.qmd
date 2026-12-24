@@ -1,0 +1,97 @@
+---
+title: "*Quantitative Argumentation*"
+subtitle: "Chapter 10 Vocabulary Review"
+filters:
+  - live
+---
+
+```{r include=FALSE}
+source("../_exercise_startup.R")
+```
+
+{{< include ../_extensions/r-wasm/live/_knitr.qmd >}}
+
+```{r include=FALSE}
+library(drill)
+```
+
+`r devoirs3::devoirs_start("QA-vocab-10", feedback=TRUE)`
+
+
+::: {.panel-tabset}
+
+## 1.
+
+{{< include ../Chap-10/argmax-two.qmd >}}
+
+## 2.
+
+{{< include ../Chap-10/objective-function-two.qmd >}}
+
+## 3.
+
+{{< include ../Chap-10/minimum-one.qmd >}}
+
+## 4.
+
+{{< include ../Chap-10/maximum-two.qmd >}}
+
+## 5.
+
+{{< include ../Chap-10/incommensurate-two.qmd >}}
+
+## 6.
+
+{{< include ../Chap-10/objective-function-one.qmd >}}
+
+## 7.
+
+{{< include ../Chap-10/trade-off-one.qmd >}}
+
+## 8.
+
+{{< include ../Chap-10/incommensurate-one.qmd >}}
+
+## 9.
+
+{{< include ../Chap-10/argmin-two.qmd >}}
+
+## 10.
+
+{{< include ../Chap-10/dominates-two.qmd >}}
+
+## 11.
+
+{{< include ../Chap-10/trade-off-two.qmd >}}
+
+## 12.
+
+{{< include ../Chap-10/dominates-one.qmd >}}
+
+## 13.
+
+{{< include ../Chap-10/shadow-price-two.qmd >}}
+
+## 14.
+
+{{< include ../Chap-10/argmin-one.qmd >}}
+
+## 15.
+
+{{< include ../Chap-10/shadow-price-one.qmd >}}
+
+## 16.
+
+{{< include ../Chap-10/argmax-one.qmd >}}
+
+## 17.
+
+{{< include ../Chap-10/minimum-two.qmd >}}
+
+## 18.
+
+{{< include ../Chap-10/maximum-one.qmd >}}
+
+
+
+:::

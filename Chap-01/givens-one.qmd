@@ -20,13 +20,13 @@
       start of reasoning.
 ```
 
-Only one of the following is a valid description of givens. Mark that one.
+Only one of the following is a valid description of *"givens"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "givens-1-one",
-  question = "Only one of the following is a valid description of givens. Mark that one.",
+  question = "Only one of the following is a valid description of *\"givens\"*. Mark that one.",
   answers = givens_1_one_choices,
   multiple = FALSE
 )()

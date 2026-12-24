@@ -23,13 +23,13 @@
     feedback: Correct.
 ```
 
-Two of the following are valid descriptions of worth. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"worth"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "worth-3-two",
-  question = "Two of the following are valid descriptions of worth. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"worth\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = worth_3_two_choices,
   multiple = TRUE
 )()

@@ -20,13 +20,13 @@
       not only time or motion.
 ```
 
-Two of the following are valid descriptions of calculus. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"calculus"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "calculus-14-two",
-  question = "Two of the following are valid descriptions of calculus. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"calculus\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = calculus_14_two_choices,
   multiple = TRUE
 )()

@@ -17,13 +17,13 @@
       choices.
 ```
 
-Only one of the following is a valid description of objective function. Mark that one.
+Only one of the following is a valid description of *"objective function"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "objective-function-10-one",
-  question = "Only one of the following is a valid description of objective function. Mark that one.",
+  question = "Only one of the following is a valid description of *\"objective function\"*. Mark that one.",
   answers = objective_function_10_one_choices,
   multiple = FALSE
 )()

@@ -22,13 +22,13 @@
       Good. This is indeed an invalid description. Why? A system is an organized framework of interconnected elements, not merely one isolated output.
 ```
 
-Two of the following are valid descriptions of system . The other three are not. Mark all three of the INVALID descriptions.
+Two of the following are valid descriptions of *"system"*. The other three are not. Mark all three of the INVALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "system-6-two",
-  question = "Two of the following are valid descriptions of system . The other three are not. Mark all three of the INVALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"system\"*. The other three are not. Mark all three of the INVALID descriptions.",
   answers = system_6_two_choices,
   multiple = TRUE
 )()

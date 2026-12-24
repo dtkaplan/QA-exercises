@@ -1,0 +1,65 @@
+---
+title: "*Quantitative Argumentation*"
+subtitle: "Chapter 6 Vocabulary Review"
+filters:
+  - live
+---
+
+```{r include=FALSE}
+source("../_exercise_startup.R")
+```
+
+{{< include ../_extensions/r-wasm/live/_knitr.qmd >}}
+
+```{r include=FALSE}
+library(drill)
+```
+
+`r devoirs3::devoirs_start("QA-vocab-06", feedback=TRUE)`
+
+
+::: {.panel-tabset}
+
+## 1.
+
+{{< include ../Chap-06/arg-one.qmd >}}
+
+## 2.
+
+{{< include ../Chap-06/system-one.qmd >}}
+
+## 3.
+
+{{< include ../Chap-06/functions-one.qmd >}}
+
+## 4.
+
+{{< include ../Chap-06/algorithm-two.qmd >}}
+
+## 5.
+
+{{< include ../Chap-06/exogenous-two.qmd >}}
+
+## 6.
+
+{{< include ../Chap-06/arg-two.qmd >}}
+
+## 7.
+
+{{< include ../Chap-06/system-two.qmd >}}
+
+## 8.
+
+{{< include ../Chap-06/exogenous-one.qmd >}}
+
+## 9.
+
+{{< include ../Chap-06/algorithm-one.qmd >}}
+
+## 10.
+
+{{< include ../Chap-06/functions-two.qmd >}}
+
+
+
+:::

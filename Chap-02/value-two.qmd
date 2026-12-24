@@ -22,13 +22,13 @@
       the entry at the intersection of one specimen and one variable in a data frame.
 ```
 
-Two of the following are valid descriptions of value. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"value"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "value-2-two",
-  question = "Two of the following are valid descriptions of value. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"value\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = value_2_two_choices,
   multiple = TRUE
 )()

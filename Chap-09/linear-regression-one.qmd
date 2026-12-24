@@ -17,13 +17,13 @@
       linear combination.
 ```
 
-Only one of the following is a valid description of linear regression. Mark that one.
+Only one of the following is a valid description of *"linear regression"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "linear-regression-9-one",
-  question = "Only one of the following is a valid description of linear regression. Mark that one.",
+  question = "Only one of the following is a valid description of *\"linear regression\"*. Mark that one.",
   answers = linear_regression_9_one_choices,
   multiple = FALSE
 )()

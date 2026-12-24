@@ -16,13 +16,13 @@
       best input settings.
 ```
 
-Only one of the following is a valid description of optimization. Mark that one.
+Only one of the following is a valid description of *"optimization"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "optimization-16-one",
-  question = "Only one of the following is a valid description of optimization. Mark that one.",
+  question = "Only one of the following is a valid description of *\"optimization\"*. Mark that one.",
   answers = optimization_16_one_choices,
   multiple = FALSE
 )()

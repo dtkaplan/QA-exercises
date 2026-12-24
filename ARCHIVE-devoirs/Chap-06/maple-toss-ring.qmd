@@ -11,6 +11,32 @@ topic: "cyclic diagrams"
 
 {{< include ../exercise-header.qmd >}}
 
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const pre = document.querySelector(
+    "#exr-maple-toss-ring pre.mermaid-js"
+  );
+  if (!pre) return;
+
+  const source = pre.textContent;
+  const host = pre.parentElement;
+  let renderCount = 0;
+
+  document.addEventListener("shown.bs.tab", async (event) => {
+    const selector = event.target.getAttribute("data-bs-target");
+    const panel = selector && document.querySelector(selector);
+    if (!panel?.contains(host)) return;
+
+    const { svg } = await mermaid.mermaidAPI.render(
+      source,
+      host
+    );
+
+    host.innerHTML = svg;
+    host.querySelector("svg")?.classList.add("mermaid-js");
+  });
+});
+</script>
 
 ::: {#exr-maple-toss-ring}
 The influence diagrams in `r xf("sec-functions")` all had connections leading from one node to another, but in no case would following the connections bring you back in a loop to an earlier node.

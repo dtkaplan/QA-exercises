@@ -20,13 +20,13 @@
       as a mantissa multiplied by a power of ten.
 ```
 
-Only one of the following is a valid description of scientific notation. Mark that one.
+Only one of the following is a valid description of *"scientific notation"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "scientific-notation-5-one",
-  question = "Only one of the following is a valid description of scientific notation. Mark that one.",
+  question = "Only one of the following is a valid description of *\"scientific notation\"*. Mark that one.",
   answers = scientific_notation_5_one_choices,
   multiple = FALSE
 )()

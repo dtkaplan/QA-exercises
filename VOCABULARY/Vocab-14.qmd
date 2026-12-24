@@ -1,0 +1,89 @@
+---
+title: "*Quantitative Argumentation*"
+subtitle: "Chapter 14 Vocabulary Review"
+filters:
+  - live
+---
+
+```{r include=FALSE}
+source("../_exercise_startup.R")
+```
+
+{{< include ../_extensions/r-wasm/live/_knitr.qmd >}}
+
+```{r include=FALSE}
+library(drill)
+```
+
+`r devoirs3::devoirs_start("QA-vocab-14", feedback=TRUE)`
+
+
+::: {.panel-tabset}
+
+## 1.
+
+{{< include ../Chap-14/differentiation-one.qmd >}}
+
+## 2.
+
+{{< include ../Chap-14/margin-one.qmd >}}
+
+## 3.
+
+{{< include ../Chap-14/calculus-two.qmd >}}
+
+## 4.
+
+{{< include ../Chap-14/derivative-two.qmd >}}
+
+## 5.
+
+{{< include ../Chap-14/diminishing-marginal-returns-two.qmd >}}
+
+## 6.
+
+{{< include ../Chap-14/first-derivative-one.qmd >}}
+
+## 7.
+
+{{< include ../Chap-14/calculus-one.qmd >}}
+
+## 8.
+
+{{< include ../Chap-14/second-derivative-two.qmd >}}
+
+## 9.
+
+{{< include ../Chap-14/first-derivative-two.qmd >}}
+
+## 10.
+
+{{< include ../Chap-14/second-derivative-one.qmd >}}
+
+## 11.
+
+{{< include ../Chap-14/continuity-two.qmd >}}
+
+## 12.
+
+{{< include ../Chap-14/margin-two.qmd >}}
+
+## 13.
+
+{{< include ../Chap-14/continuity-one.qmd >}}
+
+## 14.
+
+{{< include ../Chap-14/differentiation-two.qmd >}}
+
+## 15.
+
+{{< include ../Chap-14/diminishing-marginal-returns-one.qmd >}}
+
+## 16.
+
+{{< include ../Chap-14/derivative-one.qmd >}}
+
+
+
+:::

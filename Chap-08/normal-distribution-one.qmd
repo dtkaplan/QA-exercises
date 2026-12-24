@@ -15,13 +15,13 @@
       the symmetric normal family.
 ```
 
-Only one of the following is a valid description of normal distribution. Mark that one.
+Only one of the following is a valid description of *"normal distribution"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "normal-distribution-8-one",
-  question = "Only one of the following is a valid description of normal distribution. Mark that one.",
+  question = "Only one of the following is a valid description of *\"normal distribution\"*. Mark that one.",
   answers = normal_distribution_8_one_choices,
   multiple = FALSE
 )()

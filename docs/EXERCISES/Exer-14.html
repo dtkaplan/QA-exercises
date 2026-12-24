@@ -44,7 +44,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-ba8f7c244c1f50cbf6c6a3aa3874339a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-bf8f49345ee328fa78402b74928d9a93.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/live-runtime/live-runtime.js" type="module"></script>
+<link href="../site_libs/quarto-contrib/live-runtime/live-runtime.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -72,6 +74,8 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script type="module" src="../site_libs/quarto-ojs/quarto-ojs-runtime.js"></script>
+<link href="../site_libs/quarto-ojs/quarto-ojs.css" rel="stylesheet">
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -103,16 +107,19 @@ window.Quarto = {
 };
 </script>
 
+<link rel="stylesheet" href="../styles.css">
 </head>
 
-<body class="fullcontent quarto-light">
+<body class="quarto-light">
 
 <div id="quarto-search-results"></div>
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
+    </div>
 <!-- main -->
 <main class="content page-columns page-full" id="quarto-document-content">
 
@@ -598,8 +605,14 @@ mode: exercise
 <p>I’m going to play the role of the expert consultant and tell you the calculation to do. The <strong>binomial</strong> distribution is well suited to this situation. The intuitive setting for the binomial is a series of coin flips, the binomial distribution tells you the probability out of n flips total, of getting 0 heads, or 1 head, or 2, or so on all the way up to n heads.</p>
 <p>The R chunk contains the command needed to calculate the probability of getting k heads out of n flips. To use it we provide three numbers: the number of heads, the number of flips (<code>size=</code>) and the probability of a head in any one flip (<code>prob = 1/2</code>). (If we thought points come harder in the second half of the game, we might set, for instance <code>prob = 1/4</code>, but we will stick to 1/2.)</p>
 <div class="cell" data-caption="Calculation for 10 heads out of 12 flips">
-<pre class="{webr}"><code>#| caption: Calculation for 10 heads out of 12 flips
-dbinom(10, prob = 1/2, size = 12)</code></pre>
+<div>
+<div id="webr-1" class="exercise-cell">
+
+</div>
+<script type="webr-1-contents">
+eyJhdHRyIjp7ImNhcHRpb24iOiJDYWxjdWxhdGlvbiBmb3IgMTAgaGVhZHMgb3V0IG9mIDEyIGZsaXBzIiwiZWRpdCI6dHJ1ZSwiZXZhbCI6dHJ1ZX0sImNvZGUiOiJkYmlub20oMTAsIHByb2IgPSAxLzIsIHNpemUgPSAxMikifQ==
+</script>
+</div>
 </div>
 <p>The table below lists each of the hypotheses for the end-of-game score as well as the prior probability we have assigned to each. There is also a column for the likelihood of observing a half-time score of 10 given each hypothesis. I’ve filled in the computer command that will calculate the likelihood for the first few hypotheses; the others follow the same pattern.</p>
 <p>Fill in the table by calculating each likelihood, then calculate the posterior relative probability by multiplying together the prior by the likelihood.</p>
@@ -738,23 +751,21 @@ dbinom(10, prob = 1/2, size = 12)</code></pre>
 <p>To convert the posterior relative probability to an absolute posterior probability, add up all the relative probabilities and then divide each relative probability by this sum.</p>
 <p>This is a lot of calculations, and a professional would automate them. You’re not expected to know how to do the automation, but perhaps you can understand what’s involved.</p>
 <div class="cell">
-<pre class="{webr}"><code>tibble::tibble(
-  hypothesis = 5:24,
-  prior = 1/20,
-  likelihood = dbinom(10, prob = 1/2, size = hypothesis),
-  relative_posterior = prior * likelihood,
-  absolute_posterior = relative_posterior / sum(relative_posterior)
-) |&gt; round(3) |&gt; # we don't need all those digits!
-  knitr::kable() # to display nicely
-  
-</code></pre>
+<div>
+<div id="webr-2" class="exercise-cell">
+
+</div>
+<script type="webr-2-contents">
+eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoidGliYmxlOjp0aWJibGUoXG4gIGh5cG90aGVzaXMgPSA1OjI0LFxuICBwcmlvciA9IDEvMjAsXG4gIGxpa2VsaWhvb2QgPSBkYmlub20oMTAsIHByb2IgPSAxLzIsIHNpemUgPSBoeXBvdGhlc2lzKSxcbiAgcmVsYXRpdmVfcG9zdGVyaW9yID0gcHJpb3IgKiBsaWtlbGlob29kLFxuICBhYnNvbHV0ZV9wb3N0ZXJpb3IgPSByZWxhdGl2ZV9wb3N0ZXJpb3IgLyBzdW0ocmVsYXRpdmVfcG9zdGVyaW9yKVxuKSB8PiByb3VuZCgzKSB8PiAjIHdlIGRvbid0IG5lZWQgYWxsIHRob3NlIGRpZ2l0cyFcbiAga25pdHI6OmthYmxlKCkgIyB0byBkaXNwbGF5IG5pY2VseVxuICAifQ==
+</script>
+</div>
 </div>
 <ol type="1">
 <li>What is the end-of-game posterior for a total score of 10 pts? (That is, no points scored in the second half.)</li>
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="bcd-1-ek32" data-feedback-enabled="true" data-multiple="false">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="bcd-1-ek32" data-feedback-enabled="false" data-multiple="false">
   <legend class="devoirs3-visually-hidden">Placeholder for now</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6263642d312d656b3332" id="devoirs3-selection-6263642d312d656b3332-1" value="AAyunue" data-devoirs3-option="" data-option-id="AAyunue" data-feedback="Correct!" data-feedback-html="Correct!">
@@ -783,7 +794,7 @@ dbinom(10, prob = 1/2, size = 12)</code></pre>
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="bcd-2-ldw" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="bcd-2-ldw" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6263642d322d6c6477" id="devoirs3-selection-6263642d322d6c6477-1" value="AAsyiaf" data-devoirs3-option="" data-option-id="AAsyiaf" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -812,7 +823,7 @@ dbinom(10, prob = 1/2, size = 12)</code></pre>
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="bcd-3-xlew" data-feedback-enabled="true" data-multiple="false">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="bcd-3-xlew" data-feedback-enabled="false" data-multiple="false">
   <legend class="devoirs3-visually-hidden">Placeholder for now</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6263642d332d786c6577" id="devoirs3-selection-6263642d332d786c6577-1" value="AAthpdl" data-devoirs3-option="" data-option-id="AAthpdl" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -841,7 +852,7 @@ dbinom(10, prob = 1/2, size = 12)</code></pre>
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="bcd-4-he3ls" data-feedback-enabled="true" data-multiple="false">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="bcd-4-he3ls" data-feedback-enabled="false" data-multiple="false">
   <legend class="devoirs3-visually-hidden">Placeholder for now</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6263642d342d6865336c73" id="devoirs3-selection-6263642d342d6865336c73-1" value="AAqkkyp" data-devoirs3-option="" data-option-id="AAqkkyp" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -912,15 +923,15 @@ Frame | Time | Nose | Hoof | Velocity | Velocity
 <ol type="1">
 <li>What is the change in nose position from frame 1 to frame 2?</li>
 </ol>
-<p><span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="csm-1-clw" data-feedback-enabled="true" data-multiple="false"> <span class="devoirs3-visually-hidden">Placeholder for now</span> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-63736d2d312d636c77" id="devoirs3-selection-63736d2d312d636c77-1" value="AAnuowp" data-devoirs3-option="" data-option-id="AAnuowp" data-feedback="Sorry." data-feedback-html="Sorry."> <span>-0.6</span> </label> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-63736d2d312d636c77" id="devoirs3-selection-63736d2d312d636c77-2" value="BAyspvm" data-devoirs3-option="" data-option-id="BAyspvm" data-feedback="Sorry." data-feedback-html="Sorry."> <span>0.6</span> </label> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-63736d2d312d636c77" id="devoirs3-selection-63736d2d312d636c77-3" value="CAkfeyg" data-devoirs3-option="" data-option-id="CAkfeyg" data-feedback="Correct!" data-feedback-html="Correct!"> <span>1.3</span> </label> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-63736d2d312d636c77" id="devoirs3-selection-63736d2d312d636c77-4" value="DAozxov" data-devoirs3-option="" data-option-id="DAozxov" data-feedback="Sorry." data-feedback-html="Sorry."> <span>2.7</span> </label> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-63736d2d312d636c77" id="devoirs3-selection-63736d2d312d636c77-5" value="EAnadgi" data-devoirs3-option="" data-option-id="EAnadgi" data-feedback="Sorry." data-feedback-html="Sorry."> <span>3.5</span> </label> <span class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></span> <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Placeholder for now">Clear</button> <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">csm-1-clw</span> </span></p>
+<p><span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="csm-1-clw" data-feedback-enabled="false" data-multiple="false"> <span class="devoirs3-visually-hidden">Placeholder for now</span> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-63736d2d312d636c77" id="devoirs3-selection-63736d2d312d636c77-1" value="AAnuowp" data-devoirs3-option="" data-option-id="AAnuowp" data-feedback="Sorry." data-feedback-html="Sorry."> <span>-0.6</span> </label> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-63736d2d312d636c77" id="devoirs3-selection-63736d2d312d636c77-2" value="BAyspvm" data-devoirs3-option="" data-option-id="BAyspvm" data-feedback="Sorry." data-feedback-html="Sorry."> <span>0.6</span> </label> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-63736d2d312d636c77" id="devoirs3-selection-63736d2d312d636c77-3" value="CAkfeyg" data-devoirs3-option="" data-option-id="CAkfeyg" data-feedback="Correct!" data-feedback-html="Correct!"> <span>1.3</span> </label> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-63736d2d312d636c77" id="devoirs3-selection-63736d2d312d636c77-4" value="DAozxov" data-devoirs3-option="" data-option-id="DAozxov" data-feedback="Sorry." data-feedback-html="Sorry."> <span>2.7</span> </label> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-63736d2d312d636c77" id="devoirs3-selection-63736d2d312d636c77-5" value="EAnadgi" data-devoirs3-option="" data-option-id="EAnadgi" data-feedback="Sorry." data-feedback-html="Sorry."> <span>3.5</span> </label> <span class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></span> <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Placeholder for now">Clear</button> <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">csm-1-clw</span> </span></p>
 <ol start="2" type="1">
 <li>What is the rate of change of nose position with respect to time from frame 1 to frame 2?</li>
 </ol>
-<p><span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="csv-2-kwc" data-feedback-enabled="true" data-multiple="false"> <span class="devoirs3-visually-hidden">Placeholder for now</span> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-6373762d322d6b7763" id="devoirs3-selection-6373762d322d6b7763-1" value="AAyvrpq" data-devoirs3-option="" data-option-id="AAyvrpq" data-feedback="Sorry." data-feedback-html="Sorry."> <span>-10.9</span> </label> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-6373762d322d6b7763" id="devoirs3-selection-6373762d322d6b7763-2" value="BAslcgc" data-devoirs3-option="" data-option-id="BAslcgc" data-feedback="Sorry." data-feedback-html="Sorry."> <span>14.6</span> </label> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-6373762d322d6b7763" id="devoirs3-selection-6373762d322d6b7763-3" value="CAsiuhu" data-devoirs3-option="" data-option-id="CAsiuhu" data-feedback="Correct!" data-feedback-html="Correct!"> <span>32.5</span> </label> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-6373762d322d6b7763" id="devoirs3-selection-6373762d322d6b7763-4" value="DAutfri" data-devoirs3-option="" data-option-id="DAutfri" data-feedback="Sorry." data-feedback-html="Sorry."> <span>52.3</span> </label> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-6373762d322d6b7763" id="devoirs3-selection-6373762d322d6b7763-5" value="EAixzuy" data-devoirs3-option="" data-option-id="EAixzuy" data-feedback="Sorry." data-feedback-html="Sorry."> <span>57.7</span> </label> <span class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></span> <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Placeholder for now">Clear</button> <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">csv-2-kwc</span> </span></p>
+<p><span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="csv-2-kwc" data-feedback-enabled="false" data-multiple="false"> <span class="devoirs3-visually-hidden">Placeholder for now</span> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-6373762d322d6b7763" id="devoirs3-selection-6373762d322d6b7763-1" value="AAyvrpq" data-devoirs3-option="" data-option-id="AAyvrpq" data-feedback="Sorry." data-feedback-html="Sorry."> <span>-10.9</span> </label> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-6373762d322d6b7763" id="devoirs3-selection-6373762d322d6b7763-2" value="BAslcgc" data-devoirs3-option="" data-option-id="BAslcgc" data-feedback="Sorry." data-feedback-html="Sorry."> <span>14.6</span> </label> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-6373762d322d6b7763" id="devoirs3-selection-6373762d322d6b7763-3" value="CAsiuhu" data-devoirs3-option="" data-option-id="CAsiuhu" data-feedback="Correct!" data-feedback-html="Correct!"> <span>32.5</span> </label> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-6373762d322d6b7763" id="devoirs3-selection-6373762d322d6b7763-4" value="DAutfri" data-devoirs3-option="" data-option-id="DAutfri" data-feedback="Sorry." data-feedback-html="Sorry."> <span>52.3</span> </label> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-6373762d322d6b7763" id="devoirs3-selection-6373762d322d6b7763-5" value="EAixzuy" data-devoirs3-option="" data-option-id="EAixzuy" data-feedback="Sorry." data-feedback-html="Sorry."> <span>57.7</span> </label> <span class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></span> <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Placeholder for now">Clear</button> <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">csv-2-kwc</span> </span></p>
 <ol start="3" type="1">
 <li>What is the rate of change in hoof position with respect to time from frame 1 to frame 2?</li>
 </ol>
-<p><span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="csv-3-csl" data-feedback-enabled="true" data-multiple="false"> <span class="devoirs3-visually-hidden">Placeholder for now</span> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-6373762d332d63736c" id="devoirs3-selection-6373762d332d63736c-1" value="AAiogmp" data-devoirs3-option="" data-option-id="AAiogmp" data-feedback="Sorry." data-feedback-html="Sorry."> <span>25.1</span> </label> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-6373762d332d63736c" id="devoirs3-selection-6373762d332d63736c-2" value="BAapebk" data-devoirs3-option="" data-option-id="BAapebk" data-feedback="Sorry." data-feedback-html="Sorry."> <span>31.9</span> </label> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-6373762d332d63736c" id="devoirs3-selection-6373762d332d63736c-3" value="CAvzgxx" data-devoirs3-option="" data-option-id="CAvzgxx" data-feedback="Sorry." data-feedback-html="Sorry."> <span>45.1</span> </label> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-6373762d332d63736c" id="devoirs3-selection-6373762d332d63736c-4" value="DAaokex" data-devoirs3-option="" data-option-id="DAaokex" data-feedback="Correct!" data-feedback-html="Correct!"> <span>52.5</span> </label> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-6373762d332d63736c" id="devoirs3-selection-6373762d332d63736c-5" value="EAlurde" data-devoirs3-option="" data-option-id="EAlurde" data-feedback="Sorry." data-feedback-html="Sorry."> <span>57.7</span> </label> <span class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></span> <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Placeholder for now">Clear</button> <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">csv-3-csl</span> </span></p>
+<p><span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="csv-3-csl" data-feedback-enabled="false" data-multiple="false"> <span class="devoirs3-visually-hidden">Placeholder for now</span> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-6373762d332d63736c" id="devoirs3-selection-6373762d332d63736c-1" value="AAiogmp" data-devoirs3-option="" data-option-id="AAiogmp" data-feedback="Sorry." data-feedback-html="Sorry."> <span>25.1</span> </label> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-6373762d332d63736c" id="devoirs3-selection-6373762d332d63736c-2" value="BAapebk" data-devoirs3-option="" data-option-id="BAapebk" data-feedback="Sorry." data-feedback-html="Sorry."> <span>31.9</span> </label> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-6373762d332d63736c" id="devoirs3-selection-6373762d332d63736c-3" value="CAvzgxx" data-devoirs3-option="" data-option-id="CAvzgxx" data-feedback="Sorry." data-feedback-html="Sorry."> <span>45.1</span> </label> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-6373762d332d63736c" id="devoirs3-selection-6373762d332d63736c-4" value="DAaokex" data-devoirs3-option="" data-option-id="DAaokex" data-feedback="Correct!" data-feedback-html="Correct!"> <span>52.5</span> </label> <label class="devoirs3-choice"> <input type="radio" name="devoirs3-selection-6373762d332d63736c" id="devoirs3-selection-6373762d332d63736c-5" value="EAlurde" data-devoirs3-option="" data-option-id="EAlurde" data-feedback="Sorry." data-feedback-html="Sorry."> <span>57.7</span> </label> <span class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></span> <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Placeholder for now">Clear</button> <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">csv-3-csl</span> </span></p>
 <ol start="4" type="1">
 <li><p>Consider this phrase: “The rate of change in hoof position with respect to nose position.” Calculate it, then explain how the value is related to the values from (2) and (3).</p></li>
 <li><p>Do similar calculations as in (2) and (3), but go backwards: from frame 2 to frame 1. Do your results have an evident relationship to the values you calculated in (2) and (3).</p></li>
@@ -1014,15 +1025,21 @@ mode: exercise
 <div id="exr-cheetah-think-tv" class="theorem exercise">
 <p><span class="theorem-title"><strong>Exercise 3</strong></span> Using the interactive R chunk, make a plot of the function <code>exp2(x) * osc()</code> over the domain -5 to 5. (The <code>npts=500</code> just helps to make the graph look smooth.)</p>
 <div class="cell" data-caption="R command chunk">
-<pre class="{webr}"><code>#| caption: R command chunk
-slice_plot( ~  , dom(   ), npts=500)</code></pre>
+<div>
+<div id="webr-3" class="exercise-cell">
+
+</div>
+<script type="webr-3-contents">
+eyJhdHRyIjp7ImNhcHRpb24iOiJSIGNvbW1hbmQgY2h1bmsiLCJlZGl0Ijp0cnVlLCJldmFsIjp0cnVlfSwiY29kZSI6InNsaWNlX3Bsb3QoIH4gICwgZG9tKCAgICksIG5wdHM9NTAwKSJ9
+</script>
+</div>
 </div>
 <ol type="1">
 <li>What is the range covered by the vertical axis? (Choose the closest answer.)</li>
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="ctt-1-cslw" data-feedback-enabled="true" data-multiple="false">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="ctt-1-cslw" data-feedback-enabled="false" data-multiple="false">
   <legend class="devoirs3-visually-hidden">Placeholder for now</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6374742d312d63736c77" id="devoirs3-selection-6374742d312d63736c77-1" value="AApgrly" data-devoirs3-option="" data-option-id="AApgrly" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1061,7 +1078,7 @@ slice_plot( ~  , dom(   ), npts=500)</code></pre>
 </div>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="ctt-2-cksw" data-feedback-enabled="true" data-multiple="false">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="ctt-2-cksw" data-feedback-enabled="false" data-multiple="false">
   <legend class="devoirs3-visually-hidden">Placeholder for now</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6374742d322d636b7377" id="devoirs3-selection-6374742d322d636b7377-1" value="AAbdnyq" data-devoirs3-option="" data-option-id="AAbdnyq" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1092,7 +1109,7 @@ slice_plot( ~  , dom(   ), npts=500)</code></pre>
 <p>3a. The input is time since your last purchase, the output is the amount of your credit card debt if you do nothing to pay off the outstanding debt.</p>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="ctt-3a-sje" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="ctt-3a-sje" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6374742d33612d736a65" id="devoirs3-selection-6374742d33612d736a65-1" value="AAhckss" data-devoirs3-option="" data-option-id="AAhckss" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1116,7 +1133,7 @@ slice_plot( ~  , dom(   ), npts=500)</code></pre>
 <p>3b. The input is the amount of time you spend procrastinating, the output is the amount of work you get done.</p>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="ctt-3b-stwe" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="ctt-3b-stwe" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6374742d33622d73747765" id="devoirs3-selection-6374742d33622d73747765-1" value="AAxekvs" data-devoirs3-option="" data-option-id="AAxekvs" data-feedback="Correct!" data-feedback-html="Correct!">
@@ -1140,7 +1157,7 @@ slice_plot( ~  , dom(   ), npts=500)</code></pre>
 <p>3c. The input is the amount of time you spend preening for a date, the output is how good you look.</p>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="ctt-3c-ews3" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="ctt-3c-ews3" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6374742d33632d65777333" id="devoirs3-selection-6374742d33632d65777333-1" value="AAqdtcn" data-devoirs3-option="" data-option-id="AAqdtcn" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1166,7 +1183,7 @@ slice_plot( ~  , dom(   ), npts=500)</code></pre>
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="ctt-3d-eye2" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="ctt-3d-eye2" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6374742d33642d65796532" id="devoirs3-selection-6374742d33642d65796532-1" value="AAhazmd" data-devoirs3-option="" data-option-id="AAhazmd" data-feedback="Correct!" data-feedback-html="Correct!">
@@ -1192,7 +1209,7 @@ slice_plot( ~  , dom(   ), npts=500)</code></pre>
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="ctt-3e-tey" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="ctt-3e-tey" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6374742d33652d746579" id="devoirs3-selection-6374742d33652d746579-1" value="AAjiode" data-devoirs3-option="" data-option-id="AAjiode" data-feedback="Correct!" data-feedback-html="Correct!">
@@ -1218,7 +1235,7 @@ slice_plot( ~  , dom(   ), npts=500)</code></pre>
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="ctt-3f-93ue" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="ctt-3f-93ue" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6374742d33662d39337565" id="devoirs3-selection-6374742d33662d39337565-1" value="AAyisca" data-devoirs3-option="" data-option-id="AAyisca" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1244,7 +1261,7 @@ slice_plot( ~  , dom(   ), npts=500)</code></pre>
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="ctt-3g-iewe" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="ctt-3g-iewe" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6374742d33672d69657765" id="devoirs3-selection-6374742d33672d69657765-1" value="AAxsxil" data-devoirs3-option="" data-option-id="AAxsxil" data-feedback="Correct!" data-feedback-html="Correct!">
@@ -1289,7 +1306,7 @@ mode: exercise
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="des-1-ckd" data-feedback-enabled="true" data-multiple="false">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="des-1-ckd" data-feedback-enabled="false" data-multiple="false">
   <legend class="devoirs3-visually-hidden">Placeholder for now</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6465732d312d636b64" id="devoirs3-selection-6465732d312d636b64-1" value="AAzgyor" data-devoirs3-option="" data-option-id="AAzgyor" data-feedback="Correct!" data-feedback-html="Correct!">
@@ -1327,7 +1344,7 @@ mode: exercise
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="des-3-lfs" data-feedback-enabled="true" data-multiple="false">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="des-3-lfs" data-feedback-enabled="false" data-multiple="false">
   <legend class="devoirs3-visually-hidden">Placeholder for now</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6465732d332d6c6673" id="devoirs3-selection-6465732d332d6c6673-1" value="AAatpbi" data-devoirs3-option="" data-option-id="AAatpbi" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1359,7 +1376,7 @@ mode: exercise
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="des-4-sot" data-feedback-enabled="true" data-multiple="false">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="des-4-sot" data-feedback-enabled="false" data-multiple="false">
   <legend class="devoirs3-visually-hidden">Placeholder for now</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6465732d342d736f74" id="devoirs3-selection-6465732d342d736f74-1" value="AAiflor" data-devoirs3-option="" data-option-id="AAiflor" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1389,7 +1406,7 @@ mode: exercise
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="des-5-hjw" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="des-5-hjw" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6465732d352d686a77" id="devoirs3-selection-6465732d352d686a77-1" value="AAjwxfd" data-devoirs3-option="" data-option-id="AAjwxfd" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1426,7 +1443,7 @@ mode: exercise
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="des-6-yqe" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="des-6-yqe" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6465732d362d797165" id="devoirs3-selection-6465732d362d797165-1" value="AAyunat" data-devoirs3-option="" data-option-id="AAyunat" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1481,7 +1498,7 @@ mode: exercise
 <p><span class="theorem-title"><strong>Exercise 5</strong></span> Velocity is the rate of change of position with respect to time. Acceleration is the rate of change of velocity with respect to time. So acceleration is the _____ derivative of position.</p>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="khd-1-nslw" data-feedback-enabled="true" data-multiple="false">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="khd-1-nslw" data-feedback-enabled="false" data-multiple="false">
   <legend class="devoirs3-visually-hidden">Placeholder for now</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6b68642d312d6e736c77" id="devoirs3-selection-6b68642d312d6e736c77-1" value="AAymeyo" data-devoirs3-option="" data-option-id="AAymeyo" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1527,7 +1544,7 @@ mode: exercise
 <p><span class="theorem-title"><strong>Exercise 6</strong></span> How does a <em>rate of change</em> differ from an ordinary <em>rate</em>? What do you need to measure each?</p>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="nep-1-udls" data-feedback-enabled="true" data-multiple="false">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="nep-1-udls" data-feedback-enabled="false" data-multiple="false">
   <legend class="devoirs3-visually-hidden">Placeholder for now</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6e65702d312d75646c73" id="devoirs3-selection-6e65702d312d75646c73-1" value="AAhgcwq" data-devoirs3-option="" data-option-id="AAhgcwq" data-feedback="Sorry. If you are going to look at how something changes, you need a before-and-after measurement." data-feedback-html="Sorry. If you are going to look at how something changes, you need a before-and-after measurement.">
@@ -1576,7 +1593,7 @@ mode: exercise
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="ml1" data-feedback-enabled="true" data-multiple="false">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="ml1" data-feedback-enabled="false" data-multiple="false">
   <legend class="devoirs3-visually-hidden">Placeholder for now</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6d6c31" id="devoirs3-selection-6d6c31-1" value="AAiubkt" data-devoirs3-option="" data-option-id="AAiubkt" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1611,7 +1628,7 @@ mode: exercise
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="ml2" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="ml2" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6d6c32" id="devoirs3-selection-6d6c32-1" value="AAyvwcr" data-devoirs3-option="" data-option-id="AAyvwcr" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1644,7 +1661,7 @@ mode: exercise
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="ml3" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="ml3" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6d6c33" id="devoirs3-selection-6d6c33-1" value="AAonyci" data-devoirs3-option="" data-option-id="AAonyci" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1673,7 +1690,7 @@ mode: exercise
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="ml4" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="ml4" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6d6c34" id="devoirs3-selection-6d6c34-1" value="AAewzak" data-devoirs3-option="" data-option-id="AAewzak" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1706,7 +1723,7 @@ mode: exercise
 </ol>
 <div class="cell">
 <div class="cell-output-display">
-<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="ml5" data-feedback-enabled="true" data-multiple="false">
+<span class="devoirs3-selection-widget devoirs3-selection-inline" role="group" aria-label="Placeholder for now" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="ml5" data-feedback-enabled="false" data-multiple="false">
   <span class="devoirs3-visually-hidden">Placeholder for now</span>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6d6c35" id="devoirs3-selection-6d6c35-1" value="AAzikad" data-devoirs3-option="" data-option-id="AAzikad" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1815,16 +1832,16 @@ mode: exercise
 ≈4.62&nbsp;hours Whether you are going from 500 to 1,000 views or 50,000 to 100,000 views, it will take the same 4.6 hours!</p>
 <p>Visualizing Viral Growth in R</p>
 <p>R library(ggplot2)</p>
-<section id="define-growth-function" class="level1">
-<h1>Define growth function</h1>
+<section id="define-growth-function" class="level1" data-number="1">
+<h1 data-number="1"><span class="header-section-number">1</span> Define growth function</h1>
 <p>growth_func &lt;- function(t) 500 * exp(0.15 * t) rate_func &lt;- function(t) 75 * exp(0.15 * t)</p>
 </section>
-<section id="generate-data" class="level1">
-<h1>Generate data</h1>
+<section id="generate-data" class="level1" data-number="2">
+<h1 data-number="2"><span class="header-section-number">2</span> Generate data</h1>
 <p>t_vals &lt;- seq(0, 24, length.out = 500) df &lt;- data.frame( time = t_vals, views = growth_func(t_vals), rate = rate_func(t_vals) )</p>
 </section>
-<section id="plotting-total-views" class="level1">
-<h1>Plotting Total Views</h1>
+<section id="plotting-total-views" class="level1" data-number="3">
+<h1 data-number="3"><span class="header-section-number">3</span> Plotting Total Views</h1>
 <p>ggplot(df, aes(x = time, y = views)) + geom_line(color = “purple”, size = 1.2) + labs(title = “Total Video Views Over 24 Hours”, subtitle = “Exponential Growth: V(t) = 500 * e^(0.15t)”, x = “Time (hours)”, y = “Total Views”) + theme_minimal() Professor’s Closing Thought</p>
 <p>In the non-STEM world, understanding exponential rates is the difference between a “fad” and a “trend.” If the rate of change function is increasing, the momentum is still building. If the rate of change begins to flatten, you have reached the “saturation point” of your audience.</p>
 </section>
@@ -1850,7 +1867,7 @@ mode: exercise
 <p><span class="theorem-title"><strong>Exercise 10</strong></span> On a graph of a function, what geometric quantity is the <em>rate of change</em> of the function with respect to its input? What is the name of the <em>function</em> that outputs that rate for every input?</p>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="smb-1-lse" data-feedback-enabled="true" data-multiple="false">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="smb-1-lse" data-feedback-enabled="false" data-multiple="false">
   <legend class="devoirs3-visually-hidden">Placeholder for now</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-736d622d312d6c7365" id="devoirs3-selection-736d622d312d6c7365-1" value="AAvhrfr" data-devoirs3-option="" data-option-id="AAvhrfr" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1896,7 +1913,7 @@ mode: exercise
 <p><span class="theorem-title"><strong>Exercise 11</strong></span> The derivative of a function is itself a function. What are its <em>inputs</em> and what is the <em>output</em> (in words)?</p>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="tbs-1-ale" data-feedback-enabled="true" data-multiple="false">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="tbs-1-ale" data-feedback-enabled="false" data-multiple="false">
   <legend class="devoirs3-visually-hidden">Placeholder for now</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-7462732d312d616c65" id="devoirs3-selection-7462732d312d616c65-1" value="AAqllyj" data-devoirs3-option="" data-option-id="AAqllyj" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -1944,11 +1961,11 @@ mode: exercise
 <ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-2-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-1" role="tab" aria-controls="tabset-2-1" aria-selected="true" href="">Calculus</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-2" role="tab" aria-controls="tabset-2-2" aria-selected="false" href="">Continuity</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-3" role="tab" aria-controls="tabset-2-3" aria-selected="false" href="">Derivative</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-4-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-4" role="tab" aria-controls="tabset-2-4" aria-selected="false" href="">Differentiation</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-5-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-5" role="tab" aria-controls="tabset-2-5" aria-selected="false" href="">Diminishing marginal returns</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-6-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-6" role="tab" aria-controls="tabset-2-6" aria-selected="false" href="">First derivative</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-7-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-7" role="tab" aria-controls="tabset-2-7" aria-selected="false" href="">Margin</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-8-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-8" role="tab" aria-controls="tabset-2-8" aria-selected="false" href="">Second derivative</a></li></ul>
 <div class="tab-content">
 <div id="tabset-2-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-2-1-tab">
-<p>Only one of the following is a valid description of calculus. Mark that one.</p>
+<p>Only one of the following is a valid description of <em>“calculus”</em>. Mark that one.</p>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="calculus-14-one" data-feedback-enabled="true" data-multiple="false">
-  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of calculus. Mark that one.</legend>
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="calculus-14-one" data-feedback-enabled="false" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"calculus"*. Mark that one.</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-63616c63756c75732d31342d6f6e65" id="devoirs3-selection-63616c63756c75732d31342d6f6e65-1" value="AAbdqhz" data-devoirs3-option="" data-option-id="AAbdqhz" data-feedback="Continuity is a property of a function, not a guarantee made by calculus." data-feedback-html="Continuity is a property of a function, not a guarantee made by calculus.">
     <span>A guarantee that a function is continuous everywhere.</span>
@@ -1966,18 +1983,18 @@ mode: exercise
     <span>A framework for relating functions through derivatives and rates of change.</span>
   </label>
   <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
-  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of calculus. Mark that one.">Clear</button>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;calculus&quot;*. Mark that one.">Clear</button>
   <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">calculus-14-one</span>
 </fieldset>
 </div>
 </div>
 </div>
 <div id="tabset-2-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-2-tab">
-<p>Only one of the following is a valid description of continuity. Mark that one.</p>
+<p>Only one of the following is a valid description of <em>“continuity”</em>. Mark that one.</p>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="continuity-14-one" data-feedback-enabled="true" data-multiple="false">
-  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of continuity. Mark that one.</legend>
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="continuity-14-one" data-feedback-enabled="false" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"continuity"*. Mark that one.</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-636f6e74696e756974792d31342d6f6e65" id="devoirs3-selection-636f6e74696e756974792d31342d6f6e65-1" value="AArinlt" data-devoirs3-option="" data-option-id="AArinlt" data-feedback="Correct." data-feedback-html="Correct.">
     <span>A relationship where nearby inputs lead to nearby outputs.</span>
@@ -1995,18 +2012,18 @@ mode: exercise
     <span>A rule stating that small output changes must cause small input changes.</span>
   </label>
   <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
-  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of continuity. Mark that one.">Clear</button>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;continuity&quot;*. Mark that one.">Clear</button>
   <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">continuity-14-one</span>
 </fieldset>
 </div>
 </div>
 </div>
 <div id="tabset-2-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-3-tab">
-<p>Only one of the following is a valid description of derivative. Mark that one.</p>
+<p>Only one of the following is a valid description of <em>“derivative”</em>. Mark that one.</p>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="derivative-14-one" data-feedback-enabled="true" data-multiple="false">
-  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of derivative. Mark that one.</legend>
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="derivative-14-one" data-feedback-enabled="false" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"derivative"*. Mark that one.</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-646572697661746976652d31342d6f6e65" id="devoirs3-selection-646572697661746976652d31342d6f6e65-1" value="AAodiew" data-devoirs3-option="" data-option-id="AAodiew" data-feedback="Correct." data-feedback-html="Correct.">
     <span>A function that describes how quickly the original function’s output changes with its input.</span>
@@ -2024,18 +2041,18 @@ mode: exercise
     <span>The total accumulated change in a function over its domain.</span>
   </label>
   <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
-  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of derivative. Mark that one.">Clear</button>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;derivative&quot;*. Mark that one.">Clear</button>
   <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">derivative-14-one</span>
 </fieldset>
 </div>
 </div>
 </div>
 <div id="tabset-2-4" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-4-tab">
-<p>Only one of the following is a valid description of differentiation. Mark that one.</p>
+<p>Only one of the following is a valid description of <em>“differentiation”</em>. Mark that one.</p>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="differentiation-14-one" data-feedback-enabled="true" data-multiple="false">
-  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of differentiation. Mark that one.</legend>
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="differentiation-14-one" data-feedback-enabled="false" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"differentiation"*. Mark that one.</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-646966666572656e74696174696f6e2d31342d6f6e65" id="devoirs3-selection-646966666572656e74696174696f6e2d31342d6f6e65-1" value="AAoltva" data-devoirs3-option="" data-option-id="AAoltva" data-feedback="That is the derivative; differentiation is the process of calculating it." data-feedback-html="That is the derivative; differentiation is the process of calculating it.">
     <span>The function produced by differentiating an original function.</span>
@@ -2053,18 +2070,18 @@ mode: exercise
     <span>The operation that derives a function describing local output change per input change.</span>
   </label>
   <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
-  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of differentiation. Mark that one.">Clear</button>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;differentiation&quot;*. Mark that one.">Clear</button>
   <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">differentiation-14-one</span>
 </fieldset>
 </div>
 </div>
 </div>
 <div id="tabset-2-5" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-5-tab">
-<p>Only one of the following is a valid description of diminishing marginal returns. Mark that one.</p>
+<p>Only one of the following is a valid description of <em>“diminishing marginal returns”</em>. Mark that one.</p>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="diminishing-marginal-returns-14-one" data-feedback-enabled="true" data-multiple="false">
-  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of diminishing marginal returns. Mark that one.</legend>
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="diminishing-marginal-returns-14-one" data-feedback-enabled="false" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"diminishing marginal returns"*. Mark that one.</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-64696d696e697368696e672d6d617267696e616c2d72657475726e732d31342d6f6e65" id="devoirs3-selection-64696d696e697368696e672d6d617267696e616c2d72657475726e732d31342d6f6e65-1" value="AAacehw" data-devoirs3-option="" data-option-id="AAacehw" data-feedback="The chapter contrasts a strong initial benefit with smaller marginal benefits from added options." data-feedback-html="The chapter contrasts a strong initial benefit with smaller marginal benefits from added options.">
     <span>A situation where the first purchase provides less benefit than later optional additions.</span>
@@ -2082,18 +2099,18 @@ mode: exercise
     <span>A situation where increasing one objective improves every competing objective.</span>
   </label>
   <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
-  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of diminishing marginal returns. Mark that one.">Clear</button>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;diminishing marginal returns&quot;*. Mark that one.">Clear</button>
   <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">diminishing-marginal-returns-14-one</span>
 </fieldset>
 </div>
 </div>
 </div>
 <div id="tabset-2-6" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-6-tab">
-<p>Only one of the following is a valid description of first derivative. Mark that one.</p>
+<p>Only one of the following is a valid description of <em>“first derivative”</em>. Mark that one.</p>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="first-derivative-14-one" data-feedback-enabled="true" data-multiple="false">
-  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of first derivative. Mark that one.</legend>
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="first-derivative-14-one" data-feedback-enabled="false" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"first derivative"*. Mark that one.</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-66697273742d646572697661746976652d31342d6f6e65" id="devoirs3-selection-66697273742d646572697661746976652d31342d6f6e65-1" value="AAryaja" data-devoirs3-option="" data-option-id="AAryaja" data-feedback="A shift changes the function's input; differentiation creates a function of rates of change." data-feedback-html="A shift changes the function’s input; differentiation creates a function of rates of change.">
     <span>The original function after its input has been shifted by one unit.</span>
@@ -2111,18 +2128,18 @@ mode: exercise
     <span>A single slope value that is constant for every input.</span>
   </label>
   <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
-  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of first derivative. Mark that one.">Clear</button>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;first derivative&quot;*. Mark that one.">Clear</button>
   <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">first-derivative-14-one</span>
 </fieldset>
 </div>
 </div>
 </div>
 <div id="tabset-2-7" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-7-tab">
-<p>Only one of the following is a valid description of margin. Mark that one.</p>
+<p>Only one of the following is a valid description of <em>“margin”</em>. Mark that one.</p>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="margin-14-one" data-feedback-enabled="true" data-multiple="false">
-  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of margin. Mark that one.</legend>
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="margin-14-one" data-feedback-enabled="false" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"margin"*. Mark that one.</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6d617267696e2d31342d6f6e65" id="devoirs3-selection-6d617267696e2d31342d6f6e65-1" value="AApruod" data-devoirs3-option="" data-option-id="AApruod" data-feedback="A maximum is an output value; margin is the current level where a small increment is considered." data-feedback-html="A maximum is an output value; margin is the current level where a small increment is considered.">
     <span>The maximum output of a function.</span>
@@ -2140,18 +2157,18 @@ mode: exercise
     <span>The total amount accumulated from the beginning of a process.</span>
   </label>
   <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
-  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of margin. Mark that one.">Clear</button>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;margin&quot;*. Mark that one.">Clear</button>
   <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">margin-14-one</span>
 </fieldset>
 </div>
 </div>
 </div>
 <div id="tabset-2-8" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-8-tab">
-<p>Only one of the following is a valid description of second derivative. Mark that one.</p>
+<p>Only one of the following is a valid description of <em>“second derivative”</em>. Mark that one.</p>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="second-derivative-14-one" data-feedback-enabled="true" data-multiple="false">
-  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of second derivative. Mark that one.</legend>
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-14" data-label="second-derivative-14-one" data-feedback-enabled="false" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"second derivative"*. Mark that one.</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-7365636f6e642d646572697661746976652d31342d6f6e65" id="devoirs3-selection-7365636f6e642d646572697661746976652d31342d6f6e65-1" value="AAzvrph" data-devoirs3-option="" data-option-id="AAzvrph" data-feedback="That is the first derivative; the second derivative differentiates the first derivative." data-feedback-html="That is the first derivative; the second derivative differentiates the first derivative.">
     <span>The derivative of the original function, calculated once.</span>
@@ -2169,7 +2186,7 @@ mode: exercise
     <span>The first derivative evaluated at two different inputs.</span>
   </label>
   <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
-  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of second derivative. Mark that one.">Clear</button>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;second derivative&quot;*. Mark that one.">Clear</button>
   <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">second-derivative-14-one</span>
 </fieldset>
 </div>
@@ -2182,8 +2199,36 @@ mode: exercise
 </div>
 
 
+<script type="webr-data">
+eyJvcHRpb25zIjp7ImJhc2VVcmwiOiJodHRwczovL3dlYnIuci13YXNtLm9yZy92MC42LjAvIn0sInBhY2thZ2VzIjp7InBrZ3MiOlsiZXZhbHVhdGUiLCJrbml0ciIsImh0bWx0b29scyIsIm1vc2FpY0NhbGMiLCJnZ3Bsb3QyIiwiZ2dmb3JtdWxhIiwiZHBseXIiXSwicmVwb3MiOlsiaHR0cHM6Ly9kdGthcGxhbi5yLXVuaXZlcnNlLmRldiJdfSwicmVuZGVyX2RmIjoiZGVmYXVsdCJ9
+</script>
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W3siY2VsbE5hbWUiOiJ3ZWJyLXdpZGdldC0zIiwiaW5saW5lIjpmYWxzZSwibWV0aG9kTmFtZSI6ImludGVycHJldFF1aWV0Iiwic291cmNlIjoie1xuICAvLyBXYWl0IGZvciBvdXRwdXQgdG8gYmUgd3JpdHRlbiB0byB0aGUgRE9NLCB0aGVuIHRyaWdnZXIgd2lkZ2V0IHJlbmRlcmluZ1xuICBhd2FpdCBfd2Vicl92YWx1ZV8zO1xuICBpZiAod2luZG93LkhUTUxXaWRnZXRzKSB7XG4gICAgd2luZG93LkhUTUxXaWRnZXRzLnN0YXRpY1JlbmRlcigpO1xuICB9XG4gIGlmICh3aW5kb3cuUGFnZWRUYWJsZURvYykge1xuICAgIHdpbmRvdy5QYWdlZFRhYmxlRG9jLmluaXRBbGwoKTtcbiAgfVxufVxuIn0seyJjZWxsTmFtZSI6IndlYnItMyIsImlubGluZSI6ZmFsc2UsIm1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJzb3VyY2UiOiJ2aWV3b2YgX3dlYnJfZWRpdG9yXzMgPSB7XG4gIGNvbnN0IHsgV2ViUkV4ZXJjaXNlRWRpdG9yLCBiNjREZWNvZGUgfSA9IHdpbmRvdy5fZXhlcmNpc2Vfb2pzX3J1bnRpbWU7XG4gIGNvbnN0IHNjcmlwdENvbnRlbnQgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKGBzY3JpcHRbdHlwZT1cXFwid2Vici0zLWNvbnRlbnRzXFxcIl1gKS50ZXh0Q29udGVudDtcbiAgY29uc3QgYmxvY2sgPSBKU09OLnBhcnNlKGI2NERlY29kZShzY3JpcHRDb250ZW50KSk7XG5cbiAgY29uc3Qgb3B0aW9ucyA9IE9iamVjdC5hc3NpZ24oeyBpZDogYHdlYnItMy1jb250ZW50c2AgfSwgYmxvY2suYXR0cik7XG4gIGNvbnN0IGVkaXRvciA9IG5ldyBXZWJSRXhlcmNpc2VFZGl0b3Iod2ViUk9qcy53ZWJSUHJvbWlzZSwgYmxvY2suY29kZSwgb3B0aW9ucyk7XG5cbiAgcmV0dXJuIGVkaXRvci5jb250YWluZXI7XG59XG5fd2Vicl92YWx1ZV8zID0gd2ViUk9qcy5wcm9jZXNzKF93ZWJyX2VkaXRvcl8zLCB7fSk7XG4ifSx7ImNlbGxOYW1lIjoid2Vici13aWRnZXQtMiIsImlubGluZSI6ZmFsc2UsIm1ldGhvZE5hbWUiOiJpbnRlcnByZXRRdWlldCIsInNvdXJjZSI6IntcbiAgLy8gV2FpdCBmb3Igb3V0cHV0IHRvIGJlIHdyaXR0ZW4gdG8gdGhlIERPTSwgdGhlbiB0cmlnZ2VyIHdpZGdldCByZW5kZXJpbmdcbiAgYXdhaXQgX3dlYnJfdmFsdWVfMjtcbiAgaWYgKHdpbmRvdy5IVE1MV2lkZ2V0cykge1xuICAgIHdpbmRvdy5IVE1MV2lkZ2V0cy5zdGF0aWNSZW5kZXIoKTtcbiAgfVxuICBpZiAod2luZG93LlBhZ2VkVGFibGVEb2MpIHtcbiAgICB3aW5kb3cuUGFnZWRUYWJsZURvYy5pbml0QWxsKCk7XG4gIH1cbn1cbiJ9LHsiY2VsbE5hbWUiOiJ3ZWJyLTIiLCJpbmxpbmUiOmZhbHNlLCJtZXRob2ROYW1lIjoiaW50ZXJwcmV0Iiwic291cmNlIjoidmlld29mIF93ZWJyX2VkaXRvcl8yID0ge1xuICBjb25zdCB7IFdlYlJFeGVyY2lzZUVkaXRvciwgYjY0RGVjb2RlIH0gPSB3aW5kb3cuX2V4ZXJjaXNlX29qc19ydW50aW1lO1xuICBjb25zdCBzY3JpcHRDb250ZW50ID0gZG9jdW1lbnQucXVlcnlTZWxlY3Rvcihgc2NyaXB0W3R5cGU9XFxcIndlYnItMi1jb250ZW50c1xcXCJdYCkudGV4dENvbnRlbnQ7XG4gIGNvbnN0IGJsb2NrID0gSlNPTi5wYXJzZShiNjREZWNvZGUoc2NyaXB0Q29udGVudCkpO1xuXG4gIGNvbnN0IG9wdGlvbnMgPSBPYmplY3QuYXNzaWduKHsgaWQ6IGB3ZWJyLTItY29udGVudHNgIH0sIGJsb2NrLmF0dHIpO1xuICBjb25zdCBlZGl0b3IgPSBuZXcgV2ViUkV4ZXJjaXNlRWRpdG9yKHdlYlJPanMud2ViUlByb21pc2UsIGJsb2NrLmNvZGUsIG9wdGlvbnMpO1xuXG4gIHJldHVybiBlZGl0b3IuY29udGFpbmVyO1xufVxuX3dlYnJfdmFsdWVfMiA9IHdlYlJPanMucHJvY2Vzcyhfd2Vicl9lZGl0b3JfMiwge30pO1xuIn0seyJjZWxsTmFtZSI6IndlYnItd2lkZ2V0LTEiLCJpbmxpbmUiOmZhbHNlLCJtZXRob2ROYW1lIjoiaW50ZXJwcmV0UXVpZXQiLCJzb3VyY2UiOiJ7XG4gIC8vIFdhaXQgZm9yIG91dHB1dCB0byBiZSB3cml0dGVuIHRvIHRoZSBET00sIHRoZW4gdHJpZ2dlciB3aWRnZXQgcmVuZGVyaW5nXG4gIGF3YWl0IF93ZWJyX3ZhbHVlXzE7XG4gIGlmICh3aW5kb3cuSFRNTFdpZGdldHMpIHtcbiAgICB3aW5kb3cuSFRNTFdpZGdldHMuc3RhdGljUmVuZGVyKCk7XG4gIH1cbiAgaWYgKHdpbmRvdy5QYWdlZFRhYmxlRG9jKSB7XG4gICAgd2luZG93LlBhZ2VkVGFibGVEb2MuaW5pdEFsbCgpO1xuICB9XG59XG4ifSx7ImNlbGxOYW1lIjoid2Vici0xIiwiaW5saW5lIjpmYWxzZSwibWV0aG9kTmFtZSI6ImludGVycHJldCIsInNvdXJjZSI6InZpZXdvZiBfd2Vicl9lZGl0b3JfMSA9IHtcbiAgY29uc3QgeyBXZWJSRXhlcmNpc2VFZGl0b3IsIGI2NERlY29kZSB9ID0gd2luZG93Ll9leGVyY2lzZV9vanNfcnVudGltZTtcbiAgY29uc3Qgc2NyaXB0Q29udGVudCA9IGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoYHNjcmlwdFt0eXBlPVxcXCJ3ZWJyLTEtY29udGVudHNcXFwiXWApLnRleHRDb250ZW50O1xuICBjb25zdCBibG9jayA9IEpTT04ucGFyc2UoYjY0RGVjb2RlKHNjcmlwdENvbnRlbnQpKTtcblxuICBjb25zdCBvcHRpb25zID0gT2JqZWN0LmFzc2lnbih7IGlkOiBgd2Vici0xLWNvbnRlbnRzYCB9LCBibG9jay5hdHRyKTtcbiAgY29uc3QgZWRpdG9yID0gbmV3IFdlYlJFeGVyY2lzZUVkaXRvcih3ZWJST2pzLndlYlJQcm9taXNlLCBibG9jay5jb2RlLCBvcHRpb25zKTtcblxuICByZXR1cm4gZWRpdG9yLmNvbnRhaW5lcjtcbn1cbl93ZWJyX3ZhbHVlXzEgPSB3ZWJST2pzLnByb2Nlc3MoX3dlYnJfZWRpdG9yXzEsIHt9KTtcbiJ9LHsiY2VsbE5hbWUiOiJ3ZWJyLXByZWx1ZGUiLCJpbmxpbmUiOmZhbHNlLCJtZXRob2ROYW1lIjoiaW50ZXJwcmV0UXVpZXQiLCJzb3VyY2UiOiJ3ZWJST2pzID0ge1xuICBjb25zdCB7IFdlYlIsIENoYW5uZWxUeXBlIH0gPSB3aW5kb3cuX2V4ZXJjaXNlX29qc19ydW50aW1lLldlYlI7XG4gIGNvbnN0IHtcbiAgICBXZWJSRXZhbHVhdG9yLFxuICAgIFdlYlJFbnZpcm9ubWVudE1hbmFnZXIsXG4gICAgc2V0dXBSLFxuICAgIGI2NERlY29kZSxcbiAgICBjb2xsYXBzZVBhdGhcbiAgfSA9IHdpbmRvdy5fZXhlcmNpc2Vfb2pzX3J1bnRpbWU7XG5cbiAgY29uc3Qgc3RhdHVzQ29udGFpbmVyID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoXCJleGVyY2lzZS1sb2FkaW5nLXN0YXR1c1wiKTtcbiAgY29uc3QgaW5kaWNhdG9yQ29udGFpbmVyID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoXCJleGVyY2lzZS1sb2FkaW5nLWluZGljYXRvclwiKTtcbiAgaW5kaWNhdG9yQ29udGFpbmVyLmNsYXNzTGlzdC5yZW1vdmUoXCJkLW5vbmVcIik7XG5cbiAgbGV0IHN0YXR1c1RleHQgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KFwiZGl2XCIpXG4gIHN0YXR1c1RleHQuY2xhc3NMaXN0ID0gXCJleGVyY2lzZS1sb2FkaW5nLWRldGFpbHNcIjtcbiAgc3RhdHVzVGV4dCA9IHN0YXR1c0NvbnRhaW5lci5hcHBlbmRDaGlsZChzdGF0dXNUZXh0KTtcbiAgc3RhdHVzVGV4dC50ZXh0Q29udGVudCA9IGBJbml0aWFsaXNlYDtcblxuICAvLyBIb2lzdCBpbmRpY2F0b3Igb3V0IGZyb20gZmluYWwgc2xpZGUgd2hlbiBydW5uaW5nIHVuZGVyIHJldmVhbFxuICBjb25zdCByZXZlYWxTdGF0dXMgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKFwiLnJldmVhbCAuZXhlcmNpc2UtbG9hZGluZy1pbmRpY2F0b3JcIik7XG4gIGlmIChyZXZlYWxTdGF0dXMpIHtcbiAgICByZXZlYWxTdGF0dXMucmVtb3ZlKCk7XG4gICAgZG9jdW1lbnQucXVlcnlTZWxlY3RvcihcIi5yZXZlYWwgPiAuc2xpZGVzXCIpLmFwcGVuZENoaWxkKHJldmVhbFN0YXR1cyk7XG4gIH1cblxuICAvLyBNYWtlIGFueSByZXZlYWwgc2xpZGVzIHdpdGggbGl2ZSBjZWxscyBzY3JvbGxhYmxlXG4gIGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3JBbGwoXCIucmV2ZWFsIC5leGVyY2lzZS1jZWxsXCIpLmZvckVhY2goKGVsKSA9PiB7XG4gICAgZWwuY2xvc2VzdCgnc2VjdGlvbi5zbGlkZScpLmNsYXNzTGlzdC5hZGQoXCJzY3JvbGxhYmxlXCIpO1xuICB9KVxuXG4gIC8vIHdlYlIgc3VwcGxlbWVudGFsIGRhdGEgYW5kIG9wdGlvbnNcbiAgY29uc3QgZGF0YUNvbnRlbnQgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKGBzY3JpcHRbdHlwZT1cXFwid2Vici1kYXRhXFxcIl1gKS50ZXh0Q29udGVudDtcbiAgY29uc3QgZGF0YSA9IEpTT04ucGFyc2UoYjY0RGVjb2RlKGRhdGFDb250ZW50KSk7XG5cbiAgLy8gR3JhYiBsaXN0IG9mIHJlc291cmNlcyB0byBiZSBkb3dubG9hZGVkXG4gIGNvbnN0IGZpbGVzQ29udGVudCA9IGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoYHNjcmlwdFt0eXBlPVxcXCJ2ZnMtZmlsZVxcXCJdYCkudGV4dENvbnRlbnQ7XG4gIGNvbnN0IGZpbGVzID0gSlNPTi5wYXJzZShiNjREZWNvZGUoZmlsZXNDb250ZW50KSk7XG5cbiAgLy8gSW5pdGlhbGlzZSB3ZWJSIGFuZCBzZXR1cCBmb3IgUiBjb2RlIGV2YWx1YXRpb25cbiAgbGV0IHdlYlJQcm9taXNlID0gKGFzeW5jICh3ZWJSKSA9PiB7XG4gICAgc3RhdHVzVGV4dC50ZXh0Q29udGVudCA9IGBEb3dubG9hZGluZyB3ZWJSYDtcbiAgICBhd2FpdCB3ZWJSLmluaXQoKTtcblxuICAgIC8vIEluc3RhbGwgcHJvdmlkZWQgbGlzdCBvZiBwYWNrYWdlc1xuICAgIC8vIEVuc3VyZSB3ZWJSIGRlZmF1bHQgcmVwbyBpcyBpbmNsdWRlZFxuICAgIGRhdGEucGFja2FnZXMucmVwb3MucHVzaChcImh0dHBzOi8vcmVwby5yLXdhc20ub3JnXCIpXG4gICAgYXdhaXQgZGF0YS5wYWNrYWdlcy5wa2dzLm1hcCgocGtnKSA9PiAoKSA9PiB7XG4gICAgICBzdGF0dXNUZXh0LnRleHRDb250ZW50ID0gYERvd25sb2FkaW5nIHBhY2thZ2U6ICR7cGtnfWA7XG4gICAgICByZXR1cm4gd2ViUi5ldmFsUlZvaWQoYFxuICAgICAgICB3ZWJyOjppbnN0YWxsKHBrZywgcmVwb3MgPSByZXBvcylcbiAgICAgICAgbGlicmFyeShwa2csIGNoYXJhY3Rlci5vbmx5ID0gVFJVRSlcbiAgICAgIGAsIHsgZW52OiB7XG4gICAgICAgIHBrZzogcGtnLFxuICAgICAgICByZXBvczogZGF0YS5wYWNrYWdlcy5yZXBvcyxcbiAgICAgIH19KTtcbiAgICB9KS5yZWR1Y2UoKGN1ciwgbmV4dCkgPT4gY3VyLnRoZW4obmV4dCksIFByb21pc2UucmVzb2x2ZSgpKTtcblxuICAgIC8vIERvd25sb2FkIGFuZCBpbnN0YWxsIHJlc291cmNlc1xuICAgIGF3YWl0IGZpbGVzLm1hcCgoZmlsZSkgPT4gYXN5bmMgKCkgPT4ge1xuICAgICAgY29uc3QgbmFtZSA9IGZpbGUuc3Vic3RyaW5nKGZpbGUubGFzdEluZGV4T2YoJy8nKSArIDEpO1xuICAgICAgc3RhdHVzVGV4dC50ZXh0Q29udGVudCA9IGBEb3dubG9hZGluZyByZXNvdXJjZTogJHtuYW1lfWA7XG4gICAgICBjb25zdCByZXNwb25zZSA9IGF3YWl0IGZldGNoKGZpbGUpO1xuICAgICAgaWYgKCFyZXNwb25zZS5vaykge1xuICAgICAgICB0aHJvdyBuZXcgRXJyb3IoYENhbid0IGRvd25sb2FkIFxcYCR7ZmlsZX1cXGAuIEVycm9yICR7cmVzcG9uc2Uuc3RhdHVzfTogXCIke3Jlc3BvbnNlLnN0YXR1c1RleHR9XCIuYCk7XG4gICAgICB9XG4gICAgICBjb25zdCBkYXRhID0gYXdhaXQgcmVzcG9uc2UuYXJyYXlCdWZmZXIoKTtcblxuICAgICAgLy8gU3RvcmUgVVJMcyBpbiB0aGUgY3dkIHdpdGhvdXQgYW55IHN1YmRpcmVjdG9yeSBzdHJ1Y3R1cmVcbiAgICAgIGlmIChmaWxlLmluY2x1ZGVzKFwiOi8vXCIpKSB7XG4gICAgICAgIGZpbGUgPSBuYW1lO1xuICAgICAgfVxuXG4gICAgICAvLyBDb2xsYXBzZSBoaWdoZXIgZGlyZWN0b3J5IHN0cnVjdHVyZVxuICAgICAgZmlsZSA9IGNvbGxhcHNlUGF0aChmaWxlKTtcblxuICAgICAgLy8gQ3JlYXRlIGRpcmVjdG9yeSB0cmVlLCBpZ25vcmluZyBcImRpcmVjdG9yeSBleGlzdHNcIiBWRlMgZXJyb3JzXG4gICAgICBjb25zdCBwYXJ0cyA9IGZpbGUuc3BsaXQoJy8nKS5zbGljZSgwLCAtMSk7XG4gICAgICBsZXQgcGF0aCA9ICcnO1xuICAgICAgd2hpbGUgKHBhcnRzLmxlbmd0aCA+IDApIHtcbiAgICAgICAgcGF0aCArPSBwYXJ0cy5zaGlmdCgpICsgJy8nO1xuICAgICAgICBjb25zdCBhbmFseXNpcyA9IGF3YWl0IHdlYlIuRlMuYW5hbHl6ZVBhdGgocGF0aCk7XG4gICAgICAgIGlmICghYW5hbHlzaXMuZXhpc3RzKSB7XG4gICAgICAgICAgdHJ5IHtcbiAgICAgICAgICAgIGF3YWl0IHdlYlIuRlMubWtkaXIocGF0aCk7XG4gICAgICAgICAgfSBjYXRjaCAoZSkge1xuICAgICAgICAgICAgdGhyb3cgbmV3IEVycm9yKGBGaWxlc3lzdGVtIEVycm9yOiBcIiR7ZS5tZXNzYWdlfVwiLmApO1xuICAgICAgICAgIH1cbiAgICAgICAgfVxuICAgICAgfVxuXG4gICAgICAvLyBXcml0ZSB0aGlzIGZpbGUgdG8gdGhlIFZGU1xuICAgICAgcmV0dXJuIGF3YWl0IHdlYlIuRlMud3JpdGVGaWxlKGZpbGUsIG5ldyBVaW50OEFycmF5KGRhdGEpKTtcbiAgICB9KS5yZWR1Y2UoKGN1ciwgbmV4dCkgPT4gY3VyLnRoZW4obmV4dCksIFByb21pc2UucmVzb2x2ZSgpKTtcblxuICAgIHN0YXR1c1RleHQudGV4dENvbnRlbnQgPSBgSW5zdGFsbGluZyB3ZWJSIHNoaW1zYDtcbiAgICBhd2FpdCB3ZWJSLmV2YWxSVm9pZChgd2Vicjo6c2hpbV9pbnN0YWxsKClgKTtcblxuICAgIHN0YXR1c1RleHQudGV4dENvbnRlbnQgPSBgV2ViUiBlbnZpcm9ubWVudCBzZXR1cGA7XG4gICAgYXdhaXQgc2V0dXBSKHdlYlIsIGRhdGEpO1xuXG4gICAgc3RhdHVzVGV4dC5yZW1vdmUoKTtcbiAgICBpZiAoc3RhdHVzQ29udGFpbmVyLmNoaWxkcmVuLmxlbmd0aCA9PSAwKSB7XG4gICAgICBzdGF0dXNDb250YWluZXIucGFyZW50Tm9kZS5yZW1vdmUoKTtcbiAgICB9XG4gICAgcmV0dXJuIHdlYlI7XG4gIH0pKG5ldyBXZWJSKGRhdGEub3B0aW9ucykpO1xuXG4gIC8vIEtlZXAgdHJhY2sgb2YgaW5pdGlhbCBPSlMgYmxvY2sgcmVuZGVyXG4gIGNvbnN0IHJlbmRlcmVkT2pzID0ge307XG5cbiAgY29uc3QgcHJvY2VzcyA9IGFzeW5jIChjb250ZXh0LCBpbnB1dHMpID0+IHtcbiAgICBjb25zdCB3ZWJSID0gYXdhaXQgd2ViUlByb21pc2U7XG4gICAgY29uc3QgZXZhbHVhdG9yID0gbmV3IFdlYlJFdmFsdWF0b3Iod2ViUiwgY29udGV4dClcbiAgICBhd2FpdCBldmFsdWF0b3IucHJvY2VzcyhpbnB1dHMpO1xuICAgIHJldHVybiBldmFsdWF0b3IuY29udGFpbmVyO1xuICB9XG5cbiAgcmV0dXJuIHtcbiAgICBwcm9jZXNzLFxuICAgIHdlYlJQcm9taXNlLFxuICAgIHJlbmRlcmVkT2pzLFxuICB9O1xufVxuIn1dfQ==
+</script>
+<div id="exercise-loading-indicator" class="exercise-loading-indicator d-none d-flex align-items-center gap-2">
+<div id="exercise-loading-status" class="d-flex gap-2">
+
+</div>
+<div class="spinner-grow spinner-grow-sm">
+
+</div>
+</div>
+<script type="vfs-file">
+W10=
+</script>
 
 </main> <!-- /main -->
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W119
+</script>
+<script type="module">
+if (window.location.protocol === "file:") { alert("The OJS runtime does not work with file:// URLs. Please use a web server to view this document."); }
+window._ojs.paths.runtimeToDoc = "../../EXERCISES";
+window._ojs.paths.runtimeToRoot = "../..";
+window._ojs.paths.docToRoot = "..";
+window._ojs.selfContained = false;
+window._ojs.runtime.interpretFromScriptTags();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

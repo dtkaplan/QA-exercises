@@ -20,13 +20,13 @@
       of one refers to dimensionless ratios formed by dividing two exactly equal quantities.
 ```
 
-Two of the following are valid descriptions of flavors of one. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"flavors of one"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "flavors-of-one-3-two",
-  question = "Two of the following are valid descriptions of flavors of one. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"flavors of one\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = flavors_of_one_3_two_choices,
   multiple = TRUE
 )()

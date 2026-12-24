@@ -16,13 +16,13 @@
       states, not paths.
 ```
 
-Only one of the following is a valid description of state space. Mark that one.
+Only one of the following is a valid description of *"state space"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "state-space-13-one",
-  question = "Only one of the following is a valid description of state space. Mark that one.",
+  question = "Only one of the following is a valid description of *\"state space\"*. Mark that one.",
   answers = state_space_13_one_choices,
   multiple = FALSE
 )()

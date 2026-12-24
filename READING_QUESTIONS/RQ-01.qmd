@@ -19,10 +19,6 @@ source("../_exercise_startup.R")
 
 ## 2
 
-{{< include ../Chap-01/seahorse-enjoy-closet.qmd >}}
-
-## 3
-
 {{< include ../Chap-01/giraffe-read-coat.qmd >}}
 
 ## 4

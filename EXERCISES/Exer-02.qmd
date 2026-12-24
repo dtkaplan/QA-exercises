@@ -25,6 +25,7 @@ source("../_exercise_startup.R")
 :::: {.callout-note collapse=true}
 ## Chap 2 Key vocabulary
 
+
 ::: {.panel-tabset}
 
 ## Data

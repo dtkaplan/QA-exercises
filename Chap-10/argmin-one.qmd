@@ -17,13 +17,13 @@
     feedback: Correct.
 ```
 
-Only one of the following is a valid description of argmin. Mark that one.
+Only one of the following is a valid description of *"argmin"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "argmin-10-one",
-  question = "Only one of the following is a valid description of argmin. Mark that one.",
+  question = "Only one of the following is a valid description of *\"argmin\"*. Mark that one.",
   answers = argmin_10_one_choices,
   multiple = FALSE
 )()

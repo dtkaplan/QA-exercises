@@ -3,13 +3,14 @@ project:
   type: website
   render:
     - index.qmd
-    - Apps/App-113.qmd
-    - Apps/App-rotations.qmd
-    - Apps/App-GDP-Mortality.qmd
-    - Apps/App-SIR.qmd
+    # - Apps/App-113.qmd
+    # - Apps/App-rotations.qmd
+    # - Apps/App-GDP-Mortality.qmd
+    # - Apps/App-SIR.qmd
     - DRILL/Drill-??.qmd
     - READING_QUESTIONS/RQ-??.qmd
     - EXERCISES/Exer-??.qmd
+    - VOCABULARY/Vocab-??.qmd
 
 
 website: 

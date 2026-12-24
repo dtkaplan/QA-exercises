@@ -1,0 +1,145 @@
+---
+title: "*Quantitative Argumentation*"
+subtitle: "Chapter 8 Vocabulary Review"
+filters:
+  - live
+---
+
+```{r include=FALSE}
+source("../_exercise_startup.R")
+```
+
+{{< include ../_extensions/r-wasm/live/_knitr.qmd >}}
+
+```{r include=FALSE}
+library(drill)
+```
+
+`r devoirs3::devoirs_start("QA-vocab-08", feedback=TRUE)`
+
+
+::: {.panel-tabset}
+
+## 1.
+
+{{< include ../Chap-08/relative-probability-one.qmd >}}
+
+## 2.
+
+{{< include ../Chap-08/uniform-distribution-one.qmd >}}
+
+## 3.
+
+{{< include ../Chap-08/uncertainty-two.qmd >}}
+
+## 4.
+
+{{< include ../Chap-08/variance-two.qmd >}}
+
+## 5.
+
+{{< include ../Chap-08/uniform-distribution-two.qmd >}}
+
+## 6.
+
+{{< include ../Chap-08/hypothesis-one.qmd >}}
+
+## 7.
+
+{{< include ../Chap-08/frequentism-one.qmd >}}
+
+## 8.
+
+{{< include ../Chap-08/exponential-distribution-one.qmd >}}
+
+## 9.
+
+{{< include ../Chap-08/range-two.qmd >}}
+
+## 10.
+
+{{< include ../Chap-08/bayesian-one.qmd >}}
+
+## 11.
+
+{{< include ../Chap-08/frequentism-two.qmd >}}
+
+## 12.
+
+{{< include ../Chap-08/uncertainty-one.qmd >}}
+
+## 13.
+
+{{< include ../Chap-08/bayesian-two.qmd >}}
+
+## 14.
+
+{{< include ../Chap-08/probability-distributions-two.qmd >}}
+
+## 15.
+
+{{< include ../Chap-08/normal-distribution-one.qmd >}}
+
+## 16.
+
+{{< include ../Chap-08/standard-deviation-one.qmd >}}
+
+## 17.
+
+{{< include ../Chap-08/range-one.qmd >}}
+
+## 18.
+
+{{< include ../Chap-08/variance-one.qmd >}}
+
+## 19.
+
+{{< include ../Chap-08/standard-deviation-two.qmd >}}
+
+## 20.
+
+{{< include ../Chap-08/random-number-generation-one.qmd >}}
+
+## 21.
+
+{{< include ../Chap-08/probability-distributions-one.qmd >}}
+
+## 22.
+
+{{< include ../Chap-08/relative-probability-two.qmd >}}
+
+## 23.
+
+{{< include ../Chap-08/mean-one.qmd >}}
+
+## 24.
+
+{{< include ../Chap-08/simulation-two.qmd >}}
+
+## 25.
+
+{{< include ../Chap-08/normal-distribution-two.qmd >}}
+
+## 26.
+
+{{< include ../Chap-08/simulation-one.qmd >}}
+
+## 27.
+
+{{< include ../Chap-08/random-number-generation-two.qmd >}}
+
+## 28.
+
+{{< include ../Chap-08/hypothesis-two.qmd >}}
+
+## 29.
+
+{{< include ../Chap-08/exponential-distribution-two.qmd >}}
+
+## 30.
+
+{{< include ../Chap-08/mean-two.qmd >}}
+
+
+
+:::

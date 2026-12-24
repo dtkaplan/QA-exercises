@@ -1,8 +1,6 @@
 ---
 title: "*Quantitative Argumentation*"
 subtitle: "Chapter 12 Drill Questions"
-filters:
-  - live
 ---
 
 ```{r include=FALSE}
@@ -46,21 +44,6 @@ library(drill)
 
 
 
-:::: {.callout-note collapse=false}
-## Key vocabulary
-
-::: {.panel-tabset}
-
-## Posterior
-
-{{< include ../Chap-12/posterior-two.qmd >}}
-
-## Prior
-
-{{< include ../Chap-12/prior-two.qmd >}}
-
-:::
-::::
 
 
 

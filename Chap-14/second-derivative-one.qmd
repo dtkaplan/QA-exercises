@@ -17,13 +17,13 @@
       the derivative of the first derivative is.
 ```
 
-Only one of the following is a valid description of second derivative. Mark that one.
+Only one of the following is a valid description of *"second derivative"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "second-derivative-14-one",
-  question = "Only one of the following is a valid description of second derivative. Mark that one.",
+  question = "Only one of the following is a valid description of *\"second derivative\"*. Mark that one.",
   answers = second_derivative_14_one_choices,
   multiple = FALSE
 )()

@@ -20,13 +20,13 @@
       refers to examining a system by breaking it into contributing components.
 ```
 
-Two of the following are valid descriptions of analysis. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"analysis"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "analysis-3-two",
-  question = "Two of the following are valid descriptions of analysis. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"analysis\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = analysis_3_two_choices,
   multiple = TRUE
 )()

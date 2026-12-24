@@ -17,13 +17,13 @@
       an incremental change.
 ```
 
-Only one of the following is a valid description of margin. Mark that one.
+Only one of the following is a valid description of *"margin"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "margin-14-one",
-  question = "Only one of the following is a valid description of margin. Mark that one.",
+  question = "Only one of the following is a valid description of *\"margin\"*. Mark that one.",
   answers = margin_14_one_choices,
   multiple = FALSE
 )()

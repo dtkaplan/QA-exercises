@@ -16,13 +16,13 @@
       changes lead to small output changes.'
 ```
 
-Only one of the following is a valid description of continuity. Mark that one.
+Only one of the following is a valid description of *"continuity"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "continuity-14-one",
-  question = "Only one of the following is a valid description of continuity. Mark that one.",
+  question = "Only one of the following is a valid description of *\"continuity\"*. Mark that one.",
   answers = continuity_14_one_choices,
   multiple = FALSE
 )()

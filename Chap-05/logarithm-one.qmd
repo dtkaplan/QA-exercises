@@ -20,13 +20,13 @@
       value.
 ```
 
-Only one of the following is a valid description of logarithm. Mark that one.
+Only one of the following is a valid description of *"logarithm"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "logarithm-5-one",
-  question = "Only one of the following is a valid description of logarithm. Mark that one.",
+  question = "Only one of the following is a valid description of *\"logarithm\"*. Mark that one.",
   answers = logarithm_5_one_choices,
   multiple = FALSE
 )()

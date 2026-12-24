@@ -20,13 +20,13 @@
       refers to having the pure-number dimension, with no combination of base dimensions.
 ```
 
-Two of the following are valid descriptions of dimensionless. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"dimensionless"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "dimensionless-3-two",
-  question = "Two of the following are valid descriptions of dimensionless. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"dimensionless\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = dimensionless_3_two_choices,
   multiple = TRUE
 )()

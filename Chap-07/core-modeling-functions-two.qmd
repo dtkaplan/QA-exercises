@@ -21,13 +21,13 @@
       Good. This is indeed an invalid description. Why? Some core functions, such as flat(), are constant, but the collection includes many functions whose outputs vary with input.
 ```
 
-Two of the following are valid descriptions of core modeling functions. The other three are not. Mark all three of the INVALID descriptions.
+Two of the following are valid descriptions of *"core modeling functions"*. The other three are not. Mark all three of the INVALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "core-modeling-functions-7-two",
-  question = "Two of the following are valid descriptions of core modeling functions. The other three are not. Mark all three of the INVALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"core modeling functions\"*. The other three are not. Mark all three of the INVALID descriptions.",
   answers = core_modeling_functions_7_two_choices,
   multiple = TRUE
 )()

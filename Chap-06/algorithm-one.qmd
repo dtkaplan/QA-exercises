@@ -15,13 +15,13 @@
     feedback: A memorized input-output pair gives only one result. An algorithm specifies how to find outputs for inputs more generally.
 ```
 
-Only one of the following is a valid description of algorithm. Mark that one.
+Only one of the following is a valid description of *"algorithm"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "algorithm-6-one",
-  question = "Only one of the following is a valid description of algorithm. Mark that one.",
+  question = "Only one of the following is a valid description of *\"algorithm\"*. Mark that one.",
   answers = algorithm_6_one_choices,
   multiple = FALSE
 )()

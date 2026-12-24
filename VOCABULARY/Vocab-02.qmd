@@ -1,0 +1,96 @@
+---
+title: "*Quantitative Argumentation*"
+subtitle: "Chapter 2 Vocabulary Review"
+filters:
+  - live
+---
+
+```{r include=FALSE}
+source("../_exercise_startup.R")
+```
+
+{{< include ../_extensions/r-wasm/live/_knitr.qmd >}}
+
+```{r include=FALSE}
+library(drill)
+```
+
+`r devoirs3::devoirs_start("QA-vocab-02", feedback=TRUE)`
+
+
+::: {.panel-tabset}
+
+## 1.
+
+{{< include ../Chap-02/sample-two.qmd >}}
+
+## 2.
+
+{{< include ../Chap-02/data-two.qmd >}}
+
+## 3.
+
+{{< include ../Chap-02/dimension-two.qmd >}}
+
+## 4.
+
+{{< include ../Chap-02/operationalization-two.qmd >}}
+
+## 5.
+
+{{< include ../Chap-02/variable-two.qmd >}}
+
+## 6.
+
+{{< include ../Chap-02/data-frame-two.qmd >}}
+
+## 7.
+
+{{< include ../Chap-02/operationalization-one.qmd >}}
+
+## 8.
+
+{{< include ../Chap-02/object-type-two.qmd >}}
+
+## 9.
+
+{{< include ../Chap-02/data-frame-one.qmd >}}
+
+## 10.
+
+{{< include ../Chap-02/value-one.qmd >}}
+
+## 11.
+
+{{< include ../Chap-02/data-one.qmd >}}
+
+## 12.
+
+{{< include ../Chap-02/dimension-one.qmd >}}
+
+## 13.
+
+{{< include ../Chap-02/specimen-one.qmd >}}
+
+## 14.
+
+{{< include ../Chap-02/value-two.qmd >}}
+
+## 15.
+
+{{< include ../Chap-02/object-type-one.qmd >}}
+
+## 16.
+
+{{< include ../Chap-02/variable-one.qmd >}}
+
+## 17.
+
+{{< include ../Chap-02/sample-one.qmd >}}
+
+## 18.
+
+{{< include ../Chap-02/specimen-two.qmd >}}
+
+
+:::

@@ -23,13 +23,13 @@
       exponent in scientific notation.
 ```
 
-Two of the following are valid descriptions of magnitude. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"magnitude"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "magnitude-5-two",
-  question = "Two of the following are valid descriptions of magnitude. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"magnitude\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = magnitude_5_two_choices,
   multiple = TRUE
 )()

@@ -18,13 +18,13 @@
     feedback: Correct.
 ```
 
-Two of the following are valid descriptions of range. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"range"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "range-8-two",
-  question = "Two of the following are valid descriptions of range. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"range\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = range_8_two_choices,
   multiple = TRUE
 )()

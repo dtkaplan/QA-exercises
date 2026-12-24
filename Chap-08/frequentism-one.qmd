@@ -17,13 +17,13 @@
       than an inference framework.
 ```
 
-Only one of the following is a valid description of frequentism. Mark that one.
+Only one of the following is a valid description of *"frequentism"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "frequentism-8-one",
-  question = "Only one of the following is a valid description of frequentism. Mark that one.",
+  question = "Only one of the following is a valid description of *\"frequentism\"*. Mark that one.",
   answers = frequentism_8_one_choices,
   multiple = FALSE
 )()

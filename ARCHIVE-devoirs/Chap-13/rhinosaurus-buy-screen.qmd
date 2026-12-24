@@ -59,6 +59,33 @@ The *rate of change of ${\cal P}$ with respect to ${\cal C}$* is a conversion fa
 
 For the sake of discussion, let's image a system that uses several different factors to account for a person's *mood*. 
 
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const pre = document.querySelector(
+    "#exr-rhinosaurus-buy-screen pre.mermaid-js"
+  );
+  if (!pre) return;
+
+  const source = pre.textContent;
+  const host = pre.parentElement;
+  let renderCount = 0;
+
+  document.addEventListener("shown.bs.tab", async (event) => {
+    const selector = event.target.getAttribute("data-bs-target");
+    const panel = selector && document.querySelector(selector);
+    if (!panel?.contains(host)) return;
+
+    const { svg } = await mermaid.mermaidAPI.render(
+      source,
+      host
+    );
+
+    host.innerHTML = svg;
+    host.querySelector("svg")?.classList.add("mermaid-js");
+  });
+});
+</script>
+
 ```{mermaid}
 graph LR
   A(Day of year)

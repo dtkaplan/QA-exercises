@@ -21,13 +21,13 @@
       quantity.
 ```
 
-Two of the following are valid descriptions of number line. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"number line"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "number-line-3-two",
-  question = "Two of the following are valid descriptions of number line. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"number line\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = number_line_3_two_choices,
   multiple = TRUE
 )()

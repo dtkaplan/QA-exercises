@@ -17,13 +17,13 @@
       a shared measurement scale.
 ```
 
-Only one of the following is a valid description of incommensurate. Mark that one.
+Only one of the following is a valid description of *"incommensurate"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "incommensurate-10-one",
-  question = "Only one of the following is a valid description of incommensurate. Mark that one.",
+  question = "Only one of the following is a valid description of *\"incommensurate\"*. Mark that one.",
   answers = incommensurate_10_one_choices,
   multiple = FALSE
 )()

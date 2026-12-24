@@ -18,13 +18,13 @@
       refers to the process of constructing good arguments from evidence and reasoning.
 ```
 
-Only one of the following is a valid description of argumentation. Mark that one.
+Only one of the following is a valid description of *"argumentation"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "argumentation-1-one",
-  question = "Only one of the following is a valid description of argumentation. Mark that one.",
+  question = "Only one of the following is a valid description of *\"argumentation\"*. Mark that one.",
   answers = argumentation_1_one_choices,
   multiple = FALSE
 )()

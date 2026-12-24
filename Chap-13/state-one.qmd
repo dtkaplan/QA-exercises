@@ -15,13 +15,13 @@
       configuration.
 ```
 
-Only one of the following is a valid description of state. Mark that one.
+Only one of the following is a valid description of *"state"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "state-13-one",
-  question = "Only one of the following is a valid description of state. Mark that one.",
+  question = "Only one of the following is a valid description of *\"state\"*. Mark that one.",
   answers = state_13_one_choices,
   multiple = FALSE
 )()

@@ -1,8 +1,6 @@
 ---
 title: "*Quantitative Argumentation*"
 subtitle: "Chapter 11 Drill Questions"
-filters:
-  - live
 ---
 
 ```{r include=FALSE}
@@ -52,28 +50,5 @@ library(drill)
 ::::
 
 
-:::: {.callout-note collapse=false}
-## Key vocabulary
-
-::: {.panel-tabset}
-
-## Likelihood
-
-{{< include ../Chap-11/likelihood-two.qmd >}}
-
-## Likelihood framework
-
-{{< include ../Chap-11/likelihood-framework-two.qmd >}}
-
-## Null hypothesis
-
-{{< include ../Chap-11/null-hypothesis-two.qmd >}}
-
-## Scientific method
-
-{{< include ../Chap-11/scientific-method-two.qmd >}}
-
-:::
-::::
 
 

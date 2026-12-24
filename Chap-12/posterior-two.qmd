@@ -19,13 +19,13 @@
     feedback: Correct.
 ```
 
-Two of the following are valid descriptions of posterior. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"posterior"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "posterior-12-two",
-  question = "Two of the following are valid descriptions of posterior. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"posterior\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = posterior_12_two_choices,
   multiple = TRUE
 )()

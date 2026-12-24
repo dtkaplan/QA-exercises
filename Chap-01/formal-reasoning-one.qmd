@@ -21,13 +21,13 @@
       yields certain conclusions.
 ```
 
-Only one of the following is a valid description of formal reasoning. Mark that one.
+Only one of the following is a valid description of *"formal reasoning"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "formal-reasoning-1-one",
-  question = "Only one of the following is a valid description of formal reasoning. Mark that one.",
+  question = "Only one of the following is a valid description of *\"formal reasoning\"*. Mark that one.",
   answers = formal_reasoning_1_one_choices,
   multiple = FALSE
 )()

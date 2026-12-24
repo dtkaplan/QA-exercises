@@ -17,13 +17,13 @@
     feedback: Correct.
 ```
 
-Only one of the following is a valid description of sorting. Mark that one.
+Only one of the following is a valid description of *"sorting"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "sorting-5-one",
-  question = "Only one of the following is a valid description of sorting. Mark that one.",
+  question = "Only one of the following is a valid description of *\"sorting\"*. Mark that one.",
   answers = sorting_5_one_choices,
   multiple = FALSE
 )()

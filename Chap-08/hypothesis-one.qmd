@@ -15,13 +15,13 @@
     feedback: A hypothesis is open to assessment and revision in light of evidence.
 ```
 
-Only one of the following is a valid description of hypothesis. Mark that one.
+Only one of the following is a valid description of *"hypothesis"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "hypothesis-8-one",
-  question = "Only one of the following is a valid description of hypothesis. Mark that one.",
+  question = "Only one of the following is a valid description of *\"hypothesis\"*. Mark that one.",
   answers = hypothesis_8_one_choices,
   multiple = FALSE
 )()

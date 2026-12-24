@@ -21,13 +21,13 @@
       it.
 ```
 
-Two of the following are valid descriptions of space. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"space"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "space-3-two",
-  question = "Two of the following are valid descriptions of space. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"space\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = space_3_two_choices,
   multiple = TRUE
 )()

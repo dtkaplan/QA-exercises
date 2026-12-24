@@ -19,13 +19,13 @@
     feedback: A time series is ordered by time, not by magnitude.
 ```
 
-Two of the following are valid descriptions of time series. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"time series"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "time-series-13-two",
-  question = "Two of the following are valid descriptions of time series. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"time series\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = time_series_13_two_choices,
   multiple = TRUE
 )()

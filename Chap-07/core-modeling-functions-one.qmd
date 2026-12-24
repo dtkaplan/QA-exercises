@@ -17,13 +17,13 @@
       Correct.
 ```
 
-Only one of the following is a valid description of core modeling functions. Mark that one.
+Only one of the following is a valid description of *"core modeling functions"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "core-modeling-functions-7-one",
-  question = "Only one of the following is a valid description of core modeling functions. Mark that one.",
+  question = "Only one of the following is a valid description of *\"core modeling functions\"*. Mark that one.",
   answers = core_modeling_functions_7_one_choices,
   multiple = FALSE
 )()

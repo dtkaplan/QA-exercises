@@ -20,13 +20,13 @@
       units refers to fundamental si units that are not defined in terms of one another.
 ```
 
-Two of the following are valid descriptions of base units. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"base units"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "base-units-3-two",
-  question = "Two of the following are valid descriptions of base units. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"base units\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = base_units_3_two_choices,
   multiple = TRUE
 )()

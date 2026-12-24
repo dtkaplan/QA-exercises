@@ -1,0 +1,1800 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Quantitative Argumentation – Quantitative Argumentation</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-bf8f49345ee328fa78402b74928d9a93.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/live-runtime/live-runtime.js" type="module"></script>
+<link href="../site_libs/quarto-contrib/live-runtime/live-runtime.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script type="module" src="../site_libs/quarto-ojs/quarto-ojs-runtime.js"></script>
+<link href="../site_libs/quarto-ojs/quarto-ojs.css" rel="stylesheet">
+
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="quarto-light">
+
+<div id="quarto-search-results"></div>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><em>Quantitative Argumentation</em></h1>
+<p class="subtitle lead">Chapter 13 Vocabulary Review</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<script data-devoirs3-css=".devoirs3-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.devoirs3-feedback {
+  box-sizing: border-box;
+  display: inline-block;
+  padding: 0.2rem 0.45rem;
+  border: 1px solid #8aaed0;
+  color: #15558a;
+  background-color: #f1f7fc;
+}
+
+.devoirs3-selection-widget:not(.devoirs3-selection-inline) .devoirs3-choice {
+  display: block;
+}
+
+.devoirs3-selection-inline .devoirs3-choice {
+  margin-right: 1em;
+}
+
+.devoirs3-label {
+  color: #666;
+  font-style: italic;
+}
+
+.devoirs3-clear-button {
+  padding: 0.1rem 0.3rem;
+  border: 1px solid #aaa;
+  border-radius: 2px;
+  color: #222;
+  background-color: #eee;
+  font-size: 6pt;
+}
+
+.devoirs3-clear-button:focus-visible {
+  outline: 2px solid #15558a;
+  outline-offset: 2px;
+}
+
+.devoirs3-collector {
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  margin-bottom: 1rem;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #8aaed0;
+  background-color: #f1f7fc;
+}
+
+.devoirs3-collector-button {
+  padding: 0.35rem 0.65rem;
+  border: 1px solid #15558a;
+  border-radius: 2px;
+  color: #fff;
+  background-color: #15558a;
+  font: inherit;
+  font-weight: 600;
+}
+
+.devoirs3-collector-button:focus-visible,
+.devoirs3-collector-fallback:focus-visible,
+.devoirs3-label-toggle input:focus-visible {
+  outline: 2px solid #15558a;
+  outline-offset: 2px;
+}
+
+.devoirs3-label-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.devoirs3-collector-fallback {
+  box-sizing: border-box;
+  flex-basis: 100%;
+  max-width: 100%;
+  resize: both;
+}" data-devoirs3-collector="true" data-devoirs3-labels="true">const style = document.createElement('style');
+style.textContent = document.currentScript.dataset.devoirs3Css;
+document.head.appendChild(style);
+(() => {
+  "use strict";
+
+  const collectorEnabled = document.currentScript.dataset.devoirs3Collector === "true";
+  const labelsEnabled = document.currentScript.dataset.devoirs3Labels === "true";
+  const stateByWidget = new WeakMap();
+  const storagePrefix = "devoirs3:v1:";
+
+  function widgetFor(target) {
+    return target.closest('[data-devoirs3-widget]');
+  }
+
+  function inputFor(widget) {
+    return widget.querySelector("[data-devoirs3-input]");
+  }
+
+  function isSelection(widget) {
+    return widget.dataset.devoirs3Widget === "selection";
+  }
+
+  function selectionInputs(widget) {
+    return Array.from(widget.querySelectorAll("[data-devoirs3-option]"));
+  }
+
+  function setFeedback(feedback, html) {
+    const mathJax = window.MathJax;
+    if (mathJax && typeof mathJax.typesetClear === "function") {
+      mathJax.typesetClear([feedback]);
+    }
+    feedback.innerHTML = html;
+    feedback.hidden = !html;
+    if (!html || !mathJax || typeof mathJax.typesetPromise !== "function") return;
+
+    const typeset = () => mathJax.typesetPromise([feedback]);
+    const ready = mathJax.startup && mathJax.startup.promise
+      ? mathJax.startup.promise.then(typeset)
+      : typeset();
+    if (ready && typeof ready.catch === "function") ready.catch(() => {});
+  }
+
+  function storageKey(widget) {
+    return storagePrefix + encodeURIComponent(widget.dataset.docid) + ":" +
+      encodeURIComponent(widget.dataset.label);
+  }
+
+  function createSubmission() {
+    const widgets = Array.from(document.querySelectorAll("[data-devoirs3-widget]"));
+    const docID = widgets[0]?.dataset.docid || "";
+    const responses = [];
+
+    widgets.forEach((widget) => {
+      if (isSelection(widget)) {
+        const value = selectionInputs(widget)
+          .filter((input) => input.checked)
+          .map((input) => input.dataset.optionId);
+        if (value.length) {
+          responses.push({ label: widget.dataset.label, type: "selection", value });
+        }
+        return;
+      }
+
+      const value = inputFor(widget).value.replace(/\r\n?/g, "\n");
+      if (!value.length) return;
+      const state = stateByWidget.get(widget);
+      const activeMs = state.activeSince !== null && !document.hidden
+        ? performance.now() - state.activeSince
+        : 0;
+      const duration = Math.round(state.elapsed + activeMs) / 1000;
+      responses.push({ label: widget.dataset.label, type: "text", value, duration });
+    });
+
+    return {
+      schemaVersion: 1,
+      docID,
+      collectedAt: new Date().toISOString(),
+      responses
+    };
+  }
+
+  function initializeCollector() {
+    if ((!collectorEnabled && !labelsEnabled) || document.querySelector("[data-devoirs3-collector-ui]")) return;
+
+    const toolbar = document.createElement("div");
+    toolbar.className = "devoirs3-collector";
+    toolbar.dataset.devoirs3CollectorUi = "";
+
+    if (collectorEnabled) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "devoirs3-collector-button";
+      button.textContent = "Copy answers";
+
+      const status = document.createElement("span");
+      status.className = "devoirs3-collector-status";
+      status.setAttribute("role", "status");
+      status.setAttribute("aria-live", "polite");
+
+      const fallback = document.createElement("textarea");
+      fallback.className = "devoirs3-collector-fallback";
+      fallback.setAttribute("aria-label", "Collected answers");
+      fallback.readOnly = true;
+      fallback.rows = 1;
+      fallback.hidden = true;
+
+      button.addEventListener("click", async () => {
+        const submission = JSON.stringify(createSubmission());
+        try {
+          if (!navigator.clipboard || typeof navigator.clipboard.writeText !== "function") {
+            throw new Error("Clipboard API unavailable");
+          }
+          await navigator.clipboard.writeText(submission);
+          fallback.hidden = true;
+          status.textContent = "Answers copied.";
+        } catch (_) {
+          fallback.value = submission;
+          fallback.hidden = false;
+          status.textContent = "Clipboard unavailable. Copy the answers below.";
+          fallback.focus();
+          fallback.select();
+        }
+      });
+
+      toolbar.append(button, status, fallback);
+    }
+
+    if (labelsEnabled) {
+      const labelToggle = document.createElement("label");
+      labelToggle.className = "devoirs3-label-toggle";
+      const checkbox = document.createElement("input");
+      checkbox.type = "checkbox";
+      checkbox.addEventListener("change", () => {
+        document.querySelectorAll("[data-devoirs3-label]").forEach((label) => {
+          label.hidden = !checkbox.checked;
+        });
+      });
+      labelToggle.append(checkbox, document.createTextNode("Labels?"));
+      toolbar.append(labelToggle);
+    }
+
+    document.body.prepend(toolbar);
+  }
+
+  function save(widget) {
+    if (isSelection(widget)) {
+      const selected = selectionInputs(widget)
+        .filter((input) => input.checked)
+        .map((input) => input.dataset.optionId);
+      try {
+        if (selected.length) {
+          localStorage.setItem(storageKey(widget), JSON.stringify({ value: selected }));
+        } else {
+          localStorage.removeItem(storageKey(widget));
+        }
+      } catch (_) {
+        // The widget remains usable when browser storage is unavailable.
+      }
+      return;
+    }
+    const input = inputFor(widget);
+    const state = stateByWidget.get(widget);
+    let duration = state.elapsed;
+    if (state.activeSince !== null && !document.hidden) {
+      duration += performance.now() - state.activeSince;
+    }
+    try {
+      localStorage.setItem(storageKey(widget), JSON.stringify({
+        value: input.value,
+        durationMs: duration
+      }));
+    } catch (_) {
+      // The widget remains usable when browser storage is unavailable.
+    }
+  }
+
+  function pause(widget) {
+    const state = stateByWidget.get(widget);
+    if (state.activeSince === null) return;
+    state.elapsed += performance.now() - state.activeSince;
+    state.activeSince = null;
+    save(widget);
+  }
+
+  function resume(widget) {
+    const state = stateByWidget.get(widget);
+    if (!document.hidden && state.activeSince === null) {
+      state.activeSince = performance.now();
+    }
+  }
+
+  function initialize(root = document) {
+    root.querySelectorAll("[data-devoirs3-widget]").forEach((widget) => {
+      if (stateByWidget.has(widget)) return;
+      if (isSelection(widget)) {
+        let saved = null;
+        try {
+          saved = JSON.parse(localStorage.getItem(storageKey(widget)) || "null");
+        } catch (_) {
+          saved = null;
+        }
+        if (saved && Array.isArray(saved.value)) {
+          const selected = new Set(saved.value);
+          selectionInputs(widget).forEach((input) => {
+            input.checked = selected.has(input.dataset.optionId);
+          });
+        }
+        stateByWidget.set(widget, {});
+        return;
+      }
+      const input = inputFor(widget);
+      let saved = null;
+      try {
+        saved = JSON.parse(localStorage.getItem(storageKey(widget)) || "null");
+      } catch (_) {
+        saved = null;
+      }
+      const durationMs = saved && Number.isFinite(saved.durationMs)
+        ? Math.max(0, saved.durationMs)
+        : 0;
+      stateByWidget.set(widget, { elapsed: durationMs, activeSince: null });
+      if (saved && typeof saved.value === "string") input.value = saved.value;
+    });
+    if (root === document) initializeCollector();
+  }
+
+  function initializeMathJax() {
+    const hasFeedbackMath = Array.from(document.querySelectorAll("[data-feedback-html]"))
+      .some((input) => input.dataset.feedbackHtml.includes('class="math inline"'));
+    if (!document.querySelector(".devoirs3-choice .math.inline") && !hasFeedbackMath) return;
+    const alreadyConfigured = window.MathJax || Array.from(document.scripts).some((script) =>
+      /mathjax/i.test(script.src)
+    );
+    if (alreadyConfigured) return;
+
+    window.MathJax = { tex: { inlineMath: [["\\(", "\\)"]] } };
+    const script = document.createElement("script");
+    script.src = "https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js";
+    script.async = true;
+    document.head.appendChild(script);
+  }
+
+  function initializeWhenReady() {
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", () => {
+        initialize();
+        initializeMathJax();
+      }, { once: true });
+    } else {
+      initialize();
+      initializeMathJax();
+    }
+  }
+
+  document.addEventListener("input", (event) => {
+    if (!event.target.matches("[data-devoirs3-input]")) return;
+    const widget = widgetFor(event.target);
+    if (widget) save(widget);
+  });
+
+  document.addEventListener("change", (event) => {
+    if (!event.target.matches("[data-devoirs3-option]")) return;
+    const widget = widgetFor(event.target);
+    if (!widget) return;
+    save(widget);
+    const feedback = widget.querySelector("[data-devoirs3-feedback]");
+    if (widget.dataset.feedbackEnabled === "true") {
+      const feedbackHtml = widget.dataset.multiple === "true" && !event.target.checked
+        ? ""
+        : event.target.dataset.feedbackHtml || "";
+      setFeedback(feedback, feedbackHtml);
+    }
+  });
+
+  document.addEventListener("focusin", (event) => {
+    if (!event.target.matches("[data-devoirs3-input]")) return;
+    const widget = widgetFor(event.target);
+    if (widget) resume(widget);
+  });
+
+  document.addEventListener("focusout", (event) => {
+    if (!event.target.matches("[data-devoirs3-input]")) return;
+    const widget = widgetFor(event.target);
+    if (widget) pause(widget);
+  });
+
+  document.addEventListener("click", (event) => {
+    const selectionButton = event.target.closest("[data-devoirs3-clear-selection]");
+    if (selectionButton) {
+      const selectionWidget = widgetFor(selectionButton);
+      if (!selectionWidget) return;
+      selectionInputs(selectionWidget).forEach((input) => {
+        input.checked = false;
+      });
+      const feedback = selectionWidget.querySelector("[data-devoirs3-feedback]");
+      setFeedback(feedback, "");
+      try {
+        localStorage.removeItem(storageKey(selectionWidget));
+      } catch (_) {
+        // Clearing the visible choices still works without browser storage.
+      }
+      return;
+    }
+    const button = event.target.closest("[data-devoirs3-clear]");
+    if (!button) return;
+    const widget = widgetFor(button);
+    if (!widget) return;
+    const state = stateByWidget.get(widget);
+    state.elapsed = 0;
+    state.activeSince = null;
+    const input = inputFor(widget);
+    input.value = input.defaultValue;
+    try {
+      localStorage.removeItem(storageKey(widget));
+    } catch (_) {
+      // Clearing the visible field still works without browser storage.
+    }
+  });
+
+  document.addEventListener("visibilitychange", () => {
+    document.querySelectorAll('[data-devoirs3-widget="text"]').forEach((widget) => {
+      if (document.hidden) {
+        pause(widget);
+      } else if (inputFor(widget) === document.activeElement) {
+        resume(widget);
+      }
+    });
+  });
+
+  window.addEventListener("pagehide", () => {
+    document.querySelectorAll('[data-devoirs3-widget="text"]').forEach(pause);
+  });
+
+  initializeWhenReady();
+})();</script>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href="">1.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href="">2.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-3" role="tab" aria-controls="tabset-1-3" aria-selected="false" href="">3.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-4-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-4" role="tab" aria-controls="tabset-1-4" aria-selected="false" href="">4.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-5-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-5" role="tab" aria-controls="tabset-1-5" aria-selected="false" href="">5.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-6-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-6" role="tab" aria-controls="tabset-1-6" aria-selected="false" href="">6.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-7-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-7" role="tab" aria-controls="tabset-1-7" aria-selected="false" href="">7.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-8-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-8" role="tab" aria-controls="tabset-1-8" aria-selected="false" href="">8.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-9-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-9" role="tab" aria-controls="tabset-1-9" aria-selected="false" href="">9.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-10-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-10" role="tab" aria-controls="tabset-1-10" aria-selected="false" href="">10.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-11-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-11" role="tab" aria-controls="tabset-1-11" aria-selected="false" href="">11.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-12-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-12" role="tab" aria-controls="tabset-1-12" aria-selected="false" href="">12.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-13-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-13" role="tab" aria-controls="tabset-1-13" aria-selected="false" href="">13.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-14-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-14" role="tab" aria-controls="tabset-1-14" aria-selected="false" href="">14.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-15-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-15" role="tab" aria-controls="tabset-1-15" aria-selected="false" href="">15.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-16-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-16" role="tab" aria-controls="tabset-1-16" aria-selected="false" href="">16.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-17-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-17" role="tab" aria-controls="tabset-1-17" aria-selected="false" href="">17.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-18-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-18" role="tab" aria-controls="tabset-1-18" aria-selected="false" href="">18.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-19-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-19" role="tab" aria-controls="tabset-1-19" aria-selected="false" href="">19.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-20-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-20" role="tab" aria-controls="tabset-1-20" aria-selected="false" href="">20.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-21-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-21" role="tab" aria-controls="tabset-1-21" aria-selected="false" href="">21.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-22-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-22" role="tab" aria-controls="tabset-1-22" aria-selected="false" href="">22.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-23-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-23" role="tab" aria-controls="tabset-1-23" aria-selected="false" href="">23.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-24-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-24" role="tab" aria-controls="tabset-1-24" aria-selected="false" href="">24.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-25-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-25" role="tab" aria-controls="tabset-1-25" aria-selected="false" href="">25.</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-26-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-26" role="tab" aria-controls="tabset-1-26" aria-selected="false" href="">26.</a></li></ul>
+<div class="tab-content">
+<div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
+<p>Only one of the following is a valid description of <em>“skeleton”</em>. Mark that one.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-13" data-label="skeleton-13-one" data-feedback-enabled="true" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"skeleton"*. Mark that one.</legend>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-736b656c65746f6e2d31332d6f6e65" id="devoirs3-selection-736b656c65746f6e2d31332d6f6e65-1" value="AAgtckb" data-devoirs3-option="" data-option-id="AAgtckb" data-feedback="The skeleton is the structure before coefficients, or the model's 'flesh,' is filled in." data-feedback-html="The skeleton is the structure before coefficients, or the model’s ‘flesh,’ is filled in.">
+    <span>A complete numerical model with every coefficient already determined.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-736b656c65746f6e2d31332d6f6e65" id="devoirs3-selection-736b656c65746f6e2d31332d6f6e65-2" value="BApvooa" data-devoirs3-option="" data-option-id="BApvooa" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A basic function pattern that identifies which terms will appear before model-specific coefficients are added.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-736b656c65746f6e2d31332d6f6e65" id="devoirs3-selection-736b656c65746f6e2d31332d6f6e65-3" value="CAxufoy" data-devoirs3-option="" data-option-id="CAxufoy" data-feedback="The chapter uses skeleton figuratively for a function's structural template." data-feedback-html="The chapter uses skeleton figuratively for a function’s structural template.">
+    <span>A physical framework made of bones that supports a moving body.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-736b656c65746f6e2d31332d6f6e65" id="devoirs3-selection-736b656c65746f6e2d31332d6f6e65-4" value="DAelahf" data-devoirs3-option="" data-option-id="DAelahf" data-feedback="An output is a function evaluation; the skeleton is the form of the function itself." data-feedback-html="An output is a function evaluation; the skeleton is the form of the function itself.">
+    <span>A completed output value produced by evaluating a function.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;skeleton&quot;*. Mark that one.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">skeleton-13-one</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
+<p>Two of the following are valid descriptions of <em>“Euler framework”</em>. The other three are not. Mark both of the VALID descriptions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-13" data-label="euler-framework-13-two" data-feedback-enabled="true" data-multiple="true">
+  <legend class="devoirs3-visually-hidden">Two of the following are valid descriptions of *"Euler framework"*. The other three are not. Mark both of the VALID descriptions.</legend>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-65756c65722d6672616d65776f726b2d31332d74776f" id="devoirs3-selection-65756c65722d6672616d65776f726b2d31332d74776f-1" value="AArdxmt" data-devoirs3-option="" data-option-id="AArdxmt" data-feedback="The framework builds a trajectory through repeated state updates over small time increments." data-feedback-html="The framework builds a trajectory through repeated state updates over small time increments.">
+    <span>A process that records only the system’s final state and ignores intermediate changes.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-65756c65722d6672616d65776f726b2d31332d74776f" id="devoirs3-selection-65756c65722d6672616d65776f726b2d31332d74776f-2" value="BAvjnyo" data-devoirs3-option="" data-option-id="BAvjnyo" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A framework separating a system’s state, its change rule, and the calculation of its time evolution.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-65756c65722d6672616d65776f726b2d31332d74776f" id="devoirs3-selection-65756c65722d6672616d65776f726b2d31332d74776f-3" value="CAauhfq" data-devoirs3-option="" data-option-id="CAauhfq" data-feedback="The framework describes state, state change, and the accounting that traces motion over time." data-feedback-html="The framework describes state, state change, and the accounting that traces motion over time.">
+    <span>A rule that describes only the physical structure of a system.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-65756c65722d6672616d65776f726b2d31332d74776f" id="devoirs3-selection-65756c65722d6672616d65776f726b2d31332d74776f-4" value="DAxofag" data-devoirs3-option="" data-option-id="DAxofag" data-feedback="The initial state is supplied; the framework uses it to step forward through time." data-feedback-html="The initial state is supplied; the framework uses it to step forward through time.">
+    <span>A way to determine the initial state by averaging all later observations.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-65756c65722d6672616d65776f726b2d31332d74776f" id="devoirs3-selection-65756c65722d6672616d65776f726b2d31332d74776f-5" value="EAnjzox" data-devoirs3-option="" data-option-id="EAnjzox" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A modeling approach that advances a system from an initial state using small time steps and its rate of change.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Two of the following are valid descriptions of *&quot;Euler framework&quot;*. The other three are not. Mark both of the VALID descriptions.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">euler-framework-13-two</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-3-tab">
+<p>Only one of the following is a valid description of <em>“steady growth”</em>. Mark that one.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-13" data-label="steady-growth-13-one" data-feedback-enabled="true" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"steady growth"*. Mark that one.</legend>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-7374656164792d67726f7774682d31332d6f6e65" id="devoirs3-selection-7374656164792d67726f7774682d31332d6f6e65-1" value="AAgihpu" data-devoirs3-option="" data-option-id="AAgihpu" data-feedback="Steady growth has a constant rate, not arbitrary interval-to-interval changes." data-feedback-html="Steady growth has a constant rate, not arbitrary interval-to-interval changes.">
+    <span>A process that adds a different random amount in every interval.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-7374656164792d67726f7774682d31332d6f6e65" id="devoirs3-selection-7374656164792d67726f7774682d31332d6f6e65-2" value="BAedrja" data-devoirs3-option="" data-option-id="BAedrja" data-feedback="That is exponential growth; steady growth adds a constant amount per interval." data-feedback-html="That is exponential growth; steady growth adds a constant amount per interval.">
+    <span>Growth in which the quantity doubles during every equal time interval.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-7374656164792d67726f7774682d31332d6f6e65" id="devoirs3-selection-7374656164792d67726f7774682d31332d6f6e65-3" value="CAxvtdl" data-devoirs3-option="" data-option-id="CAxvtdl" data-feedback="That is exponential decay, not steady growth." data-feedback-html="That is exponential decay, not steady growth.">
+    <span>A decline in which the value halves after equal intervals.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-7374656164792d67726f7774682d31332d6f6e65" id="devoirs3-selection-7374656164792d67726f7774682d31332d6f6e65-4" value="DAvduie" data-devoirs3-option="" data-option-id="DAvduie" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>Growth like water entering a bathtub at an unchanging flow rate.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;steady growth&quot;*. Mark that one.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">steady-growth-13-one</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-4" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-4-tab">
+<p>Two of the following are valid descriptions of <em>“state”</em>. The other three are not. Mark both of the VALID descriptions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-13" data-label="state-13-two" data-feedback-enabled="true" data-multiple="true">
+  <legend class="devoirs3-visually-hidden">Two of the following are valid descriptions of *"state"*. The other three are not. Mark both of the VALID descriptions.</legend>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-73746174652d31332d74776f" id="devoirs3-selection-73746174652d31332d74776f-1" value="AAbhtya" data-devoirs3-option="" data-option-id="AAbhtya" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>The set of quantities that completely describes a system’s configuration at an instant.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-73746174652d31332d74776f" id="devoirs3-selection-73746174652d31332d74776f-2" value="BAlmaeu" data-devoirs3-option="" data-option-id="BAlmaeu" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A system’s instantaneous configuration, represented by one or more quantities.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-73746174652d31332d74776f" id="devoirs3-selection-73746174652d31332d74776f-3" value="CApfpxv" data-devoirs3-option="" data-option-id="CApfpxv" data-feedback="That path is a trajectory; a state is one instantaneous point along it." data-feedback-html="That path is a trajectory; a state is one instantaneous point along it.">
+    <span>The path traced by a system as it moves through time.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-73746174652d31332d74776f" id="devoirs3-selection-73746174652d31332d74776f-4" value="DAlljgx" data-devoirs3-option="" data-option-id="DAlljgx" data-feedback="That is velocity; the state may include position and velocity among its quantities." data-feedback-html="That is velocity; the state may include position and velocity among its quantities.">
+    <span>The rate at which the system’s position changes.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-73746174652d31332d74776f" id="devoirs3-selection-73746174652d31332d74776f-5" value="EAdtkmf" data-devoirs3-option="" data-option-id="EAdtkmf" data-feedback="The state describes the system's current configuration, not the mechanism itself." data-feedback-html="The state describes the system’s current configuration, not the mechanism itself.">
+    <span>The physical mechanism that causes a system to move.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Two of the following are valid descriptions of *&quot;state&quot;*. The other three are not. Mark both of the VALID descriptions.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">state-13-two</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-5" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-5-tab">
+<p>Only one of the following is a valid description of <em>“Euler framework”</em>. Mark that one.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-13" data-label="euler-framework-13-one" data-feedback-enabled="true" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"Euler framework"*. Mark that one.</legend>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-65756c65722d6672616d65776f726b2d31332d6f6e65" id="devoirs3-selection-65756c65722d6672616d65776f726b2d31332d6f6e65-1" value="AAvwqth" data-devoirs3-option="" data-option-id="AAvwqth" data-feedback="The chapter emphasizes an arithmetic, stepwise method that can be carried out computationally." data-feedback-html="The chapter emphasizes an arithmetic, stepwise method that can be carried out computationally.">
+    <span>An algebraic procedure that requires solving a closed-form equation for every system.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-65756c65722d6672616d65776f726b2d31332d6f6e65" id="devoirs3-selection-65756c65722d6672616d65776f726b2d31332d6f6e65-2" value="BAuahly" data-devoirs3-option="" data-option-id="BAuahly" data-feedback="The framework uses the dynamical rule and repeated small steps to calculate a trajectory." data-feedback-html="The framework uses the dynamical rule and repeated small steps to calculate a trajectory.">
+    <span>A method that directly gives the exact state at every future time without calculating changes.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-65756c65722d6672616d65776f726b2d31332d6f6e65" id="devoirs3-selection-65756c65722d6672616d65776f726b2d31332d6f6e65-3" value="CAqzrkz" data-devoirs3-option="" data-option-id="CAqzrkz" data-feedback="The Euler framework is a method for describing and calculating dynamical change, not a probability distribution." data-feedback-html="The Euler framework is a method for describing and calculating dynamical change, not a probability distribution.">
+    <span>A probability model for assigning likelihood to possible states.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-65756c65722d6672616d65776f726b2d31332d6f6e65" id="devoirs3-selection-65756c65722d6672616d65776f726b2d31332d6f6e65-4" value="DAixfqh" data-devoirs3-option="" data-option-id="DAixfqh" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A stepwise arithmetic method for tracing a trajectory from a dynamical rule and initial state.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;Euler framework&quot;*. Mark that one.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">euler-framework-13-one</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-6" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-6-tab">
+<p>Two of the following are valid descriptions of <em>“velocity”</em>. The other three are not. Mark both of the VALID descriptions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-13" data-label="velocity-13-two" data-feedback-enabled="true" data-multiple="true">
+  <legend class="devoirs3-visually-hidden">Two of the following are valid descriptions of *"velocity"*. The other three are not. Mark both of the VALID descriptions.</legend>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-76656c6f636974792d31332d74776f" id="devoirs3-selection-76656c6f636974792d31332d74776f-1" value="AAqbcfv" data-devoirs3-option="" data-option-id="AAqbcfv" data-feedback="Velocity includes direction and can be negative depending on the coordinate convention." data-feedback-html="Velocity includes direction and can be negative depending on the coordinate convention.">
+    <span>A quantity that must always be positive, regardless of direction.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-76656c6f636974792d31332d74776f" id="devoirs3-selection-76656c6f636974792d31332d74776f-2" value="BAjnhqf" data-devoirs3-option="" data-option-id="BAjnhqf" data-feedback="Velocity can vary over time; it is a rate, not a fixed accumulated position." data-feedback-html="Velocity can vary over time; it is a rate, not a fixed accumulated position.">
+    <span>A constant amount of position added each day, independent of time.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-76656c6f636974792d31332d74776f" id="devoirs3-selection-76656c6f636974792d31332d74776f-3" value="CAzopue" data-devoirs3-option="" data-option-id="CAzopue" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A state-change quantity that tells how position evolves from one instant to the next.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-76656c6f636974792d31332d74776f" id="devoirs3-selection-76656c6f636974792d31332d74776f-4" value="DAwgxqi" data-devoirs3-option="" data-option-id="DAwgxqi" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>The change in position per unit time, including direction.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-76656c6f636974792d31332d74776f" id="devoirs3-selection-76656c6f636974792d31332d74776f-5" value="EAlcimi" data-devoirs3-option="" data-option-id="EAlcimi" data-feedback="Velocity is position change with respect to time, not the reverse ratio." data-feedback-html="Velocity is position change with respect to time, not the reverse ratio.">
+    <span>A measure of how quickly time passes as position changes.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Two of the following are valid descriptions of *&quot;velocity&quot;*. The other three are not. Mark both of the VALID descriptions.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">velocity-13-two</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-7" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-7-tab">
+<p>Two of the following are valid descriptions of <em>“trajectory”</em>. The other three are not. Mark both of the VALID descriptions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-13" data-label="trajectory-13-two" data-feedback-enabled="true" data-multiple="true">
+  <legend class="devoirs3-visually-hidden">Two of the following are valid descriptions of *"trajectory"*. The other three are not. Mark both of the VALID descriptions.</legend>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-7472616a6563746f72792d31332d74776f" id="devoirs3-selection-7472616a6563746f72792d31332d74776f-1" value="AAtvmrm" data-devoirs3-option="" data-option-id="AAtvmrm" data-feedback="That is the dynamical rule; the trajectory gives the state as a function of time." data-feedback-html="That is the dynamical rule; the trajectory gives the state as a function of time.">
+    <span>A function mapping each state to its instantaneous rate of change.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-7472616a6563746f72792d31332d74776f" id="devoirs3-selection-7472616a6563746f72792d31332d74776f-2" value="BAeuteh" data-devoirs3-option="" data-option-id="BAeuteh" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A function describing the state as it evolves from an initial condition.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-7472616a6563746f72792d31332d74776f" id="devoirs3-selection-7472616a6563746f72792d31332d74776f-3" value="CAeyadr" data-devoirs3-option="" data-option-id="CAeyadr" data-feedback="That describes a rate rule; the trajectory is the resulting state history." data-feedback-html="That describes a rate rule; the trajectory is the resulting state history.">
+    <span>A rule that specifies how much a quantity changes each year.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-7472616a6563746f72792d31332d74776f" id="devoirs3-selection-7472616a6563746f72792d31332d74776f-4" value="DAxyjfj" data-devoirs3-option="" data-option-id="DAxyjfj" data-feedback="A trajectory describes how the state evolves over time, not time alone." data-feedback-html="A trajectory describes how the state evolves over time, not time alone.">
+    <span>A sequence of time values with no corresponding state values.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-7472616a6563746f72792d31332d74776f" id="devoirs3-selection-7472616a6563746f72792d31332d74776f-5" value="EAuspmy" data-devoirs3-option="" data-option-id="EAuspmy" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>The time-evolving state produced by applying the dynamical rule and accounting method.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Two of the following are valid descriptions of *&quot;trajectory&quot;*. The other three are not. Mark both of the VALID descriptions.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">trajectory-13-two</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-8" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-8-tab">
+<p>Two of the following are valid descriptions of <em>“dynamical systems”</em>. The other three are not. Mark both of the VALID descriptions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-13" data-label="dynamical-systems-13-two" data-feedback-enabled="true" data-multiple="true">
+  <legend class="devoirs3-visually-hidden">Two of the following are valid descriptions of *"dynamical systems"*. The other three are not. Mark both of the VALID descriptions.</legend>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-64796e616d6963616c2d73797374656d732d31332d74776f" id="devoirs3-selection-64796e616d6963616c2d73797374656d732d31332d74776f-1" value="AAowvuu" data-devoirs3-option="" data-option-id="AAowvuu" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>Systems in which the current state determines how the system changes next.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-64796e616d6963616c2d73797374656d732d31332d74776f" id="devoirs3-selection-64796e616d6963616c2d73797374656d732d31332d74776f-2" value="BAinyoa" data-devoirs3-option="" data-option-id="BAinyoa" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>Models of systems that describe how their configurations evolve over time.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-64796e616d6963616c2d73797374656d732d31332d74776f" id="devoirs3-selection-64796e616d6963616c2d73797374656d732d31332d74776f-3" value="CAifwur" data-devoirs3-option="" data-option-id="CAifwur" data-feedback="Dynamical systems are specifically about changing states." data-feedback-html="Dynamical systems are specifically about changing states.">
+    <span>Collections of quantities whose values never change.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-64796e616d6963616c2d73797374656d732d31332d74776f" id="devoirs3-selection-64796e616d6963616c2d73797374656d732d31332d74776f-4" value="DAhnjly" data-devoirs3-option="" data-option-id="DAhnjly" data-feedback="Dynamical systems can be mathematical or social models, not only mechanical devices." data-feedback-html="Dynamical systems can be mathematical or social models, not only mechanical devices.">
+    <span>Any device that contains moving mechanical parts.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-64796e616d6963616c2d73797374656d732d31332d74776f" id="devoirs3-selection-64796e616d6963616c2d73797374656d732d31332d74776f-5" value="EAhqppd" data-devoirs3-option="" data-option-id="EAhqppd" data-feedback="A time series orders state values over time; dynamical systems model the evolving state." data-feedback-html="A time series orders state values over time; dynamical systems model the evolving state.">
+    <span>A collection of observations ordered by size rather than by time.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Two of the following are valid descriptions of *&quot;dynamical systems&quot;*. The other three are not. Mark both of the VALID descriptions.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">dynamical-systems-13-two</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-9" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-9-tab">
+<p>Only one of the following is a valid description of <em>“exponential decay”</em>. Mark that one.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-13" data-label="exponential-decay-13-one" data-feedback-enabled="true" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"exponential decay"*. Mark that one.</legend>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-6578706f6e656e7469616c2d64656361792d31332d6f6e65" id="devoirs3-selection-6578706f6e656e7469616c2d64656361792d31332d6f6e65-1" value="AAcggwm" data-devoirs3-option="" data-option-id="AAcggwm" data-feedback="Exponential decay approaches smaller values through repeated proportional reductions, rather than a single cutoff." data-feedback-html="Exponential decay approaches smaller values through repeated proportional reductions, rather than a single cutoff.">
+    <span>A quantity that reaches zero after one fixed interval.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-6578706f6e656e7469616c2d64656361792d31332d6f6e65" id="devoirs3-selection-6578706f6e656e7469616c2d64656361792d31332d6f6e65-2" value="BAfddwa" data-devoirs3-option="" data-option-id="BAfddwa" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A process in which a quantity decreases exponentially, with a constant halving time.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-6578706f6e656e7469616c2d64656361792d31332d6f6e65" id="devoirs3-selection-6578706f6e656e7469616c2d64656361792d31332d6f6e65-3" value="CArufsa" data-devoirs3-option="" data-option-id="CArufsa" data-feedback="That describes steady growth; exponential decay is a declining pattern." data-feedback-html="That describes steady growth; exponential decay is a declining pattern.">
+    <span>A system state that changes at a constant positive rate.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-6578706f6e656e7469616c2d64656361792d31332d6f6e65" id="devoirs3-selection-6578706f6e656e7469616c2d64656361792d31332d6f6e65-4" value="DAskssw" data-devoirs3-option="" data-option-id="DAskssw" data-feedback="That describes steady additive decline, not exponential decay." data-feedback-html="That describes steady additive decline, not exponential decay.">
+    <span>A fixed amount is subtracted from a quantity in every time period.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;exponential decay&quot;*. Mark that one.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">exponential-decay-13-one</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-10" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-10-tab">
+<p>Only one of the following is a valid description of <em>“time series”</em>. Mark that one.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-13" data-label="time-series-13-one" data-feedback-enabled="true" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"time series"*. Mark that one.</legend>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-74696d652d7365726965732d31332d6f6e65" id="devoirs3-selection-74696d652d7365726965732d31332d6f6e65-1" value="AAheoqy" data-devoirs3-option="" data-option-id="AAheoqy" data-feedback="A time series represents values across time, not just one instantaneous measurement." data-feedback-html="A time series represents values across time, not just one instantaneous measurement.">
+    <span>A single state value measured at one instant.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-74696d652d7365726965732d31332d6f6e65" id="devoirs3-selection-74696d652d7365726965732d31332d6f6e65-2" value="BAthgsz" data-devoirs3-option="" data-option-id="BAthgsz" data-feedback="That is the dynamical rule; a time series takes time as input and returns the state." data-feedback-html="That is the dynamical rule; a time series takes time as input and returns the state.">
+    <span>A function that takes the current state as input and returns its rate of change.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-74696d652d7365726965732d31332d6f6e65" id="devoirs3-selection-74696d652d7365726965732d31332d6f6e65-3" value="CAdsgay" data-devoirs3-option="" data-option-id="CAdsgay" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A representation with time as input and the system’s state as output.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-74696d652d7365726965732d31332d6f6e65" id="devoirs3-selection-74696d652d7365726965732d31332d6f6e65-4" value="DAxbuiv" data-devoirs3-option="" data-option-id="DAxbuiv" data-feedback="A time series is ordered by time, not by magnitude." data-feedback-html="A time series is ordered by time, not by magnitude.">
+    <span>A list of data values sorted from smallest to largest.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;time series&quot;*. Mark that one.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">time-series-13-one</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-11" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-11-tab">
+<p>Only one of the following is a valid description of <em>“trajectory”</em>. Mark that one.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-13" data-label="trajectory-13-one" data-feedback-enabled="true" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"trajectory"*. Mark that one.</legend>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-7472616a6563746f72792d31332d6f6e65" id="devoirs3-selection-7472616a6563746f72792d31332d6f6e65-1" value="AAmlnyj" data-devoirs3-option="" data-option-id="AAmlnyj" data-feedback="That is the dynamical rule; the trajectory gives the state as a function of time." data-feedback-html="That is the dynamical rule; the trajectory gives the state as a function of time.">
+    <span>A function mapping each state to its instantaneous rate of change.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-7472616a6563746f72792d31332d6f6e65" id="devoirs3-selection-7472616a6563746f72792d31332d6f6e65-2" value="BApejex" data-devoirs3-option="" data-option-id="BApejex" data-feedback="That is a graph of an objective function; a trajectory tracks system state over time." data-feedback-html="That is a graph of an objective function; a trajectory tracks system state over time.">
+    <span>A curve showing the objective function’s output for different choices.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-7472616a6563746f72792d31332d6f6e65" id="devoirs3-selection-7472616a6563746f72792d31332d6f6e65-3" value="CAnuvaj" data-devoirs3-option="" data-option-id="CAnuvaj" data-feedback="That is an initial state; a trajectory traces the state over time." data-feedback-html="That is an initial state; a trajectory traces the state over time.">
+    <span>A single value specifying the system’s initial configuration.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-7472616a6563746f72792d31332d6f6e65" id="devoirs3-selection-7472616a6563746f72792d31332d6f6e65-4" value="DAeajhi" data-devoirs3-option="" data-option-id="DAeajhi" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>The time-evolving state produced by applying the dynamical rule and accounting method.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;trajectory&quot;*. Mark that one.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">trajectory-13-one</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-12" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-12-tab">
+<p>Only one of the following is a valid description of <em>“exponential growth”</em>. Mark that one.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-13" data-label="exponential-growth-13-one" data-feedback-enabled="true" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"exponential growth"*. Mark that one.</legend>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-6578706f6e656e7469616c2d67726f7774682d31332d6f6e65" id="devoirs3-selection-6578706f6e656e7469616c2d67726f7774682d31332d6f6e65-1" value="AAdaamy" data-devoirs3-option="" data-option-id="AAdaamy" data-feedback="The chapter characterizes exponential growth by successive doublings taking the same time." data-feedback-html="The chapter characterizes exponential growth by successive doublings taking the same time.">
+    <span>A process in which the doubling interval gets longer at every step.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-6578706f6e656e7469616c2d67726f7774682d31332d6f6e65" id="devoirs3-selection-6578706f6e656e7469616c2d67726f7774682d31332d6f6e65-2" value="BAeeevl" data-devoirs3-option="" data-option-id="BAeeevl" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A pattern in which a quantity repeatedly doubles over equal time intervals.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-6578706f6e656e7469616c2d67726f7774682d31332d6f6e65" id="devoirs3-selection-6578706f6e656e7469616c2d67726f7774682d31332d6f6e65-3" value="CAvvnbf" data-devoirs3-option="" data-option-id="CAvvnbf" data-feedback="Exponential growth describes a mathematical pattern; real systems can change or stop following it." data-feedback-html="Exponential growth describes a mathematical pattern; real systems can change or stop following it.">
+    <span>A process that must continue forever at an increasing rate.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-6578706f6e656e7469616c2d67726f7774682d31332d6f6e65" id="devoirs3-selection-6578706f6e656e7469616c2d67726f7774682d31332d6f6e65-4" value="DAnrxxt" data-devoirs3-option="" data-option-id="DAnrxxt" data-feedback="That is the exponential distribution; exponential growth describes how a quantity changes over time." data-feedback-html="That is the exponential distribution; exponential growth describes how a quantity changes over time.">
+    <span>A distribution for the time between randomly occurring events.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;exponential growth&quot;*. Mark that one.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">exponential-growth-13-one</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-13" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-13-tab">
+<p>Two of the following are valid descriptions of <em>“doubling time”</em>. The other three are not. Mark both of the VALID descriptions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-13" data-label="doubling-time-13-two" data-feedback-enabled="true" data-multiple="true">
+  <legend class="devoirs3-visually-hidden">Two of the following are valid descriptions of *"doubling time"*. The other three are not. Mark both of the VALID descriptions.</legend>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-646f75626c696e672d74696d652d31332d74776f" id="devoirs3-selection-646f75626c696e672d74696d652d31332d74776f-1" value="AAaccma" data-devoirs3-option="" data-option-id="AAaccma" data-feedback="That is a waiting time modeled by an exponential distribution, not the growth parameter described here." data-feedback-html="That is a waiting time modeled by an exponential distribution, not the growth parameter described here.">
+    <span>The delay between two independent events in an exponential distribution.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-646f75626c696e672d74696d652d31332d74776f" id="devoirs3-selection-646f75626c696e672d74696d652d31332d74776f-2" value="BAmhoaa" data-devoirs3-option="" data-option-id="BAmhoaa" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>The fixed interval required for an exponentially growing quantity to double.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-646f75626c696e672d74696d652d31332d74776f" id="devoirs3-selection-646f75626c696e672d74696d652d31332d74776f-3" value="CAkehac" data-devoirs3-option="" data-option-id="CAkehac" data-feedback="The start time is not the repeated interval that characterizes exponential growth." data-feedback-html="The start time is not the repeated interval that characterizes exponential growth.">
+    <span>The time at which exponential growth begins.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-646f75626c696e672d74696d652d31332d74776f" id="devoirs3-selection-646f75626c696e672d74696d652d31332d74776f-4" value="DAsxtct" data-devoirs3-option="" data-option-id="DAsxtct" data-feedback="A percentage rate may determine growth, but doubling time is the interval for the quantity to double." data-feedback-html="A percentage rate may determine growth, but doubling time is the interval for the quantity to double.">
+    <span>The fixed percentage increase in a quantity during each year.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-646f75626c696e672d74696d652d31332d74776f" id="devoirs3-selection-646f75626c696e672d74696d652d31332d74776f-5" value="EAppevd" data-devoirs3-option="" data-option-id="EAppevd" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>shorter doubling means faster growth.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Two of the following are valid descriptions of *&quot;doubling time&quot;*. The other three are not. Mark both of the VALID descriptions.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">doubling-time-13-two</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-14" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-14-tab">
+<p>Two of the following are valid descriptions of <em>“steady growth”</em>. The other three are not. Mark both of the VALID descriptions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-13" data-label="steady-growth-13-two" data-feedback-enabled="true" data-multiple="true">
+  <legend class="devoirs3-visually-hidden">Two of the following are valid descriptions of *"steady growth"*. The other three are not. Mark both of the VALID descriptions.</legend>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-7374656164792d67726f7774682d31332d74776f" id="devoirs3-selection-7374656164792d67726f7774682d31332d74776f-1" value="AAajdai" data-devoirs3-option="" data-option-id="AAajdai" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>Increase at a constant rate, producing equal additions over equal time intervals.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-7374656164792d67726f7774682d31332d74776f" id="devoirs3-selection-7374656164792d67726f7774682d31332d74776f-2" value="BAjcgkr" data-devoirs3-option="" data-option-id="BAjcgkr" data-feedback="That describes exponential growth, not constant-rate steady growth." data-feedback-html="That describes exponential growth, not constant-rate steady growth.">
+    <span>A pattern where the rate of increase grows in proportion to the quantity.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-7374656164792d67726f7774682d31332d74776f" id="devoirs3-selection-7374656164792d67726f7774682d31332d74776f-3" value="CAijsaq" data-devoirs3-option="" data-option-id="CAijsaq" data-feedback="That is exponential growth; steady growth adds a constant amount per interval." data-feedback-html="That is exponential growth; steady growth adds a constant amount per interval.">
+    <span>Growth in which the quantity doubles during every equal time interval.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-7374656164792d67726f7774682d31332d74776f" id="devoirs3-selection-7374656164792d67726f7774682d31332d74776f-4" value="DAnkcpf" data-devoirs3-option="" data-option-id="DAnkcpf" data-feedback="Steady growth is increasing, even though its rate is constant." data-feedback-html="Steady growth is increasing, even though its rate is constant.">
+    <span>A quantity that remains unchanged as time passes.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-7374656164792d67726f7774682d31332d74776f" id="devoirs3-selection-7374656164792d67726f7774682d31332d74776f-5" value="EAginyp" data-devoirs3-option="" data-option-id="EAginyp" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A state that increases by the same amount during each equal interval of time.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Two of the following are valid descriptions of *&quot;steady growth&quot;*. The other three are not. Mark both of the VALID descriptions.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">steady-growth-13-two</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-15" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-15-tab">
+<p>Two of the following are valid descriptions of <em>“exponential growth”</em>. The other three are not. Mark both of the VALID descriptions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-13" data-label="exponential-growth-13-two" data-feedback-enabled="true" data-multiple="true">
+  <legend class="devoirs3-visually-hidden">Two of the following are valid descriptions of *"exponential growth"*. The other three are not. Mark both of the VALID descriptions.</legend>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6578706f6e656e7469616c2d67726f7774682d31332d74776f" id="devoirs3-selection-6578706f6e656e7469616c2d67726f7774682d31332d74776f-1" value="AAkfpdb" data-devoirs3-option="" data-option-id="AAkfpdb" data-feedback="The chapter characterizes exponential growth by successive doublings taking the same time." data-feedback-html="The chapter characterizes exponential growth by successive doublings taking the same time.">
+    <span>A process in which the doubling interval gets longer at every step.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6578706f6e656e7469616c2d67726f7774682d31332d74776f" id="devoirs3-selection-6578706f6e656e7469616c2d67726f7774682d31332d74776f-2" value="BAcwrgz" data-devoirs3-option="" data-option-id="BAcwrgz" data-feedback="Exponential growth describes a mathematical pattern; real systems can change or stop following it." data-feedback-html="Exponential growth describes a mathematical pattern; real systems can change or stop following it.">
+    <span>A process that must continue forever at an increasing rate.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6578706f6e656e7469616c2d67726f7774682d31332d74776f" id="devoirs3-selection-6578706f6e656e7469616c2d67726f7774682d31332d74776f-3" value="CAgqupn" data-devoirs3-option="" data-option-id="CAgqupn" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>Growth described by a doubling time that remains constant as the quantity increases.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6578706f6e656e7469616c2d67726f7774682d31332d74776f" id="devoirs3-selection-6578706f6e656e7469616c2d67726f7774682d31332d74776f-4" value="DAstkyr" data-devoirs3-option="" data-option-id="DAstkyr" data-feedback="Exponential growth is an increasing state pattern, not a constant one." data-feedback-html="Exponential growth is an increasing state pattern, not a constant one.">
+    <span>A system whose state remains constant while time passes.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6578706f6e656e7469616c2d67726f7774682d31332d74776f" id="devoirs3-selection-6578706f6e656e7469616c2d67726f7774682d31332d74776f-5" value="EAachzk" data-devoirs3-option="" data-option-id="EAachzk" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A pattern in which a quantity repeatedly doubles over equal time intervals.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Two of the following are valid descriptions of *&quot;exponential growth&quot;*. The other three are not. Mark both of the VALID descriptions.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">exponential-growth-13-two</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-16" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-16-tab">
+<p>Two of the following are valid descriptions of <em>“exponential decay”</em>. The other three are not. Mark both of the VALID descriptions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-13" data-label="exponential-decay-13-two" data-feedback-enabled="true" data-multiple="true">
+  <legend class="devoirs3-visually-hidden">Two of the following are valid descriptions of *"exponential decay"*. The other three are not. Mark both of the VALID descriptions.</legend>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6578706f6e656e7469616c2d64656361792d31332d74776f" id="devoirs3-selection-6578706f6e656e7469616c2d64656361792d31332d74776f-1" value="AAaiqxt" data-devoirs3-option="" data-option-id="AAaiqxt" data-feedback="Exponential decay approaches smaller values through repeated proportional reductions, rather than a single cutoff." data-feedback-html="Exponential decay approaches smaller values through repeated proportional reductions, rather than a single cutoff.">
+    <span>A quantity that reaches zero after one fixed interval.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6578706f6e656e7469616c2d64656361792d31332d74776f" id="devoirs3-selection-6578706f6e656e7469616c2d64656361792d31332d74776f-2" value="BAojshu" data-devoirs3-option="" data-option-id="BAojshu" data-feedback="That is exponential growth; exponential decay involves repeated proportional decreases." data-feedback-html="That is exponential growth; exponential decay involves repeated proportional decreases.">
+    <span>A pattern in which a quantity repeatedly doubles over equal intervals.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6578706f6e656e7469616c2d64656361792d31332d74776f" id="devoirs3-selection-6578706f6e656e7469616c2d64656361792d31332d74776f-3" value="CAxqxuy" data-devoirs3-option="" data-option-id="CAxqxuy" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A process in which a quantity decreases exponentially, with a constant halving time.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6578706f6e656e7469616c2d64656361792d31332d74776f" id="devoirs3-selection-6578706f6e656e7469616c2d64656361792d31332d74776f-4" value="DAfmsms" data-devoirs3-option="" data-option-id="DAfmsms" data-feedback="Exponential decay is proportional; a constant number of units describes steady decline." data-feedback-html="Exponential decay is proportional; a constant number of units describes steady decline.">
+    <span>A quantity that decreases by the same number of units each year.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-6578706f6e656e7469616c2d64656361792d31332d74776f" id="devoirs3-selection-6578706f6e656e7469616c2d64656361792d31332d74776f-5" value="EAoowfa" data-devoirs3-option="" data-option-id="EAoowfa" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>Declining change that mirrors exponential growth but moves toward smaller values.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Two of the following are valid descriptions of *&quot;exponential decay&quot;*. The other three are not. Mark both of the VALID descriptions.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">exponential-decay-13-two</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-17" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-17-tab">
+<p>Two of the following are valid descriptions of <em>“time series”</em>. The other three are not. Mark both of the VALID descriptions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-13" data-label="time-series-13-two" data-feedback-enabled="true" data-multiple="true">
+  <legend class="devoirs3-visually-hidden">Two of the following are valid descriptions of *"time series"*. The other three are not. Mark both of the VALID descriptions.</legend>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-74696d652d7365726965732d31332d74776f" id="devoirs3-selection-74696d652d7365726965732d31332d74776f-1" value="AArajoy" data-devoirs3-option="" data-option-id="AArajoy" data-feedback="That is the dynamical rule; a time series takes time as input and returns the state." data-feedback-html="That is the dynamical rule; a time series takes time as input and returns the state.">
+    <span>A function that takes the current state as input and returns its rate of change.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-74696d652d7365726965732d31332d74776f" id="devoirs3-selection-74696d652d7365726965732d31332d74776f-2" value="BAcuiza" data-devoirs3-option="" data-option-id="BAcuiza" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A function or sequence showing how a state quantity changes over time.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-74696d652d7365726965732d31332d74776f" id="devoirs3-selection-74696d652d7365726965732d31332d74776f-3" value="CAfcija" data-devoirs3-option="" data-option-id="CAfcija" data-feedback="A time series records state values; total change is a difference between values." data-feedback-html="A time series records state values; total change is a difference between values.">
+    <span>The total amount by which a quantity has changed since its initial value.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-74696d652d7365726965732d31332d74776f" id="devoirs3-selection-74696d652d7365726965732d31332d74776f-4" value="DAalhua" data-devoirs3-option="" data-option-id="DAalhua" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>Values of a quantity recorded as a function of time.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-74696d652d7365726965732d31332d74776f" id="devoirs3-selection-74696d652d7365726965732d31332d74776f-5" value="EAqtrlb" data-devoirs3-option="" data-option-id="EAqtrlb" data-feedback="A time series is ordered by time, not by magnitude." data-feedback-html="A time series is ordered by time, not by magnitude.">
+    <span>A list of data values sorted from smallest to largest.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Two of the following are valid descriptions of *&quot;time series&quot;*. The other three are not. Mark both of the VALID descriptions.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">time-series-13-two</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-18" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-18-tab">
+<p>Only one of the following is a valid description of <em>“velocity”</em>. Mark that one.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-13" data-label="velocity-13-one" data-feedback-enabled="true" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"velocity"*. Mark that one.</legend>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-76656c6f636974792d31332d6f6e65" id="devoirs3-selection-76656c6f636974792d31332d6f6e65-1" value="AAjpbcn" data-devoirs3-option="" data-option-id="AAjpbcn" data-feedback="That is an exponential distribution; velocity describes the motion of an object's position." data-feedback-html="That is an exponential distribution; velocity describes the motion of an object’s position.">
+    <span>A probability distribution describing uncertain event intervals.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-76656c6f636974792d31332d6f6e65" id="devoirs3-selection-76656c6f636974792d31332d6f6e65-2" value="BAzcxtj" data-devoirs3-option="" data-option-id="BAzcxtj" data-feedback="Velocity includes direction and can be negative depending on the coordinate convention." data-feedback-html="Velocity includes direction and can be negative depending on the coordinate convention.">
+    <span>A quantity that must always be positive, regardless of direction.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-76656c6f636974792d31332d6f6e65" id="devoirs3-selection-76656c6f636974792d31332d6f6e65-3" value="CAfwiae" data-devoirs3-option="" data-option-id="CAfwiae" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A measure of how quickly and in what direction position changes.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-76656c6f636974792d31332d6f6e65" id="devoirs3-selection-76656c6f636974792d31332d6f6e65-4" value="DAihelr" data-devoirs3-option="" data-option-id="DAihelr" data-feedback="Total distance is accumulated motion; velocity is an instantaneous rate of position change." data-feedback-html="Total distance is accumulated motion; velocity is an instantaneous rate of position change.">
+    <span>The total distance traveled over the entire journey.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;velocity&quot;*. Mark that one.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">velocity-13-one</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-19" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-19-tab">
+<p>Two of the following are valid descriptions of <em>“state space”</em>. The other three are not. Mark both of the VALID descriptions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-13" data-label="state-space-13-two" data-feedback-enabled="true" data-multiple="true">
+  <legend class="devoirs3-visually-hidden">Two of the following are valid descriptions of *"state space"*. The other three are not. Mark both of the VALID descriptions.</legend>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-73746174652d73706163652d31332d74776f" id="devoirs3-selection-73746174652d73706163652d31332d74776f-1" value="AAjwihe" data-devoirs3-option="" data-option-id="AAjwihe" data-feedback="That path is a trajectory within state space." data-feedback-html="That path is a trajectory within state space.">
+    <span>The path followed by one system from its initial condition.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-73746174652d73706163652d31332d74776f" id="devoirs3-selection-73746174652d73706163652d31332d74776f-2" value="BApcemu" data-devoirs3-option="" data-option-id="BApcemu" data-feedback="That is the dynamical rule, which maps states to their changes." data-feedback-html="That is the dynamical rule, which maps states to their changes.">
+    <span>A rule giving the rate of change for each state.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-73746174652d73706163652d31332d74776f" id="devoirs3-selection-73746174652d73706163652d31332d74776f-3" value="CAefawu" data-devoirs3-option="" data-option-id="CAefawu" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>The collection of allowable values for the quantities that make up a system’s state.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-73746174652d73706163652d31332d74776f" id="devoirs3-selection-73746174652d73706163652d31332d74776f-4" value="DAhwcmo" data-devoirs3-option="" data-option-id="DAhwcmo" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A representation of every possible configuration that the system can occupy.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-73746174652d73706163652d31332d74776f" id="devoirs3-selection-73746174652d73706163652d31332d74776f-5" value="EAfpzzc" data-devoirs3-option="" data-option-id="EAfpzzc" data-feedback="That output describes the rate and direction of change, not the set of possible states." data-feedback-html="That output describes the rate and direction of change, not the set of possible states.">
+    <span>The output of a dynamical rule at a particular state.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Two of the following are valid descriptions of *&quot;state space&quot;*. The other three are not. Mark both of the VALID descriptions.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">state-space-13-two</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-20" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-20-tab">
+<p>Two of the following are valid descriptions of <em>“dynamical rule”</em>. The other three are not. Mark both of the VALID descriptions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-13" data-label="dynamical-rule-13-two" data-feedback-enabled="true" data-multiple="true">
+  <legend class="devoirs3-visually-hidden">Two of the following are valid descriptions of *"dynamical rule"*. The other three are not. Mark both of the VALID descriptions.</legend>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-64796e616d6963616c2d72756c652d31332d74776f" id="devoirs3-selection-64796e616d6963616c2d72756c652d31332d74776f-1" value="AAuhuom" data-devoirs3-option="" data-option-id="AAuhuom" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A rule specifying how the state changes over the next instant from each possible state.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-64796e616d6963616c2d72756c652d31332d74776f" id="devoirs3-selection-64796e616d6963616c2d72756c652d31332d74776f-2" value="BAfwrzm" data-devoirs3-option="" data-option-id="BAfwrzm" data-feedback="That is historical data; the dynamical rule specifies change from a current state." data-feedback-html="That is historical data; the dynamical rule specifies change from a current state.">
+    <span>A list of every state the system has occupied in the past.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-64796e616d6963616c2d72756c652d31332d74776f" id="devoirs3-selection-64796e616d6963616c2d72756c652d31332d74776f-3" value="CAfrgff" data-devoirs3-option="" data-option-id="CAfrgff" data-feedback="The dynamical rule gives the rate of state change with time as a function of state." data-feedback-html="The dynamical rule gives the rate of state change with time as a function of state.">
+    <span>A description of how quickly position changes with respect to position.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-64796e616d6963616c2d72756c652d31332d74776f" id="devoirs3-selection-64796e616d6963616c2d72756c652d31332d74776f-4" value="DAoxaga" data-devoirs3-option="" data-option-id="DAoxaga" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A function giving the direction and rate at which the state moves through state space.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-64796e616d6963616c2d72756c652d31332d74776f" id="devoirs3-selection-64796e616d6963616c2d72756c652d31332d74776f-5" value="EAthxhr" data-devoirs3-option="" data-option-id="EAthxhr" data-feedback="A time series records state over time; the dynamical rule maps state to rate of change." data-feedback-html="A time series records state over time; the dynamical rule maps state to rate of change.">
+    <span>A time series showing the state at successive times.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Two of the following are valid descriptions of *&quot;dynamical rule&quot;*. The other three are not. Mark both of the VALID descriptions.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">dynamical-rule-13-two</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-21" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-21-tab">
+<p>Only one of the following is a valid description of <em>“doubling time”</em>. Mark that one.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-13" data-label="doubling-time-13-one" data-feedback-enabled="true" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"doubling time"*. Mark that one.</legend>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-646f75626c696e672d74696d652d31332d6f6e65" id="devoirs3-selection-646f75626c696e672d74696d652d31332d6f6e65-1" value="AAxmija" data-devoirs3-option="" data-option-id="AAxmija" data-feedback="That is a waiting time modeled by an exponential distribution, not the growth parameter described here." data-feedback-html="That is a waiting time modeled by an exponential distribution, not the growth parameter described here.">
+    <span>The delay between two independent events in an exponential distribution.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-646f75626c696e672d74696d652d31332d6f6e65" id="devoirs3-selection-646f75626c696e672d74696d652d31332d6f6e65-2" value="BAlogsa" data-devoirs3-option="" data-option-id="BAlogsa" data-feedback="A system can continue changing beyond any doubling interval; doubling time characterizes its growth pattern." data-feedback-html="A system can continue changing beyond any doubling interval; doubling time characterizes its growth pattern.">
+    <span>The total lifespan of a dynamical system.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-646f75626c696e672d74696d652d31332d6f6e65" id="devoirs3-selection-646f75626c696e672d74696d652d31332d6f6e65-3" value="CAiswat" data-devoirs3-option="" data-option-id="CAiswat" data-feedback="That is halving time, the decay counterpart to doubling time." data-feedback-html="That is halving time, the decay counterpart to doubling time.">
+    <span>The interval required for an exponentially declining quantity to fall by half.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-646f75626c696e672d74696d652d31332d6f6e65" id="devoirs3-selection-646f75626c696e672d74696d652d31332d6f6e65-4" value="DApqfqi" data-devoirs3-option="" data-option-id="DApqfqi" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A parameter describing exponential growth by how long each successive doubling takes.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;doubling time&quot;*. Mark that one.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">doubling-time-13-one</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-22" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-22-tab">
+<p>Only one of the following is a valid description of <em>“state space”</em>. Mark that one.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-13" data-label="state-space-13-one" data-feedback-enabled="true" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"state space"*. Mark that one.</legend>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-73746174652d73706163652d31332d6f6e65" id="devoirs3-selection-73746174652d73706163652d31332d6f6e65-1" value="AAehafj" data-devoirs3-option="" data-option-id="AAehafj" data-feedback="Time is the input to a time series; state space concerns possible state values." data-feedback-html="Time is the input to a time series; state space concerns possible state values.">
+    <span>The set of time values during which the system is observed.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-73746174652d73706163652d31332d6f6e65" id="devoirs3-selection-73746174652d73706163652d31332d6f6e65-2" value="BAsvxec" data-devoirs3-option="" data-option-id="BAsvxec" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>The space in which a system’s current state is a point and its changes trace a path.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-73746174652d73706163652d31332d6f6e65" id="devoirs3-selection-73746174652d73706163652d31332d6f6e65-3" value="CAvvota" data-devoirs3-option="" data-option-id="CAvvota" data-feedback="That is the current state; the state space contains all possible states." data-feedback-html="That is the current state; the state space contains all possible states.">
+    <span>The one state the system occupies at the present instant.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-73746174652d73706163652d31332d6f6e65" id="devoirs3-selection-73746174652d73706163652d31332d6f6e65-4" value="DAhfsvg" data-devoirs3-option="" data-option-id="DAhfsvg" data-feedback="A trajectory is a path through state space; state space contains possible states, not paths." data-feedback-html="A trajectory is a path through state space; state space contains possible states, not paths.">
+    <span>A collection of all trajectories generated from one initial state.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;state space&quot;*. Mark that one.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">state-space-13-one</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-23" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-23-tab">
+<p>Two of the following are valid descriptions of <em>“skeleton”</em>. The other three are not. Mark both of the VALID descriptions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-13" data-label="skeleton-13-two" data-feedback-enabled="true" data-multiple="true">
+  <legend class="devoirs3-visually-hidden">Two of the following are valid descriptions of *"skeleton"*. The other three are not. Mark both of the VALID descriptions.</legend>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-736b656c65746f6e2d31332d74776f" id="devoirs3-selection-736b656c65746f6e2d31332d74776f-1" value="AAdoxwl" data-devoirs3-option="" data-option-id="AAdoxwl" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A function’s framework of terms, awaiting the coefficients that give it its particular form.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-736b656c65746f6e2d31332d74776f" id="devoirs3-selection-736b656c65746f6e2d31332d74776f-2" value="BAhwmmy" data-devoirs3-option="" data-option-id="BAhwmmy" data-feedback="The skeleton can include several state variables and terms; it is not necessarily a constant function." data-feedback-html="The skeleton can include several state variables and terms; it is not necessarily a constant function.">
+    <span>A function with no inputs and a constant output.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-736b656c65746f6e2d31332d74776f" id="devoirs3-selection-736b656c65746f6e2d31332d74776f-3" value="CAkgwwb" data-devoirs3-option="" data-option-id="CAkgwwb" data-feedback="The skeleton is the structure before coefficients, or the model's 'flesh,' is filled in." data-feedback-html="The skeleton is the structure before coefficients, or the model’s ‘flesh,’ is filled in.">
+    <span>A complete numerical model with every coefficient already determined.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-736b656c65746f6e2d31332d74776f" id="devoirs3-selection-736b656c65746f6e2d31332d74776f-4" value="DAsusea" data-devoirs3-option="" data-option-id="DAsusea" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A preliminary structure for a model function that is later fleshed out with parameter values.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="checkbox" name="devoirs3-selection-736b656c65746f6e2d31332d74776f" id="devoirs3-selection-736b656c65746f6e2d31332d74776f-5" value="EAwmimo" data-devoirs3-option="" data-option-id="EAwmimo" data-feedback="Data may help estimate coefficients, but the skeleton is the function's structural form." data-feedback-html="Data may help estimate coefficients, but the skeleton is the function’s structural form.">
+    <span>A list of observed data used to estimate a model.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Two of the following are valid descriptions of *&quot;skeleton&quot;*. The other three are not. Mark both of the VALID descriptions.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">skeleton-13-two</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-24" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-24-tab">
+<p>Only one of the following is a valid description of <em>“dynamical rule”</em>. Mark that one.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-13" data-label="dynamical-rule-13-one" data-feedback-enabled="true" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"dynamical rule"*. Mark that one.</legend>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-64796e616d6963616c2d72756c652d31332d6f6e65" id="devoirs3-selection-64796e616d6963616c2d72756c652d31332d6f6e65-1" value="AAsniiw" data-devoirs3-option="" data-option-id="AAsniiw" data-feedback="The chapter treats the dynamical rule as a function, with one output for each input state." data-feedback-html="The chapter treats the dynamical rule as a function, with one output for each input state.">
+    <span>A rule that gives several unrelated futures for the same state.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-64796e616d6963616c2d72756c652d31332d6f6e65" id="devoirs3-selection-64796e616d6963616c2d72756c652d31332d6f6e65-2" value="BAheuah" data-devoirs3-option="" data-option-id="BAheuah" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A rule specifying how the state changes over the next instant from each possible state.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-64796e616d6963616c2d72756c652d31332d6f6e65" id="devoirs3-selection-64796e616d6963616c2d72756c652d31332d6f6e65-3" value="CAivrgo" data-devoirs3-option="" data-option-id="CAivrgo" data-feedback="A time series records state over time; the dynamical rule maps state to rate of change." data-feedback-html="A time series records state over time; the dynamical rule maps state to rate of change.">
+    <span>A time series showing the state at successive times.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-64796e616d6963616c2d72756c652d31332d6f6e65" id="devoirs3-selection-64796e616d6963616c2d72756c652d31332d6f6e65-4" value="DAreuqs" data-devoirs3-option="" data-option-id="DAreuqs" data-feedback="The rule gives instantaneous change; accumulating it over time produces a trajectory." data-feedback-html="The rule gives instantaneous change; accumulating it over time produces a trajectory.">
+    <span>The total change accumulated over the entire history of a system.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;dynamical rule&quot;*. Mark that one.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">dynamical-rule-13-one</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-25" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-25-tab">
+<p>Only one of the following is a valid description of <em>“state”</em>. Mark that one.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-13" data-label="state-13-one" data-feedback-enabled="true" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"state"*. Mark that one.</legend>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-73746174652d31332d6f6e65" id="devoirs3-selection-73746174652d31332d6f6e65-1" value="AAxppmq" data-devoirs3-option="" data-option-id="AAxppmq" data-feedback="That is the dynamical rule; the state is its input." data-feedback-html="That is the dynamical rule; the state is its input.">
+    <span>A rule that maps the current system configuration to its rate of change.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-73746174652d31332d6f6e65" id="devoirs3-selection-73746174652d31332d6f6e65-2" value="BAyiiod" data-devoirs3-option="" data-option-id="BAyiiod" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>A system’s instantaneous configuration, represented by one or more quantities.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-73746174652d31332d6f6e65" id="devoirs3-selection-73746174652d31332d6f6e65-3" value="CAxeudz" data-devoirs3-option="" data-option-id="CAxeudz" data-feedback="That describes a probability distribution; a state is the current configuration." data-feedback-html="That describes a probability distribution; a state is the current configuration.">
+    <span>A list of all potential future outcomes with their probabilities.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-73746174652d31332d6f6e65" id="devoirs3-selection-73746174652d31332d6f6e65-4" value="DAvhxdh" data-devoirs3-option="" data-option-id="DAvhxdh" data-feedback="The chapter defines state as a complete description of the instantaneous configuration." data-feedback-html="The chapter defines state as a complete description of the instantaneous configuration.">
+    <span>A description that may omit quantities needed to determine the system’s configuration.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;state&quot;*. Mark that one.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">state-13-one</span>
+</fieldset>
+</div>
+</div>
+</div>
+<div id="tabset-1-26" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-26-tab">
+<p>Only one of the following is a valid description of <em>“dynamical systems”</em>. Mark that one.</p>
+<div class="cell">
+<div class="cell-output-display">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-vocab-13" data-label="dynamical-systems-13-one" data-feedback-enabled="true" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"dynamical systems"*. Mark that one.</legend>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-64796e616d6963616c2d73797374656d732d31332d6f6e65" id="devoirs3-selection-64796e616d6963616c2d73797374656d732d31332d6f6e65-1" value="AAbmfvu" data-devoirs3-option="" data-option-id="AAbmfvu" data-feedback="Correct." data-feedback-html="Correct.">
+    <span>Systems characterized by a state, a rule for its change, and an evolving trajectory.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-64796e616d6963616c2d73797374656d732d31332d6f6e65" id="devoirs3-selection-64796e616d6963616c2d73797374656d732d31332d6f6e65-2" value="BAdikud" data-devoirs3-option="" data-option-id="BAdikud" data-feedback="Dynamical systems are specifically about changing states." data-feedback-html="Dynamical systems are specifically about changing states.">
+    <span>Collections of quantities whose values never change.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-64796e616d6963616c2d73797374656d732d31332d6f6e65" id="devoirs3-selection-64796e616d6963616c2d73797374656d732d31332d6f6e65-3" value="CAomnud" data-devoirs3-option="" data-option-id="CAomnud" data-feedback="The chapter defines these systems through state change over time." data-feedback-html="The chapter defines these systems through state change over time.">
+    <span>A set of equations that maps observations to hypotheses without time or state.</span>
+  </label>
+  <label class="devoirs3-choice">
+    <input type="radio" name="devoirs3-selection-64796e616d6963616c2d73797374656d732d31332d6f6e65" id="devoirs3-selection-64796e616d6963616c2d73797374656d732d31332d6f6e65-4" value="DAjalra" data-devoirs3-option="" data-option-id="DAjalra" data-feedback="The state is essential: it provides a complete description of the system at an instant." data-feedback-html="The state is essential: it provides a complete description of the system at an instant.">
+    <span>Systems with no measurable state variables.</span>
+  </label>
+  <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;dynamical systems&quot;*. Mark that one.">Clear</button>
+  <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">dynamical-systems-13-one</span>
+</fieldset>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W119
+</script>
+<div id="exercise-loading-indicator" class="exercise-loading-indicator d-none d-flex align-items-center gap-2">
+<div id="exercise-loading-status" class="d-flex gap-2">
+
+</div>
+<div class="spinner-grow spinner-grow-sm">
+
+</div>
+</div>
+<script type="vfs-file">
+W10=
+</script>
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W119
+</script>
+<div id="exercise-loading-indicator" class="exercise-loading-indicator d-none d-flex align-items-center gap-2">
+<div id="exercise-loading-status" class="d-flex gap-2">
+
+</div>
+<div class="spinner-grow spinner-grow-sm">
+
+</div>
+</div>
+<script type="vfs-file">
+W10=
+</script>
+
+</main> <!-- /main -->
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W119
+</script>
+<script type="module">
+if (window.location.protocol === "file:") { alert("The OJS runtime does not work with file:// URLs. Please use a web server to view this document."); }
+window._ojs.paths.runtimeToDoc = "../../VOCABULARY";
+window._ojs.paths.runtimeToRoot = "../..";
+window._ojs.paths.docToRoot = "..";
+window._ojs.selfContained = false;
+window._ojs.runtime.interpretFromScriptTags();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

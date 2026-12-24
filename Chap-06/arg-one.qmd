@@ -19,13 +19,13 @@
     feedback: Correct.
 ```
 
-Only one of the following is a valid description of arg . Mark that one.
+Only one of the following is a valid description of *"arg"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "arg-6-one",
-  question = "Only one of the following is a valid description of arg . Mark that one.",
+  question = "Only one of the following is a valid description of *\"arg\"*. Mark that one.",
   answers = arg_6_one_choices,
   multiple = FALSE
 )()

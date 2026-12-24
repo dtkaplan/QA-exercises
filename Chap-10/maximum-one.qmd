@@ -15,13 +15,13 @@
     feedback: Correct.
 ```
 
-Only one of the following is a valid description of maximum. Mark that one.
+Only one of the following is a valid description of *"maximum"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "maximum-10-one",
-  question = "Only one of the following is a valid description of maximum. Mark that one.",
+  question = "Only one of the following is a valid description of *\"maximum\"*. Mark that one.",
   answers = maximum_10_one_choices,
   multiple = FALSE
 )()

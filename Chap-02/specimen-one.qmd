@@ -17,13 +17,13 @@
     feedback: Correct.
 ```
 
-Only one of the following is a valid description of specimen. Mark that one.
+Only one of the following is a valid description of *"specimen"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "specimen-2-one",
-  question = "Only one of the following is a valid description of specimen. Mark that one.",
+  question = "Only one of the following is a valid description of *\"specimen\"*. Mark that one.",
   answers = specimen_2_one_choices,
   multiple = FALSE
 )()

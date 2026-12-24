@@ -1,0 +1,129 @@
+---
+title: "*Quantitative Argumentation*"
+subtitle: "Chapter 13 Vocabulary Review"
+filters:
+  - live
+---
+
+```{r include=FALSE}
+source("../_exercise_startup.R")
+```
+
+{{< include ../_extensions/r-wasm/live/_knitr.qmd >}}
+
+```{r include=FALSE}
+library(drill)
+```
+
+`r devoirs3::devoirs_start("QA-vocab-13", feedback=TRUE)`
+
+
+::: {.panel-tabset}
+
+## 1.
+
+{{< include ../Chap-13/skeleton-one.qmd >}}
+
+## 2.
+
+{{< include ../Chap-13/euler-framework-two.qmd >}}
+
+## 3.
+
+{{< include ../Chap-13/steady-growth-one.qmd >}}
+
+## 4.
+
+{{< include ../Chap-13/state-two.qmd >}}
+
+## 5.
+
+{{< include ../Chap-13/euler-framework-one.qmd >}}
+
+## 6.
+
+{{< include ../Chap-13/velocity-two.qmd >}}
+
+## 7.
+
+{{< include ../Chap-13/trajectory-two.qmd >}}
+
+## 8.
+
+{{< include ../Chap-13/dynamical-systems-two.qmd >}}
+
+## 9.
+
+{{< include ../Chap-13/exponential-decay-one.qmd >}}
+
+## 10.
+
+{{< include ../Chap-13/time-series-one.qmd >}}
+
+## 11.
+
+{{< include ../Chap-13/trajectory-one.qmd >}}
+
+## 12.
+
+{{< include ../Chap-13/exponential-growth-one.qmd >}}
+
+## 13.
+
+{{< include ../Chap-13/doubling-time-two.qmd >}}
+
+## 14.
+
+{{< include ../Chap-13/steady-growth-two.qmd >}}
+
+## 15.
+
+{{< include ../Chap-13/exponential-growth-two.qmd >}}
+
+## 16.
+
+{{< include ../Chap-13/exponential-decay-two.qmd >}}
+
+## 17.
+
+{{< include ../Chap-13/time-series-two.qmd >}}
+
+## 18.
+
+{{< include ../Chap-13/velocity-one.qmd >}}
+
+## 19.
+
+{{< include ../Chap-13/state-space-two.qmd >}}
+
+## 20.
+
+{{< include ../Chap-13/dynamical-rule-two.qmd >}}
+
+## 21.
+
+{{< include ../Chap-13/doubling-time-one.qmd >}}
+
+## 22.
+
+{{< include ../Chap-13/state-space-one.qmd >}}
+
+## 23.
+
+{{< include ../Chap-13/skeleton-two.qmd >}}
+
+## 24.
+
+{{< include ../Chap-13/dynamical-rule-one.qmd >}}
+
+## 25.
+
+{{< include ../Chap-13/state-one.qmd >}}
+
+## 26.
+
+{{< include ../Chap-13/dynamical-systems-one.qmd >}}
+
+
+
+:::

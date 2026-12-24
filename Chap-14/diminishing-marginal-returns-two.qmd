@@ -19,13 +19,13 @@
     feedback: Diminishing returns means the marginal benefit declines as more is added.
 ```
 
-Two of the following are valid descriptions of diminishing marginal returns. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"diminishing marginal returns"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "diminishing-marginal-returns-14-two",
-  question = "Two of the following are valid descriptions of diminishing marginal returns. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"diminishing marginal returns\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = diminishing_marginal_returns_14_two_choices,
   multiple = TRUE
 )()

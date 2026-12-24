@@ -16,13 +16,13 @@
       may be represented by a vector.
 ```
 
-Only one of the following is a valid description of vector. Mark that one.
+Only one of the following is a valid description of *"vector"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "vector-16-one",
-  question = "Only one of the following is a valid description of vector. Mark that one.",
+  question = "Only one of the following is a valid description of *\"vector\"*. Mark that one.",
   answers = vector_16_one_choices,
   multiple = FALSE
 )()

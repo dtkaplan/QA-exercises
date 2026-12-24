@@ -17,13 +17,13 @@
       refers to examining a system by breaking it into contributing components.
 ```
 
-Only one of the following is a valid description of analysis. Mark that one.
+Only one of the following is a valid description of *"analysis"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "analysis-3-one",
-  question = "Only one of the following is a valid description of analysis. Mark that one.",
+  question = "Only one of the following is a valid description of *\"analysis\"*. Mark that one.",
   answers = analysis_3_one_choices,
   multiple = FALSE
 )()

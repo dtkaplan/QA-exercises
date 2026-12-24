@@ -17,13 +17,13 @@
       a word that signals division, with the following quantity in the denominator.
 ```
 
-Only one of the following is a valid description of per. Mark that one.
+Only one of the following is a valid description of *"per"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "per-3-one",
-  question = "Only one of the following is a valid description of per. Mark that one.",
+  question = "Only one of the following is a valid description of *\"per\"*. Mark that one.",
   answers = per_3_one_choices,
   multiple = FALSE
 )()

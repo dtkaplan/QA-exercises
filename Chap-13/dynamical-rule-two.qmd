@@ -20,13 +20,13 @@
       to rate of change.
 ```
 
-Two of the following are valid descriptions of dynamical rule. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"dynamical rule"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "dynamical-rule-13-two",
-  question = "Two of the following are valid descriptions of dynamical rule. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"dynamical rule\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = dynamical_rule_13_two_choices,
   multiple = TRUE
 )()

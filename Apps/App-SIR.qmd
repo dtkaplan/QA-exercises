@@ -14,16 +14,19 @@ webr:
     - tibble
 ---
 
-COMPILE WITH quarto preview Apps/App-SIR.qmd
+<!-- COMPILE WITH quarto preview Apps/App-SIR.qmd -->
 
 
-The SIR model briefly described in Chapter 1 of *Quantitative Argumentation*, and followed up in Chapter 13 is implemented here. You can set the parameters as described in the text and observe the consequences in the graphic.
+The SIR model briefly described in Chapter 1 of *Quantitative Argumentation* is implemented here. You can set the parameters as described in the text and observe the consequences in the graphic.
+
+
+Note: It may take up to one minute for this page to load the first time you use it. It will be ready when the controls and a graph appear below.
 
 
 
 ```{shinylive-r}
 #| standalone: true
-#| viewerHeight: 600
+#| viewerHeight: 700
 
 library(shiny)
 library(mosaicCalc)

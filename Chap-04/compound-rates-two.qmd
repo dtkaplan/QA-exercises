@@ -20,13 +20,13 @@
       rates refers to rates formed by arithmetic combinations of other rates.
 ```
 
-Two of the following are valid descriptions of compound rates. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"compound rates"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "compound-rates-4-two",
-  question = "Two of the following are valid descriptions of compound rates. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"compound rates\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = compound_rates_4_two_choices,
   multiple = TRUE
 )()

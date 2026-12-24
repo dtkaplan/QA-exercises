@@ -16,13 +16,13 @@
     feedback: Correct.
 ```
 
-Only one of the following is a valid description of standard deviation. Mark that one.
+Only one of the following is a valid description of *"standard deviation"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "standard-deviation-8-one",
-  question = "Only one of the following is a valid description of standard deviation. Mark that one.",
+  question = "Only one of the following is a valid description of *\"standard deviation\"*. Mark that one.",
   answers = standard_deviation_8_one_choices,
   multiple = FALSE
 )()

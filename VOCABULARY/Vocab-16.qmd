@@ -1,0 +1,113 @@
+---
+title: "*Quantitative Argumentation*"
+subtitle: "Chapter 16 Vocabulary Review"
+filters:
+  - live
+---
+
+```{r include=FALSE}
+source("../_exercise_startup.R")
+```
+
+{{< include ../_extensions/r-wasm/live/_knitr.qmd >}}
+
+```{r include=FALSE}
+library(drill)
+```
+
+`r devoirs3::devoirs_start("QA-vocab-16", feedback=TRUE)`
+
+
+::: {.panel-tabset}
+
+## 1.
+
+{{< include ../Chap-16/optimization-two.qmd >}}
+
+## 2.
+
+{{< include ../Chap-16/plane-two.qmd >}}
+
+## 3.
+
+{{< include ../Chap-16/unsupervised-learning-two.qmd >}}
+
+## 4.
+
+{{< include ../Chap-16/plane-one.qmd >}}
+
+## 5.
+
+{{< include ../Chap-16/subspace-one.qmd >}}
+
+## 6.
+
+{{< include ../Chap-16/projection-one.qmd >}}
+
+## 7.
+
+{{< include ../Chap-16/unsupervised-learning-one.qmd >}}
+
+## 8.
+
+{{< include ../Chap-16/subspace-two.qmd >}}
+
+## 9.
+
+{{< include ../Chap-16/optimization-one.qmd >}}
+
+## 10.
+
+{{< include ../Chap-16/learning-one.qmd >}}
+
+## 11.
+
+{{< include ../Chap-16/length-of-a-vector-two.qmd >}}
+
+## 12.
+
+{{< include ../Chap-16/dot-product-two.qmd >}}
+
+## 13.
+
+{{< include ../Chap-16/projection-two.qmd >}}
+
+## 14.
+
+{{< include ../Chap-16/vector-one.qmd >}}
+
+## 15.
+
+{{< include ../Chap-16/gradient-one.qmd >}}
+
+## 16.
+
+{{< include ../Chap-16/vector-two.qmd >}}
+
+## 17.
+
+{{< include ../Chap-16/dot-product-one.qmd >}}
+
+## 18.
+
+{{< include ../Chap-16/length-of-a-vector-one.qmd >}}
+
+## 19.
+
+{{< include ../Chap-16/alignment-between-two-vectors-one.qmd >}}
+
+## 20.
+
+{{< include ../Chap-16/gradient-two.qmd >}}
+
+## 21.
+
+{{< include ../Chap-16/alignment-between-two-vectors-two.qmd >}}
+
+## 22.
+
+{{< include ../Chap-16/learning-two.qmd >}}
+
+
+
+:::

@@ -18,13 +18,13 @@
     feedback: A hypothesis is open to assessment and revision in light of evidence.
 ```
 
-Two of the following are valid descriptions of hypothesis. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"hypothesis"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "hypothesis-8-two",
-  question = "Two of the following are valid descriptions of hypothesis. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"hypothesis\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = hypothesis_8_two_choices,
   multiple = TRUE
 )()

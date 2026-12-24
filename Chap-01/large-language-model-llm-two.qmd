@@ -23,13 +23,13 @@
       that uses patterns and alignments in text to generate language.
 ```
 
-Two of the following are valid descriptions of Large language model (LLM). The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"Large language model (LLM)"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "large-language-model-llm-1-two",
-  question = "Two of the following are valid descriptions of Large language model (LLM). The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"Large language model (LLM)\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = large_language_model_llm_1_two_choices,
   multiple = TRUE
 )()

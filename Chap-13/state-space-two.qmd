@@ -18,13 +18,13 @@
       of possible states.
 ```
 
-Two of the following are valid descriptions of state space. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"state space"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "state-space-13-two",
-  question = "Two of the following are valid descriptions of state space. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"state space\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = state_space_13_two_choices,
   multiple = TRUE
 )()

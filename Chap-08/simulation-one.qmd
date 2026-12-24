@@ -16,13 +16,13 @@
       generate inputs and explore outputs.
 ```
 
-Only one of the following is a valid description of simulation. Mark that one.
+Only one of the following is a valid description of *"simulation"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "simulation-8-one",
-  question = "Only one of the following is a valid description of simulation. Mark that one.",
+  question = "Only one of the following is a valid description of *\"simulation\"*. Mark that one.",
   answers = simulation_8_one_choices,
   multiple = FALSE
 )()

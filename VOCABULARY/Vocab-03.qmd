@@ -1,0 +1,201 @@
+---
+title: "*Quantitative Argumentation*"
+subtitle: "Chapter 3 Vocabulary Review"
+filters:
+  - live
+---
+
+```{r include=FALSE}
+source("../_exercise_startup.R")
+```
+
+{{< include ../_extensions/r-wasm/live/_knitr.qmd >}}
+
+```{r include=FALSE}
+library(drill)
+```
+
+`r devoirs3::devoirs_start("QA-vocab-03", feedback=TRUE)`
+
+
+::: {.panel-tabset}
+
+## 1.
+
+{{< include ../Chap-03/base-units-two.qmd >}}
+
+## 2.
+
+{{< include ../Chap-03/analysis-one.qmd >}}
+
+## 3.
+
+{{< include ../Chap-03/conversion-factor-one.qmd >}}
+
+## 4.
+
+{{< include ../Chap-03/flavors-of-one-one.qmd >}}
+
+## 5.
+
+{{< include ../Chap-03/si-one.qmd >}}
+
+## 6.
+
+{{< include ../Chap-03/coordinate-plane-two.qmd >}}
+
+## 7.
+
+{{< include ../Chap-03/derived-units-one.qmd >}}
+
+## 8.
+
+{{< include ../Chap-03/base-units-one.qmd >}}
+
+## 9.
+
+{{< include ../Chap-03/flavors-of-one-two.qmd >}}
+
+## 10.
+
+{{< include ../Chap-03/with-respect-to-one.qmd >}}
+
+## 11.
+
+{{< include ../Chap-03/worth-two.qmd >}}
+
+## 12.
+
+{{< include ../Chap-03/controlling-for-one.qmd >}}
+
+## 13.
+
+{{< include ../Chap-03/partial-change-one.qmd >}}
+
+## 14.
+
+{{< include ../Chap-03/capita-two.qmd >}}
+
+## 15.
+
+{{< include ../Chap-03/pure-number-one.qmd >}}
+
+## 16.
+
+{{< include ../Chap-03/number-line-two.qmd >}}
+
+## 17.
+
+{{< include ../Chap-03/quantity-two.qmd >}}
+
+## 18.
+
+{{< include ../Chap-03/worth-one.qmd >}}
+
+## 19.
+
+{{< include ../Chap-03/dimensionless-one.qmd >}}
+
+## 20.
+
+{{< include ../Chap-03/units-two.qmd >}}
+
+## 21.
+
+{{< include ../Chap-03/base-dimensions-two.qmd >}}
+
+## 22.
+
+{{< include ../Chap-03/quantity-one.qmd >}}
+
+## 23.
+
+{{< include ../Chap-03/derived-dimensions-one.qmd >}}
+
+## 24.
+
+{{< include ../Chap-03/derived-units-two.qmd >}}
+
+## 25.
+
+{{< include ../Chap-03/conversion-factor-two.qmd >}}
+
+## 26.
+
+{{< include ../Chap-03/base-dimensions-one.qmd >}}
+
+## 27.
+
+{{< include ../Chap-03/dimensionless-two.qmd >}}
+
+## 28.
+
+{{< include ../Chap-03/space-one.qmd >}}
+
+## 29.
+
+{{< include ../Chap-03/partial-change-two.qmd >}}
+
+## 30.
+
+{{< include ../Chap-03/pure-number-two.qmd >}}
+
+## 31.
+
+{{< include ../Chap-03/space-two.qmd >}}
+
+## 32.
+
+{{< include ../Chap-03/si-two.qmd >}}
+
+## 33.
+
+{{< include ../Chap-03/controlling-for-two.qmd >}}
+
+## 34.
+
+{{< include ../Chap-03/derived-dimensions-two.qmd >}}
+
+## 35.
+
+{{< include ../Chap-03/with-respect-to-two.qmd >}}
+
+## 36.
+
+{{< include ../Chap-03/point-one.qmd >}}
+
+## 37.
+
+{{< include ../Chap-03/coordinate-plane-one.qmd >}}
+
+## 38.
+
+{{< include ../Chap-03/analysis-two.qmd >}}
+
+## 39.
+
+{{< include ../Chap-03/per-one.qmd >}}
+
+## 40.
+
+{{< include ../Chap-03/capita-one.qmd >}}
+
+## 41.
+
+{{< include ../Chap-03/units-one.qmd >}}
+
+## 42.
+
+{{< include ../Chap-03/point-two.qmd >}}
+
+## 43.
+
+{{< include ../Chap-03/number-line-one.qmd >}}
+
+## 44.
+
+{{< include ../Chap-03/per-two.qmd >}}
+
+
+
+:::

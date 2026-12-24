@@ -19,13 +19,13 @@
     feedback: The null is the comparison baseline, not the favored research claim.
 ```
 
-Two of the following are valid descriptions of null hypothesis. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"null hypothesis"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "null-hypothesis-11-two",
-  question = "Two of the following are valid descriptions of null hypothesis. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"null hypothesis\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = null_hypothesis_11_two_choices,
   multiple = TRUE
 )()

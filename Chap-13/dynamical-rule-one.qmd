@@ -17,13 +17,13 @@
       a trajectory.
 ```
 
-Only one of the following is a valid description of dynamical rule. Mark that one.
+Only one of the following is a valid description of *"dynamical rule"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "dynamical-rule-13-one",
-  question = "Only one of the following is a valid description of dynamical rule. Mark that one.",
+  question = "Only one of the following is a valid description of *\"dynamical rule\"*. Mark that one.",
   answers = dynamical_rule_13_one_choices,
   multiple = FALSE
 )()

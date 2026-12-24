@@ -20,13 +20,13 @@
       standardized measures that specify how much of a quantity is present.
 ```
 
-Two of the following are valid descriptions of units. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"units"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "units-3-two",
-  question = "Two of the following are valid descriptions of units. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"units\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = units_3_two_choices,
   multiple = TRUE
 )()

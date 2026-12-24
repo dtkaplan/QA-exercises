@@ -15,13 +15,13 @@
     feedback: Correct.
 ```
 
-Only one of the following is a valid description of dot product. Mark that one.
+Only one of the following is a valid description of *"dot product"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "dot-product-16-one",
-  question = "Only one of the following is a valid description of dot product. Mark that one.",
+  question = "Only one of the following is a valid description of *\"dot product\"*. Mark that one.",
   answers = dot_product_16_one_choices,
   multiple = FALSE
 )()

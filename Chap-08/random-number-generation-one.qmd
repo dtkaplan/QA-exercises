@@ -16,13 +16,13 @@
       random values.
 ```
 
-Only one of the following is a valid description of random number generation. Mark that one.
+Only one of the following is a valid description of *"random number generation"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "random-number-generation-8-one",
-  question = "Only one of the following is a valid description of random number generation. Mark that one.",
+  question = "Only one of the following is a valid description of *\"random number generation\"*. Mark that one.",
   answers = random_number_generation_8_one_choices,
   multiple = FALSE
 )()

@@ -19,13 +19,13 @@
       A system requires organized, interconnected elements; an unrelated list of values does not meet that description.
 ```
 
-Only one of the following is a valid description of system . Mark that one.
+Only one of the following is a valid description of *"system"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "system-6-one",
-  question = "Only one of the following is a valid description of system . Mark that one.",
+  question = "Only one of the following is a valid description of *\"system\"*. Mark that one.",
   answers = system_6_one_choices,
   multiple = FALSE
 )()

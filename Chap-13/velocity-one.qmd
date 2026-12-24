@@ -17,13 +17,13 @@
       of position change.
 ```
 
-Only one of the following is a valid description of velocity. Mark that one.
+Only one of the following is a valid description of *"velocity"*. Mark that one.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "velocity-13-one",
-  question = "Only one of the following is a valid description of velocity. Mark that one.",
+  question = "Only one of the following is a valid description of *\"velocity\"*. Mark that one.",
   answers = velocity_13_one_choices,
   multiple = FALSE
 )()

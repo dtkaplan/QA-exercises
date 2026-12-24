@@ -1,0 +1,65 @@
+---
+title: "*Quantitative Argumentation*"
+subtitle: "Chapter 5 Vocabulary Review"
+filters:
+  - live
+---
+
+```{r include=FALSE}
+source("../_exercise_startup.R")
+```
+
+{{< include ../_extensions/r-wasm/live/_knitr.qmd >}}
+
+```{r include=FALSE}
+library(drill)
+```
+
+`r devoirs3::devoirs_start("QA-vocab-05", feedback=TRUE)`
+
+
+::: {.panel-tabset}
+
+## 1.
+
+{{< include ../Chap-05/sorting-one.qmd >}}
+
+## 2.
+
+{{< include ../Chap-05/logarithm-two.qmd >}}
+
+## 3.
+
+{{< include ../Chap-05/scientific-notation-one.qmd >}}
+
+## 4.
+
+{{< include ../Chap-05/order-of-magnitude-two.qmd >}}
+
+## 5.
+
+{{< include ../Chap-05/logarithm-one.qmd >}}
+
+## 6.
+
+{{< include ../Chap-05/magnitude-one.qmd >}}
+
+## 7.
+
+{{< include ../Chap-05/sorting-two.qmd >}}
+
+## 8.
+
+{{< include ../Chap-05/scientific-notation-two.qmd >}}
+
+## 9.
+
+{{< include ../Chap-05/magnitude-two.qmd >}}
+
+## 10.
+
+{{< include ../Chap-05/order-of-magnitude-one.qmd >}}
+
+
+
+:::

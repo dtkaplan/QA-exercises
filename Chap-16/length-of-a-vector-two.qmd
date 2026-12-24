@@ -19,13 +19,13 @@
     feedback: A vector's space dimension is not the vector's length or magnitude.
 ```
 
-Two of the following are valid descriptions of length of a vector. The other three are not. Mark both of the VALID descriptions.
+Two of the following are valid descriptions of *"length of a vector"*. The other three are not. Mark both of the VALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "length-of-a-vector-16-two",
-  question = "Two of the following are valid descriptions of length of a vector. The other three are not. Mark both of the VALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"length of a vector\"*. The other three are not. Mark both of the VALID descriptions.",
   answers = length_of_a_vector_16_two_choices,
   multiple = TRUE
 )()

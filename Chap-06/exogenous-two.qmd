@@ -22,13 +22,13 @@
     feedback: Choose the **invalid** descriptions, not this valid description.
 ```
 
-Two of the following are valid descriptions of exogenous . The other three are not. Mark all three of the INVALID descriptions.
+Two of the following are valid descriptions of *"exogenous"*. The other three are not. Mark all three of the INVALID descriptions.
 
 ```{r}
 #| echo: false
 devoirs3::devoirs_selection(
   label = "exogenous-6-two",
-  question = "Two of the following are valid descriptions of exogenous . The other three are not. Mark all three of the INVALID descriptions.",
+  question = "Two of the following are valid descriptions of *\"exogenous\"*. The other three are not. Mark all three of the INVALID descriptions.",
   answers = exogenous_6_two_choices,
   multiple = TRUE
 )()

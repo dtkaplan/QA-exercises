@@ -44,7 +44,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-ba8f7c244c1f50cbf6c6a3aa3874339a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-bf8f49345ee328fa78402b74928d9a93.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/live-runtime/live-runtime.js" type="module"></script>
+<link href="../site_libs/quarto-contrib/live-runtime/live-runtime.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -72,6 +74,8 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script type="module" src="../site_libs/quarto-ojs/quarto-ojs-runtime.js"></script>
+<link href="../site_libs/quarto-ojs/quarto-ojs.css" rel="stylesheet">
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -103,16 +107,19 @@ window.Quarto = {
 };
 </script>
 
+<link rel="stylesheet" href="../styles.css">
 </head>
 
-<body class="fullcontent quarto-light">
+<body class="quarto-light">
 
 <div id="quarto-search-results"></div>
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -613,7 +620,7 @@ mode: exercise
 <p><span class="theorem-title"><strong>Exercise 2</strong></span> The text compares a linear combination of functions to a chocolate-chip cookie recipe. In this analogy, what corresponds to the “ingredients” and what corresponds to the “amount” of each ingredient?</p>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-09" data-label="hhr-1-hsld" data-feedback-enabled="true" data-multiple="false">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-09" data-label="hhr-1-hsld" data-feedback-enabled="false" data-multiple="false">
   <legend class="devoirs3-visually-hidden">Placeholder for now</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6868722d312d68736c64" id="devoirs3-selection-6868722d312d68736c64-1" value="AAhgfvq" data-devoirs3-option="" data-option-id="AAhgfvq" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -658,7 +665,7 @@ mode: exercise
 <p><span class="theorem-title"><strong>Exercise 3</strong></span> Which of the following definitions creates a linear combination of the functions <span class="math inline">\(f(x)\)</span> and <span class="math inline">\(g(x)\)</span>?</p>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-09" data-label="lfc-1-kdw" data-feedback-enabled="true" data-multiple="false">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-09" data-label="lfc-1-kdw" data-feedback-enabled="false" data-multiple="false">
   <legend class="devoirs3-visually-hidden">Placeholder for now</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6c66632d312d6b6477" id="devoirs3-selection-6c66632d312d6b6477-1" value="AAmuott" data-devoirs3-option="" data-option-id="AAmuott" data-feedback="Sorry." data-feedback-html="Sorry.">
@@ -703,7 +710,7 @@ mode: exercise
 <p><span class="theorem-title"><strong>Exercise 4</strong></span> “Pipelining” refers to feeding the output of one function into the input of another. If <span class="math inline">\(g(x)\)</span> is the interior function and <span class="math inline">\(f(x)\)</span> is the exterior function, how is this written in algebraic notation?</p>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-09" data-label="ocw-1-8ef" data-feedback-enabled="true" data-multiple="false">
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-09" data-label="ocw-1-8ef" data-feedback-enabled="false" data-multiple="false">
   <legend class="devoirs3-visually-hidden">Placeholder for now</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6f63772d312d386566" id="devoirs3-selection-6f63772d312d386566-1" value="AAyimov" data-devoirs3-option="" data-option-id="AAyimov" data-feedback="Sorry. Remember that the parentheses are the punctuation that says 'this is the input to the function.'" data-feedback-html="Sorry. Remember that the parentheses are the punctuation that says ‘this is the input to the function.’">
@@ -783,11 +790,11 @@ mode: exercise
 <ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-2-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-1" role="tab" aria-controls="tabset-2-1" aria-selected="true" href="">Coefficient</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-2" role="tab" aria-controls="tabset-2-2" aria-selected="false" href="">Contour plot</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-3" role="tab" aria-controls="tabset-2-3" aria-selected="false" href="">Linear regression</a></li></ul>
 <div class="tab-content">
 <div id="tabset-2-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-2-1-tab">
-<p>Only one of the following is a valid description of coefficient. Mark that one.</p>
+<p>Only one of the following is a valid description of <em>“coefficient”</em>. Mark that one.</p>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-09" data-label="coefficient-9-one" data-feedback-enabled="true" data-multiple="false">
-  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of coefficient. Mark that one.</legend>
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-09" data-label="coefficient-9-one" data-feedback-enabled="false" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"coefficient"*. Mark that one.</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-636f656666696369656e742d392d6f6e65" id="devoirs3-selection-636f656666696369656e742d392d6f6e65-1" value="AAiiild" data-devoirs3-option="" data-option-id="AAiiild" data-feedback="Correct." data-feedback-html="Correct.">
     <span>A conversion factor that turns an input quantity into units of the model output.</span>
@@ -805,18 +812,18 @@ mode: exercise
     <span>The input quantity that a model is trying to explain.</span>
   </label>
   <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
-  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of coefficient. Mark that one.">Clear</button>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;coefficient&quot;*. Mark that one.">Clear</button>
   <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">coefficient-9-one</span>
 </fieldset>
 </div>
 </div>
 </div>
 <div id="tabset-2-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-2-tab">
-<p>Only one of the following is a valid description of contour plot. Mark that one.</p>
+<p>Only one of the following is a valid description of <em>“contour plot”</em>. Mark that one.</p>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-09" data-label="contour-plot-9-one" data-feedback-enabled="true" data-multiple="false">
-  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of contour plot. Mark that one.</legend>
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-09" data-label="contour-plot-9-one" data-feedback-enabled="false" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"contour plot"*. Mark that one.</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-636f6e746f75722d706c6f742d392d6f6e65" id="devoirs3-selection-636f6e746f75722d706c6f742d392d6f6e65-1" value="AAvdzrh" data-devoirs3-option="" data-option-id="AAvdzrh" data-feedback="Gradient arrows can be added, but contour lines show levels of equal function output." data-feedback-html="Gradient arrows can be added, but contour lines show levels of equal function output.">
     <span>A diagram showing the direction of steepest increase as arrows only.</span>
@@ -834,18 +841,18 @@ mode: exercise
     <span>A curve connecting all input values that produce different outputs.</span>
   </label>
   <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
-  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of contour plot. Mark that one.">Clear</button>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;contour plot&quot;*. Mark that one.">Clear</button>
   <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">contour-plot-9-one</span>
 </fieldset>
 </div>
 </div>
 </div>
 <div id="tabset-2-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-3-tab">
-<p>Only one of the following is a valid description of linear regression. Mark that one.</p>
+<p>Only one of the following is a valid description of <em>“linear regression”</em>. Mark that one.</p>
 <div class="cell">
 <div class="cell-output-display">
-<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-09" data-label="linear-regression-9-one" data-feedback-enabled="true" data-multiple="false">
-  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of linear regression. Mark that one.</legend>
+<fieldset class="devoirs3-selection-widget" data-devoirs3-widget="selection" data-docid="QA-exer-09" data-label="linear-regression-9-one" data-feedback-enabled="false" data-multiple="false">
+  <legend class="devoirs3-visually-hidden">Only one of the following is a valid description of *"linear regression"*. Mark that one.</legend>
   <label class="devoirs3-choice">
     <input type="radio" name="devoirs3-selection-6c696e6561722d72656772657373696f6e2d392d6f6e65" id="devoirs3-selection-6c696e6561722d72656772657373696f6e2d392d6f6e65-1" value="AAdktyl" data-devoirs3-option="" data-option-id="AAdktyl" data-feedback="The statistical method uses data to estimate model coefficients; it does not mean ordering observations." data-feedback-html="The statistical method uses data to estimate model coefficients; it does not mean ordering observations.">
     <span>A way to sort observations from the newest to the oldest.</span>
@@ -863,7 +870,7 @@ mode: exercise
     <span>A procedure that always fits a curved function rather than a linear combination.</span>
   </label>
   <div class="devoirs3-feedback" role="status" aria-live="polite" aria-atomic="true" data-devoirs3-feedback="" hidden="TRUE"></div>
-  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of linear regression. Mark that one.">Clear</button>
+  <button type="button" class="devoirs3-clear-button" data-devoirs3-clear-selection="" aria-label="Clear answer for Only one of the following is a valid description of *&quot;linear regression&quot;*. Mark that one.">Clear</button>
   <span class="devoirs3-label" data-devoirs3-label="" hidden="TRUE">linear-regression-9-one</span>
 </fieldset>
 </div>
@@ -876,8 +883,33 @@ mode: exercise
 </div>
 
 
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W119
+</script>
+<div id="exercise-loading-indicator" class="exercise-loading-indicator d-none d-flex align-items-center gap-2">
+<div id="exercise-loading-status" class="d-flex gap-2">
+
+</div>
+<div class="spinner-grow spinner-grow-sm">
+
+</div>
+</div>
+<script type="vfs-file">
+W10=
+</script>
 
 </main> <!-- /main -->
+<script type="ojs-module-contents">
+eyJjb250ZW50cyI6W119
+</script>
+<script type="module">
+if (window.location.protocol === "file:") { alert("The OJS runtime does not work with file:// URLs. Please use a web server to view this document."); }
+window._ojs.paths.runtimeToDoc = "../../EXERCISES";
+window._ojs.paths.runtimeToRoot = "../..";
+window._ojs.paths.docToRoot = "..";
+window._ojs.selfContained = false;
+window._ojs.runtime.interpretFromScriptTags();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

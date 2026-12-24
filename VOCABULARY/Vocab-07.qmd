@@ -1,0 +1,41 @@
+---
+title: "*Quantitative Argumentation*"
+subtitle: "Chapter 7 Vocabulary Review"
+filters:
+  - live
+---
+
+```{r include=FALSE}
+source("../_exercise_startup.R")
+```
+
+{{< include ../_extensions/r-wasm/live/_knitr.qmd >}}
+
+```{r include=FALSE}
+library(drill)
+```
+
+`r devoirs3::devoirs_start("QA-vocab-07", feedback=TRUE)`
+
+
+::: {.panel-tabset}
+
+## 1.
+
+{{< include ../Chap-07/core-modeling-functions-one.qmd >}}
+
+## 2.
+
+{{< include ../Chap-07/input-and-output-scaling-one.qmd >}}
+
+## 3.
+
+{{< include ../Chap-07/core-modeling-functions-two.qmd >}}
+
+## 4.
+
+{{< include ../Chap-07/input-and-output-scaling-two.qmd >}}
+
+
+
+:::
